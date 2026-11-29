@@ -9,7 +9,7 @@ if IsPlayerOnSameTile_EnemyOrNPC() = true
 		}
 		
 		//Send Player back to the start (slide or entrance)
-		if collision_circle(x,y,HitRadius_Attack,Entity_Player,true,true) and CanGrab = true and global.CanControlPlayer = true
+		if collision_ellipse(x + HitBox_Offset[0] - (HitBox_Attack[0]/2),y + HitBox_Offset[1] - (HitBox_Attack[1]/2),x + HitBox_Offset[0] + (HitBox_Attack[0]/2),y + HitBox_Offset[1] + (HitBox_Attack[1]/2),Entity_Player,true,true) and CanGrab = true and global.CanControlPlayer = true
 		{
 			if Triggered = false
 			{

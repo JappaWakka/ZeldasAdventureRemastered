@@ -7,17 +7,22 @@ if IsMenuVisible() = false
 		{
 			case global.Directions.East :
 				sprite_index = Sprite_Enemy_Bounder_East
+				HitBox_Attack = [48,24]
 				break;
 			case global.Directions.South :
 				sprite_index = Sprite_Enemy_Bounder_South
+				HitBox_Attack = [24,48]
 				break;
 			case global.Directions.West :
 				sprite_index = Sprite_Enemy_Bounder_West
+				HitBox_Attack = [48,24]
 				break;
 			case global.Directions.North :
 				sprite_index = Sprite_Enemy_Bounder_North
+				HitBox_Attack = [24,48]
 				break;
 		}
+		HitBox_Defense = HitBox_Attack
 	
 		if Script_AggroRange() = true
 		{

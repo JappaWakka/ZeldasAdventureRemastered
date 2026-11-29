@@ -7,17 +7,26 @@ if IsMenuVisible() = false
 		{
 			case global.Directions.East :
 				sprite_index = Sprite_Enemy_Stalfos_East
+				HitBox_Attack = [52,48]
+				HitBox_Offset = [10,2]
 				break;
 			case global.Directions.South :
 				sprite_index = Sprite_Enemy_Stalfos_South
+				HitBox_Attack = [48,48]
+				HitBox_Offset = [2,0]
 				break;
 			case global.Directions.West :
 				sprite_index = Sprite_Enemy_Stalfos_West
+				HitBox_Attack = [52,48]
+				HitBox_Offset = [-10,2]
 				break;
 			case global.Directions.North :
 				sprite_index = Sprite_Enemy_Stalfos_North
+				HitBox_Attack = [48,48]
+				HitBox_Offset = [2,0]
 				break;
-		}
+		}		
+		HitBox_Defense = HitBox_Attack
 	
 		if Script_AggroRange() = true
 		{

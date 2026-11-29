@@ -1,9 +1,9 @@
 {
   "$GMSprite":"v2",
   "%Name":"Sprite_Enemy_Tektite_Blue",
-  "bboxMode":0,
-  "bbox_bottom":37,
-  "bbox_left":5,
+  "bboxMode":2,
+  "bbox_bottom":35,
+  "bbox_left":4,
   "bbox_right":43,
   "bbox_top":12,
   "collisionKind":1,

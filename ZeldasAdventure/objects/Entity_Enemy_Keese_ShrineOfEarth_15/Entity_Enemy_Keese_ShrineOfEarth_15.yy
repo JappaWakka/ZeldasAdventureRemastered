@@ -12,8 +12,8 @@
     "path":"folders/Objects/Entities/Enemies/Keese.yy",
   },
   "parentObjectId":{
-    "name":"Entity_Parent_Enemy_Path",
-    "path":"objects/Entity_Parent_Enemy_Path/Entity_Parent_Enemy_Path.yy",
+    "name":"Entity_Parent_Enemy_Keese",
+    "path":"objects/Entity_Parent_Enemy_Keese/Entity_Parent_Enemy_Keese.yy",
   },
   "persistent":false,
   "physicsAngularDamping":0.1,

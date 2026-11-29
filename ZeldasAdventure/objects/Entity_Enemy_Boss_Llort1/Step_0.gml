@@ -7,7 +7,7 @@ if IsPlayerOnSameTile_EnemyOrNPC() = true
 		visible = true;
 		
 		//Deal Damage to Player
-		if collision_circle(x,y,HitRadius_Attack,Entity_Player,true,true) and EnemyState != EnemyStates.Damaged and global.CanControlPlayer = true
+		if collision_ellipse(x + HitBox_Offset[0] - (HitBox_Attack[0]/2),y + HitBox_Offset[1] - (HitBox_Attack[1]/2),x + HitBox_Offset[0] + (HitBox_Attack[0]/2),y + HitBox_Offset[1] + (HitBox_Attack[1]/2),Entity_Player,true,true) and EnemyState != EnemyStates.Damaged and global.CanControlPlayer = true
 		{
 			if DeathAnimationCounter = -1
 			{
@@ -40,7 +40,7 @@ if IsPlayerOnSameTile_EnemyOrNPC() = true
 		{
 			//Receive Damage from Player
 			//Melee
-			if collision_circle(x,y,HitRadius_Defense,Entity_Hitbox_Spell_Wand,true,true)
+			if collision_ellipse(x + HitBox_Offset[0] - (HitBox_Defense[0]/2),y + HitBox_Offset[1] - (HitBox_Defense[1]/2),x + HitBox_Offset[0] + (HitBox_Defense[0]/2),y + HitBox_Offset[1] + (HitBox_Defense[1]/2),Entity_Hitbox_Spell_Wand,true,true)
 			{
 				if DamageDelay = 0
 				{
@@ -69,7 +69,7 @@ if IsPlayerOnSameTile_EnemyOrNPC() = true
 				var HitProjectile = -1
 				for (var i = 0; i < instance_number(Entity_Parent_Projectile_Player); ++i;)
 				{
-					if collision_circle(x,y,HitRadius_Defense,Entity_Parent_Projectile_Player,true,true)
+					if collision_ellipse(x + HitBox_Offset[0] - (HitBox_Defense[0]/2),y + HitBox_Offset[1] - (HitBox_Defense[1]/2),x + HitBox_Offset[0] + (HitBox_Defense[0]/2),y + HitBox_Offset[1] + (HitBox_Defense[1]/2),Entity_Parent_Projectile_Player,true,true)
 				    {
 						HitProjectile = instance_find(Entity_Parent_Projectile_Player,i);
 					}
@@ -122,7 +122,7 @@ if IsPlayerOnSameTile_EnemyOrNPC() = true
 				var HitProjectile = -1
 				for (var i = 0; i < instance_number(Entity_Parent_Projectile_Player); ++i;)
 				{
-					if collision_circle(x,y,HitRadius_Defense,Entity_Parent_Projectile_Player,true,true)
+					if collision_ellipse(x + HitBox_Offset[0] - (HitBox_Defense[0]/2),y + HitBox_Offset[1] - (HitBox_Defense[1]/2),x + HitBox_Offset[0] + (HitBox_Defense[0]/2),y + HitBox_Offset[1] + (HitBox_Defense[1]/2),Entity_Parent_Projectile_Player,true,true)
 				    {
 						HitProjectile = instance_find(Entity_Parent_Projectile_Player,i);
 					}

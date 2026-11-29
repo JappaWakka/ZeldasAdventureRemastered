@@ -16,17 +16,22 @@ if Activated = true and IsMenuVisible() = false
 		{
 			case global.Directions.East :
 				sprite_index = Sprite_Enemy_Jackaroo_East
+				HitBox_Attack = [48,40]
 				break;
 			case global.Directions.South :
 				sprite_index = Sprite_Enemy_Jackaroo_South
+				HitBox_Attack = [40,48]
 				break;
 			case global.Directions.West :
 				sprite_index = Sprite_Enemy_Jackaroo_West
+				HitBox_Attack = [48,40]
 				break;
 			case global.Directions.North :
 				sprite_index = Sprite_Enemy_Jackaroo_North
+				HitBox_Attack = [40,48]
 				break;
 		}
+		HitBox_Defense = HitBox_Attack
 	
 		if Script_AggroRange() = true
 		{

@@ -7,15 +7,23 @@ if IsMenuVisible() = false
 		{
 			case global.Directions.East :
 				sprite_index = Sprite_Enemy_Vire_East
+				HitBox_Attack = [48,56]
+				HitBox_Offset = [0,0]
 				break;
 			case global.Directions.South :
 				sprite_index = Sprite_Enemy_Vire_South
+				HitBox_Attack = [64,48]
+				HitBox_Offset = [0,-4]
 				break;
 			case global.Directions.West :
 				sprite_index = Sprite_Enemy_Vire_West
+				HitBox_Attack = [48,56]
+				HitBox_Offset = [0,0]
 				break;
 			case global.Directions.North :
 				sprite_index = Sprite_Enemy_Vire_North
+				HitBox_Attack = [64,48]
+				HitBox_Offset = [0,0]
 				break;
 		}
 	
