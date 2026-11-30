@@ -150,7 +150,7 @@ else
 		y = OriginY;
 		image_index = 0;
 		direction = 90;
-		HitPoints = 60;
+		HitPoints = 60; //Reset Boss HitPoints
 	}
 	speed = global.EnemySpeeds.Still;
 	image_speed = 0;
