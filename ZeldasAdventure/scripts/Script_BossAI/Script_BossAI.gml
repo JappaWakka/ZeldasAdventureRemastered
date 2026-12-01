@@ -285,18 +285,23 @@ function BossAI_UseAttack(BossIndex)
 			break
 		case BossIndexes.Pasquinade1:
 			
-			if instance_number(Entity_Parent_Projectile_Boss_Pasquinade1) = 0 and EnemyState = EnemyStates.Attack
-			{
-				return true
-			}
-			else
-			{
-				image_speed = 1				
-			}
-			if EnemyState != EnemyStates.Attack
+			if instance_number(Entity_Projectile_Boss_Pasquinade1) = 0 and EnemyState != EnemyStates.Attack
 			{
 				BossAI_PlaySound(BossIndex)
 				EnemyState = EnemyStates.Attack
+				var Projectile_1 = instance_create_layer(120,83,"Temporary_AboveForeground",Entity_Projectile_Boss_Pasquinade1)
+				Projectile_1.direction = global.Directions.East
+				Projectile_1.EndPosition = [312,83]
+				var Projectile_2 = instance_create_layer(306,94,"Temporary_AboveForeground",Entity_Projectile_Boss_Pasquinade1)
+				Projectile_2.direction = global.Directions.South
+				Projectile_2.EndPosition = [306,203]
+				var Projectile_3 = instance_create_layer(80,117,"Temporary_AboveForeground",Entity_Projectile_Boss_Pasquinade1)
+				Projectile_3.direction = global.Directions.North
+				Projectile_3.EndPosition = [80,93]
+				var Projectile_4 = instance_create_layer(294,183,"Temporary_AboveForeground",Entity_Projectile_Boss_Pasquinade1)
+				Projectile_4.direction = global.Directions.West
+				Projectile_4.EndPosition = [66,183]
+				return true
 			}
 			
 			break

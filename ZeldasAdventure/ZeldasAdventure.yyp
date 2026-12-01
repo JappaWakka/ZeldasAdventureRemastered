@@ -634,6 +634,8 @@
     {"id":{"name":"Entity_Player","path":"objects/Entity_Player/Entity_Player.yy",},},
     {"id":{"name":"Entity_Projectile_Boss_Llort1","path":"objects/Entity_Projectile_Boss_Llort1/Entity_Projectile_Boss_Llort1.yy",},},
     {"id":{"name":"Entity_Projectile_Boss_Llort2","path":"objects/Entity_Projectile_Boss_Llort2/Entity_Projectile_Boss_Llort2.yy",},},
+    {"id":{"name":"Entity_Projectile_Boss_Pasquinade1","path":"objects/Entity_Projectile_Boss_Pasquinade1/Entity_Projectile_Boss_Pasquinade1.yy",},},
+    {"id":{"name":"Entity_Projectile_Boss_Pasquinade2","path":"objects/Entity_Projectile_Boss_Pasquinade2/Entity_Projectile_Boss_Pasquinade2.yy",},},
     {"id":{"name":"Entity_Projectile_Enemy_Bounder_Bright","path":"objects/Entity_Projectile_Enemy_Bounder_Bright/Entity_Projectile_Enemy_Bounder_Bright.yy",},},
     {"id":{"name":"Entity_Projectile_Enemy_Bounder_Dark","path":"objects/Entity_Projectile_Enemy_Bounder_Dark/Entity_Projectile_Enemy_Bounder_Dark.yy",},},
     {"id":{"name":"Entity_Projectile_Enemy_Dolomite","path":"objects/Entity_Projectile_Enemy_Dolomite/Entity_Projectile_Enemy_Dolomite.yy",},},

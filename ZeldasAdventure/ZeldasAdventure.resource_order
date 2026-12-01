@@ -300,6 +300,8 @@
     {"name":"Entity_Pickup_VialOfWind","order":2,"path":"objects/Entity_Pickup_VialOfWind/Entity_Pickup_VialOfWind.yy",},
     {"name":"Entity_Projectile_Boss_Llort1","order":4,"path":"objects/Entity_Projectile_Boss_Llort1/Entity_Projectile_Boss_Llort1.yy",},
     {"name":"Entity_Projectile_Boss_Llort2","order":6,"path":"objects/Entity_Projectile_Boss_Llort2/Entity_Projectile_Boss_Llort2.yy",},
+    {"name":"Entity_Projectile_Boss_Pasquinade1","order":13,"path":"objects/Entity_Projectile_Boss_Pasquinade1/Entity_Projectile_Boss_Pasquinade1.yy",},
+    {"name":"Entity_Projectile_Boss_Pasquinade2","order":14,"path":"objects/Entity_Projectile_Boss_Pasquinade2/Entity_Projectile_Boss_Pasquinade2.yy",},
     {"name":"Entity_Projectile_Enemy_Bounder_Bright","order":7,"path":"objects/Entity_Projectile_Enemy_Bounder_Bright/Entity_Projectile_Enemy_Bounder_Bright.yy",},
     {"name":"Entity_Projectile_Enemy_Bounder_Dark","order":8,"path":"objects/Entity_Projectile_Enemy_Bounder_Dark/Entity_Projectile_Enemy_Bounder_Dark.yy",},
     {"name":"Entity_Projectile_Enemy_Dolomite","order":10,"path":"objects/Entity_Projectile_Enemy_Dolomite/Entity_Projectile_Enemy_Dolomite.yy",},
