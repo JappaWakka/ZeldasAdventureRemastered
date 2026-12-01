@@ -9,7 +9,7 @@
   "name":"Entity_Projectile_Boss_Pasquinade1",
   "overriddenProperties":[
     {"$GMOverriddenProperty":"v1","%Name":"","name":"","objectId":{"name":"Entity_Parent_Projectile_Enemy","path":"objects/Entity_Parent_Projectile_Enemy/Entity_Parent_Projectile_Enemy.yy",},"propertyId":{"name":"Power","path":"objects/Entity_Parent_Projectile_Enemy/Entity_Parent_Projectile_Enemy.yy",},"resourceType":"GMOverriddenProperty","resourceVersion":"2.0","value":"42",},
-    {"$GMOverriddenProperty":"v1","%Name":"","name":"","objectId":{"name":"Entity_Parent_Projectile_Enemy","path":"objects/Entity_Parent_Projectile_Enemy/Entity_Parent_Projectile_Enemy.yy",},"propertyId":{"name":"ProjectileSpeed","path":"objects/Entity_Parent_Projectile_Enemy/Entity_Parent_Projectile_Enemy.yy",},"resourceType":"GMOverriddenProperty","resourceVersion":"2.0","value":"2",},
+    {"$GMOverriddenProperty":"v1","%Name":"","name":"","objectId":{"name":"Entity_Parent_Projectile_Enemy","path":"objects/Entity_Parent_Projectile_Enemy/Entity_Parent_Projectile_Enemy.yy",},"propertyId":{"name":"ProjectileSpeed","path":"objects/Entity_Parent_Projectile_Enemy/Entity_Parent_Projectile_Enemy.yy",},"resourceType":"GMOverriddenProperty","resourceVersion":"2.0","value":"2.30",},
   ],
   "parent":{
     "name":"Projectiles_Enemy",
