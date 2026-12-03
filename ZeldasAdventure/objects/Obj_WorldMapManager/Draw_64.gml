@@ -150,22 +150,22 @@ if Alpha = 255
 				UnderworldMapItem = Treasures.UnderworldMap_Earth
 			case Maps.Shrine2:
 				CompassItem = Treasures.Compass_Earth
-				UnderworldMapItem = Treasures.UnderworldMap_Earth
+				UnderworldMapItem = Treasures.UnderworldMap_Illusion
 			case Maps.Shrine3:
-				CompassItem = Treasures.Compass_Earth
-				UnderworldMapItem = Treasures.UnderworldMap_Earth
+				CompassItem = Treasures.Compass_Air
+				UnderworldMapItem = Treasures.UnderworldMap_Air
 			case Maps.Shrine4:
-				CompassItem = Treasures.Compass_Earth
-				UnderworldMapItem = Treasures.UnderworldMap_Earth
+				CompassItem = Treasures.Compass_Destiny
+				UnderworldMapItem = Treasures.UnderworldMap_Destiny
 			case Maps.Shrine5:
-				CompassItem = Treasures.Compass_Earth
-				UnderworldMapItem = Treasures.UnderworldMap_Earth
+				CompassItem = Treasures.Compass_Water
+				UnderworldMapItem = Treasures.UnderworldMap_Water
 			case Maps.Shrine6:
-				CompassItem = Treasures.Compass_Earth
-				UnderworldMapItem = Treasures.UnderworldMap_Earth
+				CompassItem = Treasures.Compass_Strength
+				UnderworldMapItem = Treasures.UnderworldMap_Strength
 			case Maps.Shrine7:
-				CompassItem = Treasures.Compass_Earth
-				UnderworldMapItem = Treasures.UnderworldMap_Earth
+				CompassItem = Treasures.Compass_Fire
+				UnderworldMapItem = Treasures.UnderworldMap_Fire
 				break;
 		}
 		if CompassItem != -1 and UnderworldMapItem != -1

@@ -30,7 +30,7 @@
   ],
   "name":"Sprite_Enemy_Stalfos_North",
   "nineSlice":null,
-  "origin":4,
+  "origin":9,
   "parent":{
     "name":"Stalfos",
     "path":"folders/Sprites/Entities/Enemies/Stalfos.yy",
@@ -104,7 +104,7 @@
     "visibleRange":null,
     "volume":1.0,
     "xorigin":40,
-    "yorigin":32,
+    "yorigin":42,
   },
   "swatchColours":null,
   "swfPrecision":0.5,

@@ -5,7 +5,7 @@ if room = Room_Overworld
 {
 	if global.CurrentDialogue_Asset = Dialog_None
 	{
-		if IsMenuVisible() = false and global.CurrentMusic_Asset = Music_Silence
+		if IsMenuVisible() = false and global.CameraIsFading = false and global.CurrentMusic_Asset = Music_Silence
 		{
 			global.SwitchTracks = true
 		}
@@ -49,7 +49,8 @@ if room = Room_Overworld
 	else
 	{
 		var ResetEnemies = false
-		if (global.PlayerSpawn = "Spawn_Overworld" and global.SpawnPoints[global.CurrentTile.x][global.CurrentTile.y] != "Spawn_Overworld") or (global.PlayerSpawn != "Spawn_Overworld" and global.SpawnPoints[global.CurrentTile.x][global.CurrentTile.y] = "Spawn_Overworld")
+		if (global.PlayerSpawn = "Spawn_Overworld" and global.SpawnPoints[global.CurrentTile.x][global.CurrentTile.y] != "Spawn_Overworld") or
+			(string_pos("Spawn",global.PlayerSpawn) > 1 and global.SpawnPoints[global.CurrentTile.x][global.CurrentTile.y] = "Spawn_Overworld")
 		{
 			ResetEnemies = true
 		}
@@ -129,6 +130,11 @@ if room = Room_Overworld
 		}
 		if ResetEnemies = true
 		{
+			if audio_is_playing(global.CurrentDialogue_ID)
+			{
+				audio_stop_sound(global.CurrentDialogue_ID)
+				global.Subtitle = ""
+			}
 			RemoveShrineRegisters()
 			global.SwappedBetweenDimensions = true
 			global.HasResetEnemies = true

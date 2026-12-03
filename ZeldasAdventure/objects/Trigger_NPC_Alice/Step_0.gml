@@ -126,7 +126,7 @@ if IsPlayerOnSameTile() = true
 	}
 	else
 	{
-		if global.RemasteredMode = true and global.FadeAlpha = 0
+		if global.RemasteredMode = true and global.FadeAlpha < 64
 		{
 			if HasTalked = true
 			{
@@ -166,7 +166,7 @@ if IsPlayerOnSameTile() = true
 		{
 			if HasTalked = true
 			{
-				if Register_Registered(Registers.Alice_DoneTalking) = true and global.FadeAlpha = 0
+				if Register_Registered(Registers.Alice_DoneTalking) = true and global.FadeAlpha < 64
 				{
 					instance_destroy()
 				}

@@ -83,7 +83,7 @@ if IsPlayerOnSameTile() = true
 	}
 	else
 	{
-		if global.RemasteredMode = true and global.FadeAlpha = 0
+		if global.RemasteredMode = true and global.FadeAlpha < 64
 		{
 			if Register_Registered(Registers.GhostFarmer_StayBack) = true and Register_Registered(Registers.GhostFarmer_StillHere) = false
 			{

@@ -1,6 +1,6 @@
 if IsPlayerOnSameTile() = true
 {
-	if Register_Registered(Registers.TalkingToadstool) = false and global.FadeAlpha = 0
+	if Register_Registered(Registers.TalkingToadstool) = false and global.FadeAlpha < 64
 	{
 		if global.CurrentDialogue_Asset = Dialog_None
 		{

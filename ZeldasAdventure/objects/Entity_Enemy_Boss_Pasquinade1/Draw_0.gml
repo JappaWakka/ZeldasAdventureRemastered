@@ -1,3 +1,12 @@
+if DrawHitBox = true
+{
+	draw_set_colour(c_red)
+	draw_ellipse(x + HitBox_Offset[0] - (HitBox_Attack[0]/2),y + HitBox_Offset[1] - (HitBox_Attack[1]/2),x + HitBox_Offset[0] + (HitBox_Attack[0]/2),y + HitBox_Offset[1] + (HitBox_Attack[1]/2),true)
+	draw_set_colour(c_blue)
+	draw_ellipse(x + HitBox_Offset[0] - (HitBox_Defense[0]/2),y + HitBox_Offset[1] - (HitBox_Defense[1]/2),x + HitBox_Offset[0] + (HitBox_Defense[0]/2),y + HitBox_Offset[1] + (HitBox_Defense[1]/2),true)
+	draw_set_colour(c_white)
+}
+
 if StartDamageAnimation = true
 {
 	timerDuration = 4
@@ -23,7 +32,7 @@ if StartDeathAnimation = true
 	DamageOrImmune = "Damage"
 	if instance_number(Entity_Particle_BossDefeat) = 0
 	{
-		instance_create_layer(x,y,"Temporary_AboveForeground",Entity_Particle_BossDefeat)
+		instance_create_layer(x+HitBox_Offset[0],y+HitBox_Offset[1],"Temporary_AboveForeground",Entity_Particle_BossDefeat)
 	}
 	
 }

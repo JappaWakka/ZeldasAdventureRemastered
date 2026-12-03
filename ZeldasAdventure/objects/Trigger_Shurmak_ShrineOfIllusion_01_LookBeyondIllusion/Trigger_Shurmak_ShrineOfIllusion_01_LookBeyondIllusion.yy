@@ -12,8 +12,8 @@
     "path":"folders/Objects/DialogueTriggers/ShrineOfIllusion.yy",
   },
   "parentObjectId":{
-    "name":"Parent_DialogueTrigger",
-    "path":"objects/Parent_DialogueTrigger/Parent_DialogueTrigger.yy",
+    "name":"Parent_DialogueTrigger_WaitUntilDialogueEnd",
+    "path":"objects/Parent_DialogueTrigger_WaitUntilDialogueEnd/Parent_DialogueTrigger_WaitUntilDialogueEnd.yy",
   },
   "persistent":false,
   "physicsAngularDamping":0.1,

@@ -64,7 +64,7 @@
     },
     "name":"Sprite_Enemy_Boss_Pasquinade_Cartwheel",
     "playback":1,
-    "playbackSpeed":10.0,
+    "playbackSpeed":8.5,
     "playbackSpeedType":0,
     "resourceType":"GMSequence",
     "resourceVersion":"2.0",

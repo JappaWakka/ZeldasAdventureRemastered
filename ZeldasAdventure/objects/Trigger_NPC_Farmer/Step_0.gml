@@ -2,7 +2,7 @@ if IsPlayerOnSameTile() = true
 {
 	if HasSpoken = false
 	{
-		if Register_Registered(Registers.Farmer_DialogueA) = false and global.FadeAlpha = 0
+		if Register_Registered(Registers.Farmer_DialogueA) = false and global.FadeAlpha < 64
 		{
 			if global.CurrentDialogue_Asset = Dialog_None
 			{
@@ -14,7 +14,7 @@ if IsPlayerOnSameTile() = true
 		}
 		if global.CurrentDialogue_Asset = Dialog_None
 		{
-			if global.RemasteredMode = true and global.FadeAlpha = 0
+			if global.RemasteredMode = true and global.FadeAlpha < 64
 			{
 				if Register_Registered(Registers.Farmer_DialogueA) = true
 				{

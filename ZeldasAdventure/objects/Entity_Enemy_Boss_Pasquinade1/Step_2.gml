@@ -1,0 +1,1 @@
+depth = GetCurrentDepth() - HitBox_Offset[1]

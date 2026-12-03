@@ -4,7 +4,7 @@ if IsPlayerOnSameTile() = true
 	{
 		if global.CurrentDialogue_Asset = Dialog_None
 		{
-			if Register_Registered(Registers.Ethera_WhatFoolishHumanComesThisWay) = false and global.FadeAlpha = 0
+			if Register_Registered(Registers.Ethera_WhatFoolishHumanComesThisWay) = false and global.FadeAlpha < 64
 			{
 				global.CurrentDialogue_Asset = Dialog_UbatoHills_Ethera_WhatFoolishHumanComesThisWay
 				global.CurrentDialogue_ID = audio_play_sound_relative_toentity(Entity_NPC_Ethera,global.CurrentDialogue_Asset,500,false)
@@ -21,7 +21,7 @@ if IsPlayerOnSameTile() = true
 			{
 				if global.RemasteredMode = true
 				{
-					if Register_Registered(Registers.Ethera_BegoneLittleCreature) = false and global.FadeAlpha = 0
+					if Register_Registered(Registers.Ethera_BegoneLittleCreature) = false and global.FadeAlpha < 64
 					{
 						global.CurrentDialogue_Asset = Dialog_UbatoHills_Ethera_BegoneLittleCreature
 						global.CurrentDialogue_ID = audio_play_sound_relative_toentity(Entity_NPC_Ethera,global.CurrentDialogue_Asset,500,false)

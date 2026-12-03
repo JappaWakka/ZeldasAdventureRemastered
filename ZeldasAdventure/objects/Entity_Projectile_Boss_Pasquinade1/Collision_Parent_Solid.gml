@@ -1,1 +1,0 @@
-//Don't destroy upon collision

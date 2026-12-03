@@ -1,6 +1,10 @@
 //If the player is on the same tile
 if IsPlayerOnSameTile_EnemyOrNPC() = true
 {
+	if IsMenuVisible() = true
+	{
+		image_speed = 0
+	}
 	if global.CameraIsFading = false
 	{
 		//Activate

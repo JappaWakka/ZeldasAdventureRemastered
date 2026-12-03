@@ -9,4 +9,5 @@ if x >= 20 * tileWidth && x < 20 * tileWidth + tileWidth &&
 y >= 21 * tileHeight && y < 21 * tileHeight + tileHeight
 {
 	TriggerScriptName = "ShrineOfIllusion_BlackOrb"
+	DropsItemOnDefeat = "Nothing"
 }

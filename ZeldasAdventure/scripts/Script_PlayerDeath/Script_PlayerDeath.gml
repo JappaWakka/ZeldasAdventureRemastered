@@ -53,7 +53,10 @@ function PlayerDeath_Animation()
 	{
 		if audio_is_playing(SFX_Zelda_Death) = false
 		{
-			global.SwitchTracks = true
+			if instance_exists(Parent_DialogueTrigger_WaitUntilDialogueEnd) = false
+			{
+				global.SwitchTracks = true;
+			}
 			global.PlayerIsDead = false
 		}
 	}

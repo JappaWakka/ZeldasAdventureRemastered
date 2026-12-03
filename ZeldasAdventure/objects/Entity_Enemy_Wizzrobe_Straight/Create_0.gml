@@ -14,4 +14,5 @@ if x >= 20 * tileWidth && x < 20 * tileWidth + tileWidth &&
 y >= 23 * tileHeight && y < 23 * tileHeight + tileHeight
 {
 	TriggerScriptName = "ShrineOfIllusion_CompassIllusion"
+	DropsItemOnDefeat = "Nothing"
 }

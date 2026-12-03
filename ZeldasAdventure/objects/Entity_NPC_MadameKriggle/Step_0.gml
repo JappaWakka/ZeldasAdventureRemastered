@@ -7,60 +7,63 @@ if IsPlayerOnSameTile() = true
 	{
 		BoughtAllItems = true
 	}
-	if Register_Registered(Registers.MadameKriggle_Intro) = false
+	if global.CurrentDialogue_Asset = Dialog_None
 	{
-		if global.RemasteredMode = true
+		if Register_Registered(Registers.MadameKriggle_Intro) = false
 		{
-			if BoughtAllItems = false
+			if global.RemasteredMode = true
+			{
+				if BoughtAllItems = false
+				{
+					global.CurrentDialogue_Asset = Dialog_GreatWimbich_MadameKriggle_ApproachedAtLast
+					global.CurrentDialogue_ID = audio_play_sound_relative(global.CurrentDialogue_Asset,500,false)
+				}
+				else
+				{
+					global.CurrentDialogue_Asset = Dialog_GreatWimbich_MadameKriggle_WonderfulToSeeYou
+					global.CurrentDialogue_ID = audio_play_sound_relative(global.CurrentDialogue_Asset,500,false)
+					Register_Add(Registers.MadameKriggle_WonderfulToSeeYou,true)
+				}
+				Register_Add(Registers.MadameKriggle_Intro)
+			}
+			else
 			{
 				global.CurrentDialogue_Asset = Dialog_GreatWimbich_MadameKriggle_ApproachedAtLast
 				global.CurrentDialogue_ID = audio_play_sound_relative(global.CurrentDialogue_Asset,500,false)
+				Register_Add(Registers.MadameKriggle_Intro,true)
 			}
-			else
-			{
-				global.CurrentDialogue_Asset = Dialog_GreatWimbich_MadameKriggle_WonderfulToSeeYou
-				global.CurrentDialogue_ID = audio_play_sound_relative(global.CurrentDialogue_Asset,500,false)
-				Register_Add(Registers.MadameKriggle_WonderfulToSeeYou,true)
-			}
-			Register_Add(Registers.MadameKriggle_Intro)
+			
 		}
 		else
 		{
-			global.CurrentDialogue_Asset = Dialog_GreatWimbich_MadameKriggle_ApproachedAtLast
-			global.CurrentDialogue_ID = audio_play_sound_relative(global.CurrentDialogue_Asset,500,false)
-			Register_Add(Registers.MadameKriggle_Intro,true)
-		}
-		
-	}
-	else
-	{
-		if global.RemasteredMode = true and Register_Registered(Registers.LeftMagicStore) = true
-		{
-			if BoughtAllItems = false
+			if global.RemasteredMode = true and Register_Registered(Registers.LeftMagicStore) = true
 			{
-				if Register_Registered(Registers.MadameKriggle_TouchWhatYouWantToUse) = false
+				if BoughtAllItems = false
 				{
-					global.CurrentDialogue_Asset = Dialog_GreatWimbich_MadameKriggle_TouchWhatYouWantToUse
-					global.CurrentDialogue_ID = audio_play_sound_relative(global.CurrentDialogue_Asset,500,false)
-					Register_Add(Registers.MadameKriggle_TouchWhatYouWantToUse,true)
+					if Register_Registered(Registers.MadameKriggle_TouchWhatYouWantToUse) = false
+					{
+						global.CurrentDialogue_Asset = Dialog_GreatWimbich_MadameKriggle_TouchWhatYouWantToUse
+						global.CurrentDialogue_ID = audio_play_sound_relative(global.CurrentDialogue_Asset,500,false)
+						Register_Add(Registers.MadameKriggle_TouchWhatYouWantToUse,true)
+					}
+					else if Register_Registered(Registers.MadameKriggle_WonderfulToSeeYou) = false
+					{
+						global.CurrentDialogue_Asset = Dialog_GreatWimbich_MadameKriggle_WonderfulToSeeYou
+						global.CurrentDialogue_ID = audio_play_sound_relative(global.CurrentDialogue_Asset,500,false)
+						Register_Add(Registers.MadameKriggle_WonderfulToSeeYou,true)
+					}
 				}
-				else if Register_Registered(Registers.MadameKriggle_WonderfulToSeeYou) = false
+				else
 				{
-					global.CurrentDialogue_Asset = Dialog_GreatWimbich_MadameKriggle_WonderfulToSeeYou
-					global.CurrentDialogue_ID = audio_play_sound_relative(global.CurrentDialogue_Asset,500,false)
-					Register_Add(Registers.MadameKriggle_WonderfulToSeeYou,true)
+					if Register_Registered(Registers.MadameKriggle_WonderfulToSeeYou) = false
+					{
+						global.CurrentDialogue_Asset = Dialog_GreatWimbich_MadameKriggle_WonderfulToSeeYou
+						global.CurrentDialogue_ID = audio_play_sound_relative(global.CurrentDialogue_Asset,500,false)
+						Register_Add(Registers.MadameKriggle_WonderfulToSeeYou,true)
+					}
 				}
+				Register_Remove(Registers.LeftMagicStore)
 			}
-			else
-			{
-				if Register_Registered(Registers.MadameKriggle_WonderfulToSeeYou) = false
-				{
-					global.CurrentDialogue_Asset = Dialog_GreatWimbich_MadameKriggle_WonderfulToSeeYou
-					global.CurrentDialogue_ID = audio_play_sound_relative(global.CurrentDialogue_Asset,500,false)
-					Register_Add(Registers.MadameKriggle_WonderfulToSeeYou,true)
-				}
-			}
-			Register_Remove(Registers.LeftMagicStore)
 		}
 	}
 	

@@ -1,11 +1,11 @@
 {
   "$GMObject":"",
-  "%Name":"Entity_TempObject_UsedBlackOrb",
+  "%Name":"Entity_TempObject_UsedBlackOrb_Above",
   "eventList":[
     {"$GMEvent":"v1","%Name":"","collisionObjectId":null,"eventNum":0,"eventType":3,"isDnD":false,"name":"","resourceType":"GMEvent","resourceVersion":"2.0",},
   ],
   "managed":true,
-  "name":"Entity_TempObject_UsedBlackOrb",
+  "name":"Entity_TempObject_UsedBlackOrb_Above",
   "overriddenProperties":[],
   "parent":{
     "name":"TempObjects",

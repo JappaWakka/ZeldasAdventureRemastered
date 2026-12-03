@@ -12,9 +12,12 @@ if IsPlayerOnSameTile_EnemyOrNPC() = true && global.CameraIsFading = false and I
 			case 2:
 				CanContinue = script_execute(CurrentPattern[StepIndex][0],CurrentPattern[StepIndex][1],CurrentPattern[StepIndex][2]);
 				break;
-			//case 3:
-			//	CanContinue = script_execute(CurrentPattern[StepIndex][0],CurrentPattern[StepIndex][1],CurrentPattern[StepIndex][2],CurrentPattern[StepIndex][3]);
-			//	break;
+			case 3:
+				CanContinue = script_execute(CurrentPattern[StepIndex][0],CurrentPattern[StepIndex][1],CurrentPattern[StepIndex][2],CurrentPattern[StepIndex][3]);
+				break;
+			case 6:
+				CanContinue = script_execute(CurrentPattern[StepIndex][0],CurrentPattern[StepIndex][1],CurrentPattern[StepIndex][2],CurrentPattern[StepIndex][3],CurrentPattern[StepIndex][4],CurrentPattern[StepIndex][5],CurrentPattern[StepIndex][6]);
+				break;
 		}
 		if CanContinue = true
 		{

@@ -105,7 +105,7 @@ if IsPlayerOnSameTile() = true
 	}
 	else
 	{
-		if global.RemasteredMode = true and global.FadeAlpha = 0
+		if global.RemasteredMode = true and global.FadeAlpha < 64
 		{
 			if HasTalked = true
 			{

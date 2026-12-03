@@ -1,11 +1,13 @@
 {
   "$GMObject":"",
-  "%Name":"Entity_TempObject_UsedLadder",
+  "%Name":"Entity_TempObject_Platforms_Below",
   "eventList":[
+    {"$GMEvent":"v1","%Name":"","collisionObjectId":null,"eventNum":0,"eventType":0,"isDnD":false,"name":"","resourceType":"GMEvent","resourceVersion":"2.0",},
     {"$GMEvent":"v1","%Name":"","collisionObjectId":null,"eventNum":0,"eventType":3,"isDnD":false,"name":"","resourceType":"GMEvent","resourceVersion":"2.0",},
+    {"$GMEvent":"v1","%Name":"","collisionObjectId":null,"eventNum":0,"eventType":2,"isDnD":false,"name":"","resourceType":"GMEvent","resourceVersion":"2.0",},
   ],
   "managed":true,
-  "name":"Entity_TempObject_UsedLadder",
+  "name":"Entity_TempObject_Platforms_Below",
   "overriddenProperties":[],
   "parent":{
     "name":"TempObjects",
@@ -30,9 +32,9 @@
   "resourceVersion":"2.0",
   "solid":false,
   "spriteId":{
-    "name":"UsedItem_Ladder",
-    "path":"sprites/UsedItem_Ladder/UsedItem_Ladder.yy",
+    "name":"Shrine_Illusion_08_Platforms_Initial",
+    "path":"sprites/Shrine_Illusion_08_Platforms_Initial/Shrine_Illusion_08_Platforms_Initial.yy",
   },
   "spriteMaskId":null,
-  "visible":false,
+  "visible":true,
 }

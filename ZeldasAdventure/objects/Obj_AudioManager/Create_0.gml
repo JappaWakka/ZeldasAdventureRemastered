@@ -8,7 +8,7 @@ if !audio_group_is_loaded(AudioGroup_Music)
 	global.CurrentMusic_Asset = Music_Silence;
 	global.CurrentMusic_IntroLength = 0.25;
 	global.CurrentMusic_LoopLength = 0.25;
-	global.SwitchTracks = true;
+	global.SwitchTracks = false;
 		
 	global.Initialized = false; //Don't play any music yet
 	global.CameraIsPanning = true; //If global.CameraIsPanning is true, the player can't move (or make sounds)
@@ -39,7 +39,11 @@ if global.Initialized = true
 	{
 		global.CameraIsPanning = false; //Make the player able to move again
 		//Set the various global.CurrentMusic properties to the ones defined in the global.Music[x][y] array based on the current tile the player is on
-		Audio_SetCurrentMusic(global.Music[global.CurrentTile.x][global.CurrentTile.y])
+		Audio_StopMusic()
+		if instance_exists(Parent_DialogueTrigger) = false
+		{		
+			Audio_SetCurrentMusic(global.Music[global.CurrentTile.x][global.CurrentTile.y])
+		}
 	}
 	global.CurrentDialogue_Asset = Dialog_None;
 	global.CurrentDialogue_ID = audio_play_sound(Dialog_None,500,false);

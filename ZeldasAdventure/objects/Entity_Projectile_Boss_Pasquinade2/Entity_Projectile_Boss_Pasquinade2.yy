@@ -3,21 +3,20 @@
   "%Name":"Entity_Projectile_Boss_Pasquinade2",
   "eventList":[
     {"$GMEvent":"v1","%Name":"","collisionObjectId":null,"eventNum":2,"eventType":3,"isDnD":false,"name":"","resourceType":"GMEvent","resourceVersion":"2.0",},
-    {"$GMEvent":"v1","%Name":"","collisionObjectId":{"name":"Parent_Solid","path":"objects/Parent_Solid/Parent_Solid.yy",},"eventNum":0,"eventType":4,"isDnD":false,"name":"","resourceType":"GMEvent","resourceVersion":"2.0",},
+    {"$GMEvent":"v1","%Name":"","collisionObjectId":null,"eventNum":0,"eventType":3,"isDnD":false,"name":"","resourceType":"GMEvent","resourceVersion":"2.0",},
   ],
   "managed":true,
   "name":"Entity_Projectile_Boss_Pasquinade2",
   "overriddenProperties":[
-    {"$GMOverriddenProperty":"v1","%Name":"","name":"","objectId":{"name":"Entity_Parent_Projectile_Enemy","path":"objects/Entity_Parent_Projectile_Enemy/Entity_Parent_Projectile_Enemy.yy",},"propertyId":{"name":"Power","path":"objects/Entity_Parent_Projectile_Enemy/Entity_Parent_Projectile_Enemy.yy",},"resourceType":"GMOverriddenProperty","resourceVersion":"2.0","value":"82",},
-    {"$GMOverriddenProperty":"v1","%Name":"","name":"","objectId":{"name":"Entity_Parent_Projectile_Enemy","path":"objects/Entity_Parent_Projectile_Enemy/Entity_Parent_Projectile_Enemy.yy",},"propertyId":{"name":"ProjectileSpeed","path":"objects/Entity_Parent_Projectile_Enemy/Entity_Parent_Projectile_Enemy.yy",},"resourceType":"GMOverriddenProperty","resourceVersion":"2.0","value":"2.30",},
+    {"$GMOverriddenProperty":"v1","%Name":"","name":"","objectId":{"name":"Entity_Parent_Projectile_Pasquinade","path":"objects/Entity_Parent_Projectile_Pasquinade/Entity_Parent_Projectile_Pasquinade.yy",},"propertyId":{"name":"Power","path":"objects/Entity_Parent_Projectile_Pasquinade/Entity_Parent_Projectile_Pasquinade.yy",},"resourceType":"GMOverriddenProperty","resourceVersion":"2.0","value":"82",},
   ],
   "parent":{
     "name":"Projectiles_Enemy",
     "path":"folders/Objects/Entities/Projectiles_Enemy.yy",
   },
   "parentObjectId":{
-    "name":"Entity_Parent_Projectile_Enemy",
-    "path":"objects/Entity_Parent_Projectile_Enemy/Entity_Parent_Projectile_Enemy.yy",
+    "name":"Entity_Parent_Projectile_Pasquinade",
+    "path":"objects/Entity_Parent_Projectile_Pasquinade/Entity_Parent_Projectile_Pasquinade.yy",
   },
   "persistent":false,
   "physicsAngularDamping":0.1,

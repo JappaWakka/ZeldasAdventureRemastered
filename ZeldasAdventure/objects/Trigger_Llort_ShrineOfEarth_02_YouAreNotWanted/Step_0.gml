@@ -5,7 +5,7 @@ if IsPlayerOnSameTile() = true
 		instance_destroy()
 	}
 	
-	if Register_Registered(Registers.Llort_YouAreNotWanted) = false
+	if Register_Registered(Registers.Llort_YouAreNotWanted) = false and global.FadeAlpha < 64
 	{
 		if global.CurrentDialogue_Asset = Dialog_None
 		{

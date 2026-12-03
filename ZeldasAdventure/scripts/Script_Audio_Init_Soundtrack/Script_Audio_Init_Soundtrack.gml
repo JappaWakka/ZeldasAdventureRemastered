@@ -33,7 +33,7 @@ function Audio_Init_Soundtrack()
 		Shrine_Earth_Boss : {Asset : Music_Shrine_Earth_Boss, IntroLength : 1.751, LoopLength : 19.992},
 		Shrine_Earth_Regular : {Asset : Music_Shrine_Earth_Regular, IntroLength : 1.751, LoopLength : 305.749},
 		Shrine_Earth_Sign : {Asset : Music_Shrine_Earth_Sign, IntroLength : 1.751, LoopLength : 19.705},
-		Shrine_Illusion : {Asset : Music_Shrine_Illusion_Regular, IntroLength : 2.041, LoopLength : 59.904},
+		Shrine_Illusion : {Asset : Music_Shrine_Illusion_Regular, IntroLength : 1.757, LoopLength : 181.661},
 		Shrine_Illusion_Boss : {Asset : Music_Shrine_Illusion_Boss, IntroLength : 2.086, LoopLength : 17.935},
 		Shrine_Illusion_Sign : {Asset : Music_Shrine_Illusion_Sign, IntroLength : 5.684, LoopLength : 17.935},
 		Shrine_Air : {Asset : Music_Shrine_Air_Regular, IntroLength : 2.861, LoopLength : 109.002},

@@ -6,7 +6,7 @@
   "bbox_left":328,
   "bbox_right":339,
   "bbox_top":105,
-  "collisionKind":1,
+  "collisionKind":0,
   "collisionTolerance":0,
   "DynamicTexturePage":false,
   "edgeFiltering":false,

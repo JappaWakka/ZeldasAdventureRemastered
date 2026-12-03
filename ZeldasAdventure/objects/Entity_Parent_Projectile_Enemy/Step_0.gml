@@ -16,7 +16,7 @@ if IsPlayerOnSameTile() = true
 	}
 	else
 	{
-		//Activate
+		//Deactivate
 		visible = false;
 		speed = 0
 		image_speed = 0

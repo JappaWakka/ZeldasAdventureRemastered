@@ -1,24 +1,21 @@
 {
   "$GMObject":"",
-  "%Name":"Entity_NPC_BossBarrier_South",
+  "%Name":"Entity_TempObject_EarthBossDoor_South",
   "eventList":[
     {"$GMEvent":"v1","%Name":"","collisionObjectId":null,"eventNum":0,"eventType":0,"isDnD":false,"name":"","resourceType":"GMEvent","resourceVersion":"2.0",},
     {"$GMEvent":"v1","%Name":"","collisionObjectId":null,"eventNum":1,"eventType":3,"isDnD":false,"name":"","resourceType":"GMEvent","resourceVersion":"2.0",},
     {"$GMEvent":"v1","%Name":"","collisionObjectId":null,"eventNum":0,"eventType":3,"isDnD":false,"name":"","resourceType":"GMEvent","resourceVersion":"2.0",},
   ],
   "managed":true,
-  "name":"Entity_NPC_BossBarrier_South",
+  "name":"Entity_TempObject_EarthBossDoor_South",
   "overriddenProperties":[
     {"$GMOverriddenProperty":"v1","%Name":"","name":"","objectId":{"name":"Entity_Parent_NPC_Solid","path":"objects/Entity_Parent_NPC_Solid/Entity_Parent_NPC_Solid.yy",},"propertyId":{"name":"EnableAnimationAlarm","path":"objects/Entity_Parent_NPC_Solid/Entity_Parent_NPC_Solid.yy",},"resourceType":"GMOverriddenProperty","resourceVersion":"2.0","value":"False",},
   ],
   "parent":{
-    "name":"ShrineOfEarth",
-    "path":"folders/Objects/Entities/NPCs/ShrineOfEarth.yy",
+    "name":"TempObjects",
+    "path":"folders/Objects/Entities/TempObjects.yy",
   },
-  "parentObjectId":{
-    "name":"Entity_Parent_NPC_Solid",
-    "path":"objects/Entity_Parent_NPC_Solid/Entity_Parent_NPC_Solid.yy",
-  },
+  "parentObjectId":null,
   "persistent":false,
   "physicsAngularDamping":0.1,
   "physicsDensity":0.5,
@@ -37,8 +34,8 @@
   "resourceVersion":"2.0",
   "solid":true,
   "spriteId":{
-    "name":"Sprite_NPC_BossBarrier_South",
-    "path":"sprites/Sprite_NPC_BossBarrier_South/Sprite_NPC_BossBarrier_South.yy",
+    "name":"Shrine_Earth_21_BossDoor_South",
+    "path":"sprites/Shrine_Earth_21_BossDoor_South/Shrine_Earth_21_BossDoor_South.yy",
   },
   "spriteMaskId":null,
   "visible":true,

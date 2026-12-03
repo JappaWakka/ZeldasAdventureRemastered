@@ -93,7 +93,7 @@ function BossAI_SpeedRange(xPos,yPos,xGoal,yGoal)
 	return global.EnemySpeeds.Medium	
 }
 
-function BossAI_MoveToGoal(MoveToX,MoveToY)
+function BossAI_MoveToGoal(MoveToX,MoveToY,AnimSpeedIsMoveSpeed = true)
 {
 	if MoveToGoal[0] <> MoveToX + tileWidth * global.CurrentTile.x and MoveToGoal[1] <> MoveToY + tileHeight * global.CurrentTile.y
 	{
@@ -104,7 +104,14 @@ function BossAI_MoveToGoal(MoveToX,MoveToY)
 	if EnemyState != EnemyStates.Damaged
 	{
 		EnemyState = EnemyStates.Move
-		image_speed = MoveSpeed
+		if AnimSpeedIsMoveSpeed = true
+		{
+			image_speed = MoveSpeed
+		}
+		else
+		{
+			image_speed = 1
+		}
 		
 		if MoveToGoal[0] <> x or MoveToGoal[1] <> y
 		{
@@ -285,22 +292,18 @@ function BossAI_UseAttack(BossIndex)
 			break
 		case BossIndexes.Pasquinade1:
 			
-			if instance_number(Entity_Projectile_Boss_Pasquinade1) = 0 and EnemyState != EnemyStates.Attack
+			if instance_number(Entity_Projectile_Boss_Pasquinade1) = 0
 			{
 				BossAI_PlaySound(BossIndex)
+				var Projectile_1 = instance_create_layer(global.CurrentTile.x*tileWidth+120,global.CurrentTile.y*tileHeight+83,"Temporary_AboveForeground",Entity_Projectile_Boss_Pasquinade1)
+				Projectile_1.EndPosition = [global.CurrentTile.x*tileWidth+312,global.CurrentTile.y*tileHeight+83]
+				var Projectile_2 = instance_create_layer(global.CurrentTile.x*tileWidth+306,global.CurrentTile.y*tileHeight+94,"Temporary_AboveForeground",Entity_Projectile_Boss_Pasquinade1)
+				Projectile_2.EndPosition = [global.CurrentTile.x*tileWidth+306,global.CurrentTile.y*tileHeight+203]
+				var Projectile_3 = instance_create_layer(global.CurrentTile.x*tileWidth+80,global.CurrentTile.y*tileHeight+117,"Temporary_AboveForeground",Entity_Projectile_Boss_Pasquinade1)
+				Projectile_3.EndPosition = [global.CurrentTile.x*tileWidth+80,global.CurrentTile.y*tileHeight+93]
+				var Projectile_4 = instance_create_layer(global.CurrentTile.x*tileWidth+294,global.CurrentTile.y*tileHeight+183,"Temporary_AboveForeground",Entity_Projectile_Boss_Pasquinade1)
+				Projectile_4.EndPosition = [global.CurrentTile.x*tileWidth+66,global.CurrentTile.y*tileHeight+183]
 				EnemyState = EnemyStates.Attack
-				var Projectile_1 = instance_create_layer(120,83,"Temporary_AboveForeground",Entity_Projectile_Boss_Pasquinade1)
-				Projectile_1.direction = global.Directions.East
-				Projectile_1.EndPosition = [312,83]
-				var Projectile_2 = instance_create_layer(306,94,"Temporary_AboveForeground",Entity_Projectile_Boss_Pasquinade1)
-				Projectile_2.direction = global.Directions.South
-				Projectile_2.EndPosition = [306,203]
-				var Projectile_3 = instance_create_layer(80,117,"Temporary_AboveForeground",Entity_Projectile_Boss_Pasquinade1)
-				Projectile_3.direction = global.Directions.North
-				Projectile_3.EndPosition = [80,93]
-				var Projectile_4 = instance_create_layer(294,183,"Temporary_AboveForeground",Entity_Projectile_Boss_Pasquinade1)
-				Projectile_4.direction = global.Directions.West
-				Projectile_4.EndPosition = [66,183]
 				return true
 			}
 			
@@ -351,89 +354,89 @@ function BossAI_SetPattern(BossIndex)
 		case BossIndexes.Pasquinade1:
 			CurrentPattern = [
 				[BossAI_SetSpriteIndex,BossIndex,0],
-				[BossAI_SetHitBoxes,72,80,64,72,96,60],
+				[BossAI_SetHitBoxes,112,88,64,68,96,60],
 				[BossAI_AnimateInPlace,4],
 				[BossAI_SetSpriteIndex,BossIndex,1],
-				[BossAI_SetHitBoxes,72,80,64,72,90,60],
-				[BossAI_MoveToGoal,0,32],
+				[BossAI_SetHitBoxes,112,88,64,68,90,60],
+				[BossAI_MoveToGoal,0,32,false],
 				[BossAI_SetSpriteIndex,BossIndex,0],
-				[BossAI_SetHitBoxes,72,80,64,72,96,60],
+				[BossAI_SetHitBoxes,112,88,64,68,96,60],
 				[BossAI_AnimateInPlace,4],
 				[BossAI_SetSpriteIndex,BossIndex,2],
-				[BossAI_SetHitBoxes,128,80,120,72,84,92],
-				[BossAI_MoveToGoal,180,72],
+				[BossAI_SetHitBoxes,136,80,112,68,84,92],
+				[BossAI_MoveToGoal,180,72,false],
 				[BossAI_SetSpriteIndex,BossIndex,0],
-				[BossAI_SetHitBoxes,72,80,64,72,96,60],
+				[BossAI_SetHitBoxes,112,88,64,68,96,60],
 				[BossAI_AnimateInPlace,4],
 				[BossAI_SetSpriteIndex,BossIndex,1],
-				[BossAI_SetHitBoxes,72,80,64,72,90,60],
-				[BossAI_MoveToGoal,100,64],
+				[BossAI_SetHitBoxes,112,88,64,68,90,60],
+				[BossAI_MoveToGoal,100,64,false],
 				[BossAI_SetIsInvincible,true],
 				[BossAI_SetSpriteIndex,BossIndex,0],
-				[BossAI_SetHitBoxes,72,80,64,72,96,60],
+				[BossAI_SetHitBoxes,112,88,64,68,96,60],
 				[BossAI_AnimateInPlace,2],
 				[BossAI_SetSpriteIndex,BossIndex,1],
-				[BossAI_SetHitBoxes,72,80,64,72,90,60],
+				[BossAI_SetHitBoxes,112,88,64,68,90,60],
 				[BossAI_UseAttack,BossIndex],
 				[BossAI_SetIsInvincible,false],
 				[BossAI_AnimateInPlace,4],
 				[BossAI_SetSpriteIndex,BossIndex,1],
-				[BossAI_SetHitBoxes,72,80,64,72,90,60],
-				[BossAI_MoveToGoal,0,12],
+				[BossAI_SetHitBoxes,112,88,64,68,90,60],
+				[BossAI_MoveToGoal,0,12,false],
 				[BossAI_SetSpriteIndex,BossIndex,0],
-				[BossAI_SetHitBoxes,72,80,64,72,96,60],
+				[BossAI_SetHitBoxes,112,88,64,68,96,60],
 				[BossAI_AnimateInPlace,4],
 				[BossAI_SetSpriteIndex,BossIndex,1],
-				[BossAI_SetHitBoxes,72,80,64,72,90,60],
-				[BossAI_MoveToGoal,100,64],
+				[BossAI_SetHitBoxes,112,88,64,68,90,60],
+				[BossAI_MoveToGoal,100,64,false],
 				[BossAI_SetIsInvincible,true],
 				[BossAI_SetSpriteIndex,BossIndex,0],
-				[BossAI_SetHitBoxes,72,80,64,72,96,60],
+				[BossAI_SetHitBoxes,112,88,64,68,96,60],
 				[BossAI_AnimateInPlace,2],
 				[BossAI_SetSpriteIndex,BossIndex,1],
-				[BossAI_SetHitBoxes,72,80,64,72,90,60],
+				[BossAI_SetHitBoxes,112,88,64,68,90,60],
 				[BossAI_UseAttack,BossIndex],
 				[BossAI_SetIsInvincible,false],
 				[BossAI_AnimateInPlace,4],
 				[BossAI_SetSpriteIndex,BossIndex,1],
-				[BossAI_SetHitBoxes,72,80,64,72,90,60],
-				[BossAI_MoveToGoal,212,92],
+				[BossAI_SetHitBoxes,112,88,64,68,90,60],
+				[BossAI_MoveToGoal,212,92,false],
 				[BossAI_SetSpriteIndex,BossIndex,0],
-				[BossAI_SetHitBoxes,72,80,64,72,96,60],
+				[BossAI_SetHitBoxes,112,88,64,68,96,60],
 				[BossAI_AnimateInPlace,4],
 				[BossAI_SetSpriteIndex,BossIndex,1],
-				[BossAI_SetHitBoxes,72,80,64,72,90,60],
-				[BossAI_MoveToGoal,100,64],
+				[BossAI_SetHitBoxes,112,88,64,68,90,60],
+				[BossAI_MoveToGoal,100,64,false],
 				[BossAI_SetIsInvincible,true],
 				[BossAI_SetSpriteIndex,BossIndex,0],
-				[BossAI_SetHitBoxes,72,80,64,72,96,60],
+				[BossAI_SetHitBoxes,112,88,64,68,96,60],
 				[BossAI_AnimateInPlace,2],
 				[BossAI_SetSpriteIndex,BossIndex,1],
-				[BossAI_SetHitBoxes,72,80,64,72,90,60],
+				[BossAI_SetHitBoxes,112,88,64,68,90,60],
 				[BossAI_UseAttack,BossIndex],
 				[BossAI_SetIsInvincible,false],
 				[BossAI_AnimateInPlace,4],
 				[BossAI_SetSpriteIndex,BossIndex,1],
-				[BossAI_SetHitBoxes,72,80,64,72,90,60],
-				[BossAI_MoveToGoal,200,12],
+				[BossAI_SetHitBoxes,112,88,64,68,90,60],
+				[BossAI_MoveToGoal,200,12,false],
 				[BossAI_SetSpriteIndex,BossIndex,0],
-				[BossAI_SetHitBoxes,72,80,64,72,96,60],
+				[BossAI_SetHitBoxes,112,88,64,68,96,60],
 				[BossAI_AnimateInPlace,4],
 				[BossAI_SetSpriteIndex,BossIndex,1],
-				[BossAI_SetHitBoxes,72,80,64,72,90,60],
-				[BossAI_MoveToGoal,100,64],
+				[BossAI_SetHitBoxes,112,88,64,68,90,60],
+				[BossAI_MoveToGoal,100,64,false],
 				[BossAI_SetIsInvincible,true],
 				[BossAI_SetSpriteIndex,BossIndex,0],
-				[BossAI_SetHitBoxes,72,80,64,72,96,60],
+				[BossAI_SetHitBoxes,112,88,64,68,96,60],
 				[BossAI_AnimateInPlace,2],
 				[BossAI_SetSpriteIndex,BossIndex,1],
-				[BossAI_SetHitBoxes,72,80,64,72,90,60],
+				[BossAI_SetHitBoxes,112,88,64,68,90,60],
 				[BossAI_UseAttack,BossIndex],
 				[BossAI_SetIsInvincible,false],
 				[BossAI_AnimateInPlace,4],
 				[BossAI_SetSpriteIndex,BossIndex,1],
-				[BossAI_SetHitBoxes,72,80,64,72,90,60],
-				[BossAI_MoveToGoal,0,92],
+				[BossAI_SetHitBoxes,112,88,64,68,90,60],
+				[BossAI_MoveToGoal,0,92,false],
 				[BossAI_Wait,1]
 			]
 			break;

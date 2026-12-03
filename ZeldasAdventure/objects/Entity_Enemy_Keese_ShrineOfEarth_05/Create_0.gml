@@ -23,4 +23,5 @@ if x >= 9 * tileWidth && x < 9 * tileWidth + tileWidth &&
 y >= 36 * tileHeight && y < 36 * tileHeight + tileHeight
 {
 	TriggerScriptName = "ShrineOfEarth_CompassEarth"
+	DropsItemOnDefeat = "Nothing"
 }

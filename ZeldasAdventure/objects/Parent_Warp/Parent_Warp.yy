@@ -3,6 +3,7 @@
   "%Name":"Parent_Warp",
   "eventList":[
     {"$GMEvent":"v1","%Name":"","collisionObjectId":{"name":"Entity_Player","path":"objects/Entity_Player/Entity_Player.yy",},"eventNum":0,"eventType":4,"isDnD":false,"name":"","resourceType":"GMEvent","resourceVersion":"2.0",},
+    {"$GMEvent":"v1","%Name":"","collisionObjectId":{"name":"Entity_Collision_Player","path":"objects/Entity_Collision_Player/Entity_Collision_Player.yy",},"eventNum":0,"eventType":4,"isDnD":false,"name":"","resourceType":"GMEvent","resourceVersion":"2.0",},
   ],
   "managed":true,
   "name":"Parent_Warp",
@@ -27,6 +28,10 @@
   "physicsStartAwake":true,
   "properties":[
     {"$GMObjectProperty":"v2","%Name":"Triggered","filters":[],"listItems":[],"multiselect":false,"name":"Triggered","rangeEnabled":false,"rangeMax":10.0,"rangeMin":0.0,"resourceType":"GMObjectProperty","resourceVersion":"2.0","value":"0","varType":3,},
+    {"$GMObjectProperty":"v2","%Name":"CollisionObject","filters":[],"listItems":[
+        "\"Sprite\"",
+        "\"Collision\"",
+      ],"multiselect":false,"name":"CollisionObject","rangeEnabled":false,"rangeMax":10.0,"rangeMin":0.0,"resourceType":"GMObjectProperty","resourceVersion":"2.0","value":"\"Sprite\"","varType":6,},
   ],
   "resourceType":"GMObject",
   "resourceVersion":"2.0",

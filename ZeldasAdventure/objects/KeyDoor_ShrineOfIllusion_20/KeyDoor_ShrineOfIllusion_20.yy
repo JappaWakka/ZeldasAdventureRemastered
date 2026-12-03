@@ -2,7 +2,7 @@
   "$GMObject":"",
   "%Name":"KeyDoor_ShrineOfIllusion_20",
   "eventList":[
-    {"$GMEvent":"v1","%Name":"","collisionObjectId":{"name":"Entity_Collision_Player","path":"objects/Entity_Collision_Player/Entity_Collision_Player.yy",},"eventNum":0,"eventType":4,"isDnD":false,"name":"","resourceType":"GMEvent","resourceVersion":"2.0",},
+    {"$GMEvent":"v1","%Name":"","collisionObjectId":{"name":"Entity_Player","path":"objects/Entity_Player/Entity_Player.yy",},"eventNum":0,"eventType":4,"isDnD":false,"name":"","resourceType":"GMEvent","resourceVersion":"2.0",},
     {"$GMEvent":"v1","%Name":"","collisionObjectId":null,"eventNum":0,"eventType":0,"isDnD":false,"name":"","resourceType":"GMEvent","resourceVersion":"2.0",},
   ],
   "managed":true,
@@ -12,7 +12,10 @@
     "name":"KeyDoors",
     "path":"folders/Objects/SpecialCollisions/KeyDoors.yy",
   },
-  "parentObjectId":null,
+  "parentObjectId":{
+    "name":"Parent_Solid",
+    "path":"objects/Parent_Solid/Parent_Solid.yy",
+  },
   "persistent":false,
   "physicsAngularDamping":0.1,
   "physicsDensity":0.5,
@@ -29,7 +32,7 @@
   "properties":[],
   "resourceType":"GMObject",
   "resourceVersion":"2.0",
-  "solid":false,
+  "solid":true,
   "spriteId":{
     "name":"Shrine_Illusion_20_Collision_KeyDoor",
     "path":"sprites/Shrine_Illusion_20_Collision_KeyDoor/Shrine_Illusion_20_Collision_KeyDoor.yy",

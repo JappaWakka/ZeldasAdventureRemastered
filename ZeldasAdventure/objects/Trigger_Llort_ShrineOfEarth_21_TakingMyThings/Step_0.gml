@@ -5,7 +5,7 @@ if IsPlayerOnSameTile() = true
 		instance_destroy()
 	}
 	
-	if Register_Registered(Registers.Llort_TakingMyThings) = false
+	if Register_Registered(Registers.Llort_TakingMyThings) = false and global.FadeAlpha < 64
 	{
 		if global.CurrentDialogue_Asset = Dialog_None
 		{
@@ -38,6 +38,14 @@ if IsPlayerOnSameTile() = true
 				audio_pause_sound(global.CurrentDialogue_ID)
 			}
 			global.Subtitle = ""
+		}
+	}
+	else
+	{
+		if Register_Registered(Registers.Llort_TakingMyThings) = true
+		{
+			global.SwitchTracks = true
+			instance_destroy()
 		}
 	}
 }

@@ -10,5 +10,5 @@ if Register_Registered(Registers.Pasquinade_Defeated) = true
 }
 else
 {
-	BossAI_SetPattern(BossIndexes.Llort1)
+	BossAI_SetPattern(BossIndexes.Pasquinade1)
 }

@@ -70,7 +70,10 @@ function Camera_Pan()
 			if global.CurrentTile.x = 20 && global.CurrentTile.y = 24
 			{
 				DisablePlatformsObject = true
-				instance_activate_object(Entity_TempObject_Platforms)
+				if instance_exists(Entity_TempObject_Platforms_Below) = false
+				{
+					instance_activate_object(Entity_TempObject_Platforms_Below)
+				}
 			}
 			else
 			{
@@ -210,7 +213,10 @@ function Camera_Pan()
 					//Change music track
 					if audio_is_playing(SFX_Zelda_Death) = false
 					{
-						global.SwitchTracks = true;
+						if instance_exists(Parent_DialogueTrigger_WaitUntilDialogueEnd) = false
+						{
+							global.SwitchTracks = true;
+						}
 					}
 					if global.FadeAlpha = 0
 					{
@@ -266,7 +272,10 @@ function Camera_Pan()
 					}
 					if audio_is_playing(SFX_Zelda_Death) = false
 					{
-						global.SwitchTracks = true;
+						if instance_exists(Parent_DialogueTrigger_WaitUntilDialogueEnd) = false
+						{
+							global.SwitchTracks = true;
+						}
 					}
 					global.CameraIsPanning = false;
 					
@@ -369,9 +378,12 @@ function Camera_Pan()
 			//Disable Cycling Platforms Object after panning
 			if DisablePlatformsObject = true && global.CurrentTile.x != 20 && global.CurrentTile.y != 24
 			{
-				Entity_TempObject_Platforms.sprite_index = Shrine_Illusion_08_Platforms_Initial
-				instance_deactivate_object(Entity_TempObject_Platforms)
-				DisablePlatformsObject = false
+				if instance_exists(Entity_TempObject_Platforms_Below) = true
+				{
+					Entity_TempObject_Platforms_Below.sprite_index = Shrine_Illusion_08_Platforms_Initial
+					instance_deactivate_object(Entity_TempObject_Platforms_Below)
+					DisablePlatformsObject = false
+				}
 			}
 		}
 	}

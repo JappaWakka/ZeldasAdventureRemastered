@@ -71,7 +71,7 @@ if IsPlayerOnSameTile() = true
 	}
 	else
 	{
-		if global.RemasteredMode = true and global.FadeAlpha = 0
+		if global.RemasteredMode = true and global.FadeAlpha < 64
 		{
 			if Register_Registered(Registers.Yvonne) = true
 			{
@@ -88,7 +88,7 @@ if IsPlayerOnSameTile() = true
 		}
 		else
 		{
-			if Register_Registered(Registers.Yvonne) = true and global.FadeAlpha = 0
+			if Register_Registered(Registers.Yvonne) = true and global.FadeAlpha < 64
 			{
 				if Item_FindIndex(Treasures.Flute,0) = -1 and instance_exists(Entity_Pickup_Flute) = false
 				{

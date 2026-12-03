@@ -1,0 +1,17 @@
+speed 2.25 pixels per frame
+
+Projectile 1 (Top Left)
+start	120,83
+end		312,83
+
+Projectile 2 (Top Right)
+start	306,94
+end		306,203
+
+Projectile 3 (Bottom Left)
+start	80,177
+end		80,93
+
+Projectile 4 (Bottom Right)
+start	294,183
+end		66,183

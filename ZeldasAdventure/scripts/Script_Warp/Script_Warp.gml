@@ -7,7 +7,10 @@ function WarpTo(WarpArray, DeleteEnemiesIfDied = false, FadeSpeed = 12)
 	var PlayerFacing = WarpArray[4]
 	
 	//Set player's Speed variable to 0 to reset initial Slippery Floor speed
-	Entity_Collision_Player.Speed = 0
+	if instance_exists(Entity_Collision_Player) = true
+	{
+		Entity_Collision_Player.Speed = 0
+	}
 	
 	//If a warp just got triggered
 	if global.FadeProgress = 3
@@ -28,12 +31,12 @@ function WarpTo(WarpArray, DeleteEnemiesIfDied = false, FadeSpeed = 12)
 	if global.FadeProgress = 1
 	{
 		var DestinationX = PlayerX
-		if PlayerX = -1
+		if PlayerX = -1 and instance_exists(Entity_Collision_Player) = true
 		{
 			DestinationX = Entity_Collision_Player.x
 		}
 		var DestinationY = PlayerY
-		if PlayerY = -1
+		if PlayerY = -1 and instance_exists(Entity_Collision_Player) = true
 		{
 			DestinationY = Entity_Collision_Player.y
 		}
@@ -49,8 +52,11 @@ function WarpTo(WarpArray, DeleteEnemiesIfDied = false, FadeSpeed = 12)
 		
 		//Update location values and set fade speed
 		global.FadeSpeed = FadeSpeed;
-		Entity_Collision_Player.x = TileX * tileWidth + DestinationX;
-		Entity_Collision_Player.y = TileY * tileHeight + DestinationY;
+		if instance_exists(Entity_Collision_Player) = true
+		{
+			Entity_Collision_Player.x = TileX * tileWidth + DestinationX;
+			Entity_Collision_Player.y = TileY * tileHeight + DestinationY;
+		}
 		global.CurrentTile.x = TileX;
 		global.CurrentTile.y = TileY;
 		
@@ -86,7 +92,19 @@ function WarpTo(WarpArray, DeleteEnemiesIfDied = false, FadeSpeed = 12)
 		{
 			instance_destroy(Entity_Parent_Enemy)
 		}
-		
+		//Temporarily prevent cycling platforms from disappearing
+		if global.PreviousTile.x = 20 && global.PreviousTile.y = 24
+		{
+			DisablePlatformsObject = true
+			if instance_exists(Entity_TempObject_Platforms_Below) = false
+			{
+				instance_activate_object(Entity_TempObject_Platforms_Below)
+			}
+		}
+		else
+		{
+			DisablePlatformsObject = false
+		}
 		//Set player's rotation
 		if PlayerFacing != -1
 		{
@@ -113,7 +131,10 @@ function WarpTo(WarpArray, DeleteEnemiesIfDied = false, FadeSpeed = 12)
 			}
 		}
 		//Change music track
-		global.SwitchTracks = true;
+		if instance_exists(Parent_DialogueTrigger_WaitUntilDialogueEnd) = false
+		{
+			global.SwitchTracks = true;
+		}
 				
 		global.CameraIsPanning = false;
 		
@@ -121,6 +142,16 @@ function WarpTo(WarpArray, DeleteEnemiesIfDied = false, FadeSpeed = 12)
 	}
 	if global.FadeProgress = 2 //Finished warping
 	{
+		//Disable Cycling Platforms Object after panning
+		if DisablePlatformsObject = true && global.CurrentTile.x != 20 && global.CurrentTile.y != 24
+		{
+			if instance_exists(Entity_TempObject_Platforms_Below) = true
+			{
+				Entity_TempObject_Platforms_Below.sprite_index = Shrine_Illusion_08_Platforms_Initial
+				instance_deactivate_object(Entity_TempObject_Platforms_Below)
+				DisablePlatformsObject = false
+			}
+		}
 		//Set the player's acceleration when a Slippery Floor trigger is there or not
 		if instance_exists(SlipperyFloor) = true
 		{

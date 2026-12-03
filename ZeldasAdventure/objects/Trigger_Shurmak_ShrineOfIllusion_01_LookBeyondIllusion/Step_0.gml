@@ -5,7 +5,7 @@ if IsPlayerOnSameTile() = true
 		instance_destroy()
 	}
 	
-	if Register_Registered(Registers.Shurmak_LookBeyondIllusion) = false and global.FadeAlpha = 0
+	if Register_Registered(Registers.Shurmak_LookBeyondIllusion) = false and global.FadeAlpha < 64
 	{
 		if global.CurrentDialogue_Asset = Dialog_None
 		{
@@ -38,6 +38,14 @@ if IsPlayerOnSameTile() = true
 				audio_pause_sound(global.CurrentDialogue_ID)
 			}
 			global.Subtitle = ""
+		}
+	}
+	else
+	{
+		if Register_Registered(Registers.Shurmak_LookBeyondIllusion) = true
+		{
+			global.SwitchTracks = true
+			instance_destroy()
 		}
 	}
 }

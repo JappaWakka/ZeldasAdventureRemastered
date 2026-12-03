@@ -6,7 +6,9 @@
   ],
   "managed":true,
   "name":"Warp_ShrineOfIllusion_17_to_18",
-  "overriddenProperties":[],
+  "overriddenProperties":[
+    {"$GMOverriddenProperty":"v1","%Name":"","name":"","objectId":{"name":"Parent_Warp","path":"objects/Parent_Warp/Parent_Warp.yy",},"propertyId":{"name":"CollisionObject","path":"objects/Parent_Warp/Parent_Warp.yy",},"resourceType":"GMOverriddenProperty","resourceVersion":"2.0","value":"\"Collision\"",},
+  ],
   "parent":{
     "name":"ShrineOfIllusion",
     "path":"folders/Objects/Warps/Underworld/ShrineOfIllusion.yy",

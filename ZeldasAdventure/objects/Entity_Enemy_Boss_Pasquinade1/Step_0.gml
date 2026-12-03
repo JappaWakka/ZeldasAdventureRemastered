@@ -1,6 +1,10 @@
 //If the player is on the same tile
 if IsPlayerOnSameTile_EnemyOrNPC() = true
 {
+	if IsMenuVisible() = true
+	{
+		image_speed = 0
+	}
 	if global.CameraIsFading = false
 	{
 		//Activate
@@ -178,9 +182,9 @@ if EnemyState = EnemyStates.Damaged
 				{
 					DeathAnimationCounter -=1
 					timerIndex = 1
-					if DeathAnimationCounter = 1 and Register_Registered(Registers.Llort_Defeated) = false
+					if DeathAnimationCounter = 1 and Register_Registered(Registers.Pasquinade_Defeated) = false
 					{
-						Register_Add(Registers.Llort_Defeated)
+						Register_Add(Registers.Pasquinade_Defeated)
 					}
 				}
 				else
