@@ -1,9 +1,16 @@
 ///@description Boss Barrier NPC Step Event
-if IsPlayerOnSameTile() = true
+if global.RemasteredMode = true
 {
 	visible = true
 }
 else
 {
-	visible = false
+	if global.CameraIsPanning = true or IsPlayerOnSameTile() = false
+	{
+		visible = false
+	}
+	else
+	{
+		visible = true
+	}
 }

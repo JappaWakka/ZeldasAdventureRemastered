@@ -54,17 +54,31 @@ function Camera_Pan()
 			global.PreviousTile.x = global.CurrentTile.x
 			global.PreviousTile.y = global.CurrentTile.y
 			
+			//Keep enemy still until done panning/fading
+			if instance_exists(Entity_Parent_Enemy) = true
+			Entity_Parent_Enemy.speed = global.EnemySpeeds.Still;
+			
 			//Deactivate old tile, activate new tile
 			instance_destroy(Entity_Pickup_ItemDrops_All)
 			instance_destroy(Entity_Pickup_ItemDrops_CanBe5Rubies)
 			instance_destroy(Entity_Pickup_ItemDrops_GuaranteedHeart)
-			instance_deactivate_region(global.CurrentTile.x * tileWidth, global.CurrentTile.y * tileHeight, tileWidth, tileHeight,true,true)
+			instance_destroy(Entity_Parent_Projectile_Enemy)
+			instance_destroy(Entity_Parent_Projectile_Player)
+			instance_deactivate_layer("TileDialogueTriggers")
+			instance_deactivate_layer("SlipperyFloors")
+			instance_deactivate_object(Parent_DialogueTrigger)
+			
 			instance_activate_layer("CandleDarkness")
 			instance_activate_layer("TempObjects_Below")
 			instance_activate_layer("TempObjects_Above")
 			instance_activate_layer("SpecialCollisions")
+			instance_activate_layer("Enemies_AboveForeground")
+			instance_activate_layer("Enemies_BelowForeground")
 			instance_activate_object(Entity_Parent_Player)
 			instance_activate_region(Desired.x, Desired.y, tileWidth, tileHeight,true)
+			
+			//For resetting the positions of the enemies
+			HasPanned = true
 			
 			//Temporarily prevent cycling platforms from disappearing
 			if global.CurrentTile.x = 20 && global.CurrentTile.y = 24
@@ -106,7 +120,17 @@ function Camera_Pan()
 			//Set the player's acceleration when a Slippery Floor trigger is there or not
 			if instance_exists(SlipperyFloor) = true
 			{
-				Entity_Collision_Player.Acceleration = PlayerAcceleration_Slippery
+				with SlipperyFloor
+				{
+					if IsPlayerOnSameTile() = true
+					{
+						Entity_Collision_Player.Acceleration = PlayerAcceleration_Slippery
+					}
+					else
+					{
+						Entity_Collision_Player.Acceleration = PlayerBaseSpeed * Entity_Collision_Player.SpeedMultiplier
+					}
+				}				
 			}
 			else
 			{
@@ -245,6 +269,20 @@ function Camera_Pan()
 				}
 				if global.FadeProgress = 3
 				{
+					if instance_exists(Entity_Player) = true
+					{
+						with Entity_Player
+						{
+							if timeline_index = Timeline_Damage_Player
+							{
+								visible = true
+								timeline_running = false
+								timeline_index = -1
+								DamageDelay = 0
+								DistanceLeftToKnockBack = 0
+							}
+						}
+					}
 					if global.RemasteredMode = true
 					{
 						SetEnemyCannotTouchEdge = true
@@ -260,6 +298,33 @@ function Camera_Pan()
 				if global.FadeProgress = 1
 				{
 					camera_set_view_pos(view,Desired.x,Desired.y);
+					
+					if HasPanned = true
+					{
+						//Reset Enemies
+						if instance_exists(Entity_Parent_Enemy) = true
+						{
+							with Entity_Parent_Enemy
+							{
+								x = OriginX
+								y = OriginY
+								direction = global.Directions.North
+								image_index = 0
+							}
+						}
+						//Reset Path NPCs
+						if instance_exists(Entity_Parent_NPC_Path) = true
+						{
+							with Entity_Parent_NPC_Path
+							{
+								x = OriginX;
+								y = OriginY;
+								image_index = 0;
+								direction = global.Directions.North;
+							}
+						}
+						HasPanned = false
+					}
 				}
 				if global.FadeProgress = 2
 				{
@@ -365,6 +430,24 @@ function Camera_Pan()
 						}
 					}
 					global.CameraIsPanning = false;
+				}
+			}
+			else
+			{
+				if HasPanned = true
+				{
+					//Reset Enemies
+					if instance_exists(Entity_Parent_Enemy) = true
+					{
+						with Entity_Parent_Enemy
+						{
+							x = OriginX
+							y = OriginY
+							direction = global.Directions.North
+							image_index = 0
+						}
+					}
+					HasPanned = false
 				}
 			}
 			//Reset global.CandleUsed after panning

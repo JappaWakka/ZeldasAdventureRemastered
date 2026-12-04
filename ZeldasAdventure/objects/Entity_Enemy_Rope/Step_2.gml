@@ -1,5 +1,6 @@
-/// @description Player Uses the flute
+depth = GetCurrentDepth()
 
+/// @description Player Uses the flute
 if global.FluteUsed = true && audio_is_playing(SFX_Use_Flute) = false
 {
 	global.CanControlPlayer = true

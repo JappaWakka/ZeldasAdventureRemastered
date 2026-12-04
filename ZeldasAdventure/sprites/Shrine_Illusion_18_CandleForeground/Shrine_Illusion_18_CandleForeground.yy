@@ -12,14 +12,14 @@
   "edgeFiltering":false,
   "For3D":false,
   "frames":[
-    {"$GMSpriteFrame":"v1","%Name":"6a259e50-5699-4caa-858d-733c2fa7143a","name":"6a259e50-5699-4caa-858d-733c2fa7143a","resourceType":"GMSpriteFrame","resourceVersion":"2.0",},
+    {"$GMSpriteFrame":"v1","%Name":"86efdc5c-9cab-4280-a8e2-a5f976c625fc","name":"86efdc5c-9cab-4280-a8e2-a5f976c625fc","resourceType":"GMSpriteFrame","resourceVersion":"2.0",},
   ],
   "gridX":0,
   "gridY":0,
   "height":240,
   "HTile":false,
   "layers":[
-    {"$GMImageLayer":"","%Name":"693a0a25-8f38-47a6-bf88-5b19b84a0a9d","blendMode":0,"displayName":"default","isLocked":false,"name":"693a0a25-8f38-47a6-bf88-5b19b84a0a9d","opacity":100.0,"resourceType":"GMImageLayer","resourceVersion":"2.0","visible":true,},
+    {"$GMImageLayer":"","%Name":"00b28feb-e820-4fc2-8d9c-04c4d31574d9","blendMode":0,"displayName":"default","isLocked":false,"name":"00b28feb-e820-4fc2-8d9c-04c4d31574d9","opacity":100.0,"resourceType":"GMImageLayer","resourceVersion":"2.0","visible":true,},
   ],
   "name":"Shrine_Illusion_18_CandleForeground",
   "nineSlice":null,
@@ -69,8 +69,8 @@
     "tracks":[
       {"$GMSpriteFramesTrack":"","builtinName":0,"events":[],"inheritsTrackColour":true,"interpolation":1,"isCreationTrack":false,"keyframes":{"$KeyframeStore<SpriteFrameKeyframe>":"","Keyframes":[
             {"$Keyframe<SpriteFrameKeyframe>":"","Channels":{
-                "0":{"$SpriteFrameKeyframe":"","Id":{"name":"6a259e50-5699-4caa-858d-733c2fa7143a","path":"sprites/Shrine_Illusion_18_CandleForeground/Shrine_Illusion_18_CandleForeground.yy",},"resourceType":"SpriteFrameKeyframe","resourceVersion":"2.0",},
-              },"Disabled":false,"id":"c6131bd7-9371-43cc-b013-aba0dd93d125","IsCreationKey":false,"Key":0.0,"Length":1.0,"resourceType":"Keyframe<SpriteFrameKeyframe>","resourceVersion":"2.0","Stretch":false,},
+                "0":{"$SpriteFrameKeyframe":"","Id":{"name":"86efdc5c-9cab-4280-a8e2-a5f976c625fc","path":"sprites/Shrine_Illusion_18_CandleForeground/Shrine_Illusion_18_CandleForeground.yy",},"resourceType":"SpriteFrameKeyframe","resourceVersion":"2.0",},
+              },"Disabled":false,"id":"ef45f95e-ff3e-48ff-ad65-16d21d940de1","IsCreationKey":false,"Key":0.0,"Length":1.0,"resourceType":"Keyframe<SpriteFrameKeyframe>","resourceVersion":"2.0","Stretch":false,},
           ],"resourceType":"KeyframeStore<SpriteFrameKeyframe>","resourceVersion":"2.0",},"modifiers":[],"name":"frames","resourceType":"GMSpriteFramesTrack","resourceVersion":"2.0","spriteId":null,"trackColour":0,"tracks":[],"traits":0,},
     ],
     "visibleRange":null,

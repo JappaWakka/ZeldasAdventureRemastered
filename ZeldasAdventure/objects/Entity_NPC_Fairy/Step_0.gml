@@ -33,10 +33,6 @@ else
 			path_speed = 0
 			path_end()
 		}
-		x = OriginX;
-		y = OriginY;
-		image_index = 0;
-		direction = 90;
 	}
 	speed = global.EnemySpeeds.Still;
 	image_speed = 0;

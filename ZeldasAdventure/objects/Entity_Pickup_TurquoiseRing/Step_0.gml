@@ -1,9 +1,29 @@
-if IsPlayerOnSameTile() = true
+if global.RemasteredMode = true
 {
 	if Item_FindIndex(Spells.TurquoiseRing,1) = -1 
 	{
 		visible = true
-		
+	}
+}
+else
+{
+	if global.CameraIsPanning = true or IsPlayerOnSameTile() = false
+	{
+		visible = false
+	}
+	else
+	{
+		if Item_FindIndex(Spells.TurquoiseRing,1) = -1 
+		{
+			visible = true
+		}
+	}
+}
+
+if IsPlayerOnSameTile() = true
+{
+	if Item_FindIndex(Spells.TurquoiseRing,1) = -1 
+	{
 		if variable_instance_exists(id, "ItemCost")
 		{
 			if place_meeting(x,y,Entity_Player)
@@ -94,8 +114,7 @@ if IsPlayerOnSameTile() = true
 	}
 }
 else
-{   
-	visible = false
+{
 	if Item_FindIndex(Spells.TurquoiseRing,1) <> -1 
 	{
 		if variable_instance_exists(id, "ItemCost")

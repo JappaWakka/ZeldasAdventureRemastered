@@ -1,7 +1,22 @@
-///@description Default NPC Begin Step Event
-if IsPlayerOnSameTile_EnemyOrNPC() = true
+///@description NPC Begin Step Event
+if global.RemasteredMode = true
 {
 	visible = true
+}
+else
+{
+	if global.CameraIsPanning = true or IsPlayerOnSameTile_EnemyOrNPC() = false
+	{
+		visible = false
+	}
+	else
+	{
+		visible = true
+	}
+}
+
+if IsPlayerOnSameTile_EnemyOrNPC() = true
+{
 	if Animating = true
 	{
 		image_speed = d(ImageSpeed)
@@ -33,5 +48,4 @@ else
 		Animating = true
 	}
 	image_speed = 0
-	visible = false
 }

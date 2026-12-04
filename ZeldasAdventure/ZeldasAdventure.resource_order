@@ -1377,6 +1377,7 @@
     {"name":"EastForest_10_Below","order":9,"path":"sprites/EastForest_10_Below/EastForest_10_Below.yy",},
     {"name":"Enemy_Collision_Solid_48px","order":16,"path":"sprites/Enemy_Collision_Solid_48px/Enemy_Collision_Solid_48px.yy",},
     {"name":"Enemy_Collision_Solid_64px","order":17,"path":"sprites/Enemy_Collision_Solid_64px/Enemy_Collision_Solid_64px.yy",},
+    {"name":"Enemy_Collision_Solid_Stalfos","order":4,"path":"sprites/Enemy_Collision_Solid_Stalfos/Enemy_Collision_Solid_Stalfos.yy",},
     {"name":"ForestOfCanvula_02_Below","order":1,"path":"sprites/ForestOfCanvula_02_Below/ForestOfCanvula_02_Below.yy",},
     {"name":"ForestOfCanvula_03_Below","order":2,"path":"sprites/ForestOfCanvula_03_Below/ForestOfCanvula_03_Below.yy",},
     {"name":"ForestOfCanvula_04_Below","order":3,"path":"sprites/ForestOfCanvula_04_Below/ForestOfCanvula_04_Below.yy",},

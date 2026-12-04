@@ -1842,6 +1842,7 @@
     {"id":{"name":"EastForest_10_Below","path":"sprites/EastForest_10_Below/EastForest_10_Below.yy",},},
     {"id":{"name":"Enemy_Collision_Solid_48px","path":"sprites/Enemy_Collision_Solid_48px/Enemy_Collision_Solid_48px.yy",},},
     {"id":{"name":"Enemy_Collision_Solid_64px","path":"sprites/Enemy_Collision_Solid_64px/Enemy_Collision_Solid_64px.yy",},},
+    {"id":{"name":"Enemy_Collision_Solid_Stalfos","path":"sprites/Enemy_Collision_Solid_Stalfos/Enemy_Collision_Solid_Stalfos.yy",},},
     {"id":{"name":"ForestOfCanvula_01_Below","path":"sprites/ForestOfCanvula_01_Below/ForestOfCanvula_01_Below.yy",},},
     {"id":{"name":"ForestOfCanvula_02_Below","path":"sprites/ForestOfCanvula_02_Below/ForestOfCanvula_02_Below.yy",},},
     {"id":{"name":"ForestOfCanvula_03_Below","path":"sprites/ForestOfCanvula_03_Below/ForestOfCanvula_03_Below.yy",},},

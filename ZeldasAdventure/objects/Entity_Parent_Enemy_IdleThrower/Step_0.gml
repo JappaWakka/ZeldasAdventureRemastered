@@ -1,12 +1,27 @@
+if global.RemasteredMode = true
+{
+	visible = true
+}
+else
+{
+	if global.CameraIsPanning = true or IsPlayerOnSameTile_EnemyOrNPC() = false
+	{
+		visible = false
+	}
+	else
+	{
+		visible = true
+	}
+}
+
 //If the player is on the same tile
 if IsPlayerOnSameTile_EnemyOrNPC() = true && global.CameraIsFading = false
 {
 	//Activate
-	if visible = false
+	if EnemyState != EnemyStates.Attack and alarm[1] = -1
 	{
 		alarm_set(1, 2);
 	}
-	visible = true;
 	
 	//Wait for next attack
 	if image_speed = 1
@@ -210,7 +225,6 @@ if IsPlayerOnSameTile_EnemyOrNPC() = true && global.CameraIsFading = false
 else
 {
 	//Deactivate
-	visible = false
 	if IsMenuVisible() = false
 	{
 		if path_index != -1

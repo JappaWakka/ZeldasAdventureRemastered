@@ -48,8 +48,8 @@
     "path":"sprites/Sprite_Enemy_Stalfos_North/Sprite_Enemy_Stalfos_North.yy",
   },
   "spriteMaskId":{
-    "name":"Enemy_Collision_Solid_48px",
-    "path":"sprites/Enemy_Collision_Solid_48px/Enemy_Collision_Solid_48px.yy",
+    "name":"Enemy_Collision_Solid_Stalfos",
+    "path":"sprites/Enemy_Collision_Solid_Stalfos/Enemy_Collision_Solid_Stalfos.yy",
   },
   "visible":true,
 }

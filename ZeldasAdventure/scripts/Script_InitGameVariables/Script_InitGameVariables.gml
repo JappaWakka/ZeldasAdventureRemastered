@@ -133,6 +133,7 @@ function InitGameVariables()
 	global.CameraIsFading = false;
 	global.CameraPanSpeed = {x: 12, y: 8};
 	global.CandleUsed = false;
+	global.FluteUsed = false;
 	global.DesiredRubies = 0;
 	global.Subtitle = "";
 	global.CanControlPlayer = true;

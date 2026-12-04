@@ -1,15 +1,29 @@
+if global.RemasteredMode = true
+{
+	visible = true
+}
+else
+{
+	if global.CameraIsPanning = true
+	{
+		visible = false
+	}
+	else
+	{
+		visible = true
+	}
+}
+
 //If the player is on the same tile
 if IsPlayerOnSameTile_EnemyOrNPC() = true
 {
+	//Activate
 	if IsMenuVisible() = true
 	{
 		image_speed = 0
 	}
 	if global.CameraIsFading = false
-	{
-		//Activate
-		visible = true;
-		
+	{		
 		//Deal Damage to Player
 		if collision_ellipse(x + HitBox_Offset[0] - (HitBox_Attack[0]/2),y + HitBox_Offset[1] - (HitBox_Attack[1]/2),x + HitBox_Offset[0] + (HitBox_Attack[0]/2),y + HitBox_Offset[1] + (HitBox_Attack[1]/2),Entity_Player,true,true) and EnemyState != EnemyStates.Damaged and global.CanControlPlayer = true
 		{
@@ -145,7 +159,6 @@ if IsPlayerOnSameTile_EnemyOrNPC() = true
 else
 {
 	//Deactivate
-	visible = false
 	if IsMenuVisible() = false && global.CameraIsFading = false
 	{
 		CanContinue = false;

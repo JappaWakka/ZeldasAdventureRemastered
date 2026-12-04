@@ -12,9 +12,30 @@ function WarpTo(WarpArray, DeleteEnemiesIfDied = false, FadeSpeed = 12)
 		Entity_Collision_Player.Speed = 0
 	}
 	
+	//Keep enemy still until done panning/fading
+	if global.FadeProgress <> 2
+	{
+		if instance_exists(Entity_Parent_Enemy) = true
+		Entity_Parent_Enemy.speed = global.EnemySpeeds.Still;
+	}
+	
 	//If a warp just got triggered
 	if global.FadeProgress = 3
 	{
+		if instance_exists(Entity_Player) = true
+		{
+			with Entity_Player
+			{
+				if timeline_index = Timeline_Damage_Player
+				{
+					visible = true
+					timeline_running = false
+					timeline_index = -1
+					DamageDelay = 0
+					DistanceLeftToKnockBack = 0
+				}
+			}
+		}
 		if audio_is_playing(global.CurrentDialogue_ID)
 		{
 			audio_stop_sound(global.CurrentDialogue_ID)
@@ -45,10 +66,15 @@ function WarpTo(WarpArray, DeleteEnemiesIfDied = false, FadeSpeed = 12)
 		global.PreviousTile.x = global.CurrentTile.x
 		global.PreviousTile.y = global.CurrentTile.y
 		
-		//Destroy Item Drops
+		//Destroy Item Drops and Deactivate Some Layers
 		instance_destroy(Entity_Pickup_ItemDrops_All)
 		instance_destroy(Entity_Pickup_ItemDrops_CanBe5Rubies)
 		instance_destroy(Entity_Pickup_ItemDrops_GuaranteedHeart)
+		instance_destroy(Entity_Parent_Projectile_Enemy)
+		instance_destroy(Entity_Parent_Projectile_Player)
+		instance_deactivate_layer("TileDialogueTriggers")
+		instance_deactivate_layer("SlipperyFloors")
+		instance_deactivate_object(Parent_DialogueTrigger)
 		
 		//Update location values and set fade speed
 		global.FadeSpeed = FadeSpeed;
@@ -86,8 +112,35 @@ function WarpTo(WarpArray, DeleteEnemiesIfDied = false, FadeSpeed = 12)
 		instance_activate_layer("TempObjects_Below")
 		instance_activate_layer("TempObjects_Above")
 		instance_activate_layer("SpecialCollisions")
+		instance_activate_layer("Enemies_AboveForeground")
+		instance_activate_layer("Enemies_BelowForeground")
 		instance_activate_region(TileX * tileWidth, TileY * tileHeight, tileWidth, tileHeight, true)
 		instance_activate_object(Entity_Parent_Player)
+		
+		//Reset Enemies
+		if instance_exists(Entity_Parent_Enemy) = true
+		{
+			with Entity_Parent_Enemy
+			{
+				x = OriginX
+				y = OriginY
+				direction = global.Directions.North
+				image_index = 0
+			}
+		}
+		
+		//Reset Path NPCs
+		if instance_exists(Entity_Parent_NPC_Path) = true
+		{
+			with Entity_Parent_NPC_Path
+			{
+				x = OriginX;
+				y = OriginY;
+				image_index = 0;
+				direction = global.Directions.North;
+			}
+		}
+		
 		if DeleteEnemiesIfDied = true and global.PlayerIsDead = true and instance_exists(Entity_Parent_Enemy) = true
 		{
 			instance_destroy(Entity_Parent_Enemy)
@@ -155,7 +208,17 @@ function WarpTo(WarpArray, DeleteEnemiesIfDied = false, FadeSpeed = 12)
 		//Set the player's acceleration when a Slippery Floor trigger is there or not
 		if instance_exists(SlipperyFloor) = true
 		{
-			Entity_Collision_Player.Acceleration = PlayerAcceleration_Slippery
+			with SlipperyFloor
+			{
+				if IsPlayerOnSameTile() = true
+				{
+					Entity_Collision_Player.Acceleration = PlayerAcceleration_Slippery
+				}
+				else
+				{
+					Entity_Collision_Player.Acceleration = PlayerBaseSpeed * Entity_Collision_Player.SpeedMultiplier
+				}
+			}				
 		}
 		else
 		{

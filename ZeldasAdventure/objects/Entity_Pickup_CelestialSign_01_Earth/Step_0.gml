@@ -2,3 +2,19 @@ if Item_FindValue(CelestialSigns.Earth,2) <> -1
 {
 	instance_destroy()
 }
+
+if global.RemasteredMode = true
+{
+	visible = true
+}
+else
+{
+	if global.CameraIsPanning = true or IsPlayerOnSameTile() = false
+	{
+		visible = false
+	}
+	else
+	{
+		visible = true
+	}
+}

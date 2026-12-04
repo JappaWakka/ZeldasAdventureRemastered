@@ -26,15 +26,14 @@ else
 		{
 			sprite_index = StartSprite
 		}
-		x = OriginX;
-		y = OriginY;
-		image_index = 0;
-		direction = 90;
 	}
 	if EnableAnimationAlarm = true and Animating = false
 	{
 		Animating = true
 	}
 	image_speed = 0
-	visible = false
+	if global.RemasteredMode = false
+	{
+		visible = false
+	}
 }

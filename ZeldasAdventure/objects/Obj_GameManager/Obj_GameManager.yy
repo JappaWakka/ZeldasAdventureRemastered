@@ -45,6 +45,7 @@
     {"$GMObjectProperty":"v2","%Name":"DisablePlatformsObject","filters":[],"listItems":[],"multiselect":false,"name":"DisablePlatformsObject","rangeEnabled":false,"rangeMax":10.0,"rangeMin":0.0,"resourceType":"GMObjectProperty","resourceVersion":"2.0","value":"False","varType":3,},
     {"$GMObjectProperty":"v2","%Name":"EnemySound","filters":[],"listItems":[],"multiselect":false,"name":"EnemySound","rangeEnabled":false,"rangeMax":10.0,"rangeMin":0.0,"resourceType":"GMObjectProperty","resourceVersion":"2.0","value":"-1","varType":0,},
     {"$GMObjectProperty":"v2","%Name":"SetEnemyCannotTouchEdge","filters":[],"listItems":[],"multiselect":false,"name":"SetEnemyCannotTouchEdge","rangeEnabled":false,"rangeMax":10.0,"rangeMin":0.0,"resourceType":"GMObjectProperty","resourceVersion":"2.0","value":"0","varType":3,},
+    {"$GMObjectProperty":"v2","%Name":"HasPanned","filters":[],"listItems":[],"multiselect":false,"name":"HasPanned","rangeEnabled":false,"rangeMax":10.0,"rangeMin":0.0,"resourceType":"GMObjectProperty","resourceVersion":"2.0","value":"False","varType":3,},
   ],
   "resourceType":"GMObject",
   "resourceVersion":"2.0",
