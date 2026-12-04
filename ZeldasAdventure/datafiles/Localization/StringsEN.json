@@ -449,14 +449,14 @@
 			"GreatWimbich": {
 				"TownMerchant": {
 					"ForThirtySuns": {					
-						"Line01": "Town Merchant: For thirty suns my husband and I",
+						"Line01": "Town Merchant: For thirty suns my husband\nand I",
 						"Line02": "ran the great locksmith forge for Warbane.",
 						"Line03": "Then Ganon came and pressed Warbane into service",
 						"Line04": "for his own evil plans.",
 						"Line05": "The forge was closed.",
 						"Line06": "Warbane built a fortified retreat of his own",
-						"Line07": "somewhere off in the Forest of Canvula to the north.",
-						"Line08": "We were left with nothing but these trinkets to sell!",
+						"Line07": "somewhere off in the Forest of Canvula\nto the north.",
+						"Line08": "We were left with nothing but these\ntrinkets to sell!",
 						"Line09": "Perhaps they will be of use to you in the underground.",
 						"Line10": "I can not give them up cheap."
 					},
