@@ -1,7 +1,7 @@
 function GetCurrentDepth(player = false)
 {
 	var TileY = global.CurrentTile.y * tileHeight
-	var Depth = 101700
+	var Depth = 101600
 	if player = false
 	{
 		return Depth - (y - TileY)

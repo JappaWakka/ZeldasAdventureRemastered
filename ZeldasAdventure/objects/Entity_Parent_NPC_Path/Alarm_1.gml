@@ -116,6 +116,7 @@ if IsPlayerOnSameTile_EnemyOrNPC() = true && global.CameraIsFading = false && NP
 }
 else
 {
+	image_speed = 0
 	alarm_set(1, 1);
 }
 

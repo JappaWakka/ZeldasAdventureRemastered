@@ -17,7 +17,6 @@ else
 	if IsMenuVisible() = false
 	{
 		CanContinue = false;
-		FrameIndex = 0;
 		if NPCState = NPCStates.StopPath
 		{
 			NPCState = NPCStates.Idle

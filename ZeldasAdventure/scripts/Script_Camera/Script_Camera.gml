@@ -321,6 +321,7 @@ function Camera_Pan()
 								y = OriginY;
 								image_index = 0;
 								direction = global.Directions.North;
+								FrameIndex = 0;
 							}
 						}
 						HasPanned = false
@@ -448,6 +449,18 @@ function Camera_Pan()
 						}
 					}
 					HasPanned = false
+					//Reset Path NPCs
+					if instance_exists(Entity_Parent_NPC_Path) = true
+					{
+						with Entity_Parent_NPC_Path
+						{
+							x = OriginX;
+							y = OriginY;
+							image_index = 0;
+							direction = global.Directions.North;
+							FrameIndex = 0;
+						}
+					}
 				}
 			}
 			//Reset global.CandleUsed after panning

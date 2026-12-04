@@ -6,3 +6,5 @@ visible = false
 Animating = false
 StartSprite = Sprite_NPC_WalkingMan1_West
 NPCPath_GreatWimbich_02_WalkingMan()
+
+ForegroundClippingSurface = -1; //initialize the surface variable

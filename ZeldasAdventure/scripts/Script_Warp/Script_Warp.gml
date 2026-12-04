@@ -138,6 +138,7 @@ function WarpTo(WarpArray, DeleteEnemiesIfDied = false, FadeSpeed = 12)
 				y = OriginY;
 				image_index = 0;
 				direction = global.Directions.North;
+				FrameIndex = 0;
 			}
 		}
 		
