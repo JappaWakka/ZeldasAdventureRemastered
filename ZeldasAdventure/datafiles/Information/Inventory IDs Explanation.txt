@@ -1,0 +1,102 @@
+Save Data Path (Windows): "%LocalAppData%\ZeldasAdventure\SaveData.ini"
+Keybindings Path (Windows): "%LocalAppData%\ZeldasAdventure\KeyBindings.json"
+
+What the Inventory IDs correspond to in the Save Data:
+
+ID		Item Name							If this is empty, the item has vanilla functionality
+---------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+		[Retail Content]
+
+		''Treasures
+0 			Flowers							'' Not Functional Yet
+1 			Ticket 1                    	'' Not Functional Yet
+2 			Candle                      	'' 
+3 			Earth Compass               	'' 
+4 			Illusion Compass            	'' 
+5 			Air Compass                 	'' Not Functional Yet
+6 			Destiny Compass             	'' Not Functional Yet
+7 			Water Compass               	'' Not Functional Yet
+8 			Strength Compass            	'' Not Functional Yet
+9 			Fire Compass                	'' Not Functional Yet
+10			Diamond                     	'' Not Functional Yet
+11			Flute                       	'' 
+12			Knife                       	'' 
+13			Harp                        	'' 
+14			Ticket 2                    	'' Not Functional Yet
+15			Life Potion                 	'' 
+16			Earth Map                   	'' 
+17			Illusion Map                	'' 
+18			Air Map                     	'' Not Functional Yet
+19			Destiny Map                 	'' Not Functional Yet
+20			Water Map                   	'' Not Functional Yet
+21			Strength Map                	'' Not Functional Yet
+22			Fire Map                    	'' Not Functional Yet
+23			Carpet                      	'' Not Functional Yet
+24			Magic Shield                	'' 
+25			Bell                        	'' Not Functional Yet
+26			Raft                        	'' Not Functional Yet
+27			Red Boots                   	'' 
+28			Zola Repellent              	'' Not Functional Yet
+29			Red Ribbon                  	'' Not Functional Yet
+30			Rubies                      	'' 
+31			Vial of Wind                	'' Not Functional Yet
+32			Golden Boots                	'' Remastered Mode - Makes the Player walk 1.5 times faster when equipped
+33			Ladder                      	'' 
+34			Bone                        	'' 
+35			Black Orb                   	'' 
+36			Plank                       	'' Not Functional Yet
+37			Coal                        	'' 
+38			Empty Pitcher               	'' 
+39			Full Pitcher                	'' 
+
+		''Spells                        	   
+0 			Wand                        	'' 
+1 			Bow and Arrow               	'' Not Functional Yet
+2 			Broadsword                  	'' 
+3 			Calm / Spell of Calm        	'' 
+4 			Feather                     	'' 
+5 			Rings of Fire               	'' 
+6 			Firestorm                   	'' 
+7 			Gold Necklace               	'' Not Functional Yet
+8 			Hammer                      	'' Not Functional Yet
+9 			Jade Amulet                 	'' 
+10			Joust                       	'' Not Functional Yet
+11			Jade Ring                   	'' 
+12			Dagger                      	'' 
+13			Noise Spell                 	'' 
+14			Pyros                       	'' 
+15			Roar Stick                  	'' Not Functional Yet
+16			Short Axe                   	'' 
+17			Turquoise Ring              	'' 
+18			Boomerang                   	'' 
+
+		''Celestial Signs               	   
+0			Celestial Sign of Earth     	'' 
+1			Celestial Sign of Illusion  	'' 
+2			Celestial Sign of Air       	'' 
+3			Celestial Sign of Destiny   	'' 
+4			Celestial Sign of Water     	'' 
+5			Celestial Sign of Strength  	'' 
+6			Celestial Sign of Fire      	'' 
+
+		[Cut Content]                   	   
+
+		''Treasures                     	   
+40			Vial of Acid                	'' Not Functional Yet
+41			Alligator Shoes             	'' Not Functional Yet
+42			Brown Jar                   	'' Not Functional Yet
+43			Brush                       	'' Not Functional Yet
+44			Raw Steak                   	'' Not Functional Yet
+45			Gold Trumpet                	'' Not Functional Yet
+46			Fishing Net                 	'' Not Functional Yet
+47			White Orb / White Orbs      	'' Not Functional Yet
+48			Scroll                      	'' Not Functional Yet
+49			Wooden Spoon                	'' Not Functional Yet
+50			Silver Trumpet              	'' Not Functional Yet
+											
+		''Spells                        	   
+19			Hourglass                   	'' Not Functional Yet
+20			Leather Book                	'' Not Functional Yet
+21			Energy Orb                  	'' Not Functional Yet
+22			Opal Amulet                 	'' Not Functional Yet
+23			Trident                     	'' Not Functional Yet
