@@ -48,12 +48,12 @@ function Settings_Discard()
 	
 	//Reset Game Menu (2)
 	var CurrentGrid = Menu_Pages[2]
-	CurrentGrid[# 3, 0] = real(global.Fullscreen)
-	CurrentGrid[# 3, 1] = global.WindowScale - 1
-	CurrentGrid[# 3, 2] = real(global.RemasteredMode)
-	CurrentGrid[# 3, 3] = real(global.ShowSubtitles)
+	CurrentGrid[# 3, 0] = real(global.RemasteredMode)
+	CurrentGrid[# 3, 1] = real(global.Fullscreen)
+	CurrentGrid[# 3, 2] = global.AspectRatio
+	CurrentGrid[# 3, 3] = global.WindowScale - 1
 	CurrentGrid[# 3, 4] = global.CurrentLanguage
-	CurrentGrid[# 3, 5] = global.AspectRatio
+	CurrentGrid[# 3, 5] = real(global.ShowSubtitles)
 	
 	//Reset Audio Menu (3)
 	CurrentGrid = Menu_Pages[3]
