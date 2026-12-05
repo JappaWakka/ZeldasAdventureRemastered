@@ -79,12 +79,12 @@ ID		Internal Variable Name					What the game thinks happened if the ID is added 
 58		MadameKriggle_TouchWhatYouWantToUse		''Madame Kriggle has spoken upon entering her Magic Shop for the second time (Remastered Mode)
 59		MadameKriggle_WonderfulToSeeYou			''Madame Kriggle has spoken upon entering her Magic Shop for the third time or if you bought all items (Remastered Mode)
 60		MadameKriggle_AfterBuySpell				''Madame Kriggle has spoken after buying an item from her
-61		WimbichSmithy_Intro						''Great Wimbich Smithy has spoken upon entering his establishment for the first time
-62		WimbichSmithy_ChooseItemAndHurry		''Great Wimbich Smithy has spoken upon entering his establishment for the second time (Remastered Mode)
-63		WimbichSmithy_Coal						''Great Wimbich Smithy has spoken and given you a Diamond after giving him Coal
-64		TownMerchant_ForThirtySuns				''Great Wimbich Town Merchant has spoken upon entering the tile she is on for the first time
-65		TownMerchant_KindaTiredToday			''Great Wimbich Town Merchant has spoken upon entering the tile she is on for the second time (Remastered Mode)
-66		TwinFather_WelcomeToMyHome				''Twins' Father has spoken his introduction dialogue upon entering his house for the first time
+61		TownMerchant_ForThirtySuns				''Great Wimbich Town Merchant has spoken upon entering the tile she is on for the first time
+62		TownMerchant_KindaTiredToday			''Great Wimbich Town Merchant has spoken upon entering the tile she is on for the second time (Remastered Mode)
+63		TwinFather_WelcomeToMyHome				''Twins' Father has spoken his introduction dialogue upon entering his house for the first time
+64		WimbichSmithy_Intro						''Great Wimbich Smithy has spoken upon entering his establishment for the first time
+65		WimbichSmithy_ChooseItemAndHurry		''Great Wimbich Smithy has spoken upon entering his establishment for the second time (Remastered Mode)
+66		WimbichSmithy_Coal						''Great Wimbich Smithy has spoken and given you a Diamond after giving him Coal
 67		TwinFather_CoalAndRubies				''Twins' Father has given the hint about Coal and Diamonds after his introduction (Remastered Mode)
 68		TwinFather_VaguelyFamiliar				''Twins' Father has spoken upon entering his house for the second time (Remastered Mode)
 69		Yvonne									''Yvonne has spoken and at the end of her dialogue has given you the Flute
@@ -107,3 +107,35 @@ ID		Internal Variable Name					What the game thinks happened if the ID is added 
 82		KronThePegleg_ItemForSale				''Kron the Pegleg has offered his Life Potion for sale if you don't have one already (Remastered Mode)
 83		YalzanTheStern_PaidFee					''Yalzan the Stern has been paid the fee for passing through the gate at the Plain of Donora
 84		YalzanTheStern_Attacked					''Yalzan the Stern near the Plain of Donora gate has been attacked, raising the price (Remastered Mode)
+
+		''Ubato Hills
+85		Ethera_WhatFoolishHumanComesThisWay		''Ethera the Ghost Lady has spoken her introduction dialogue
+86		Ethera_BegoneLittleCreature				''Ethera the Ghost Lady has spoken her alternative dialogue (Remastered Mode)
+
+		''Verna
+87		Gwynla_YouLookTiredMyLady               ''Gwynla has spoken and gives you the Noise spell
+88		Lonlyn_Greetings                        ''Lonlyn the Farmer has started speaking his introduction dialogue
+89		Lonlyn_HasGivenMoney                    ''Lonlyn the Farmer has finished speaking his introduction dialogue and has given you 25 rubies
+90		Lonlyn_CannotHelpYou                    ''Lonlyn the Farmer has spoken his alternative dialogue (Remastered Mode)
+91		Merribal_FirstSong						''Merribal the Bard has sung his first song
+92		Merribal_SecondSong                     ''Merribal the Bard has sung his second song
+93		Merribal_BeautifulWeather               ''Merribal the Bard has spoken his last dialogue (Remastered Mode)
+94		SquireGrip_WelcomeToOurFairVillage		''Squire Grip has spoken his introduction dialogue
+95		SquireGrip_YouMustLikeOurVillage		''Squire Grip has spoken one of his alternative dialogues (Remastered Mode)
+96		SquireGrip_SoBusyGotToGo				''Squire Grip has spoken the other one of his alternative dialogues and will be removed from the map when you're not on the tile he's on (Remastered Mode)
+	
+		''Shrine of Illusion
+97 		BlackOrb_Placed                         ''The Black Orb has been placed on the pedestal to open the gates to the next room
+98 		Door_PolsVoice                          ''The gates east and west of the Pols Voice have been opened (normally this happens when you defeat the Pols Voice)
+99 		Door_Stalfos_03                         ''The previously invisible doors have appeared in the first Shrine of Illusion room with Stalfos in it (normally this happens when you defeat all the Stalfos in the room)
+100		Door_Stalfos_19                         ''The spikes have disappeared in the last Shrine of Illusion room with Stalfos in it (normally this happens when you defeat all the Stalfos in the room)
+101		Door_Vire                               ''The red curtains in one of the rooms with a Vire in it have been opened (normally this happens when you defeat that Vire)
+102		KeyDoor_17                              ''One of your Keys have been used on the door in the room where Pasquinade briefly speaks to you
+103		KeyDoor_20                              ''One of your Keys have been used on the door in one of the rooms with Molluskas in it
+104		Key_Molluska                            ''You've picked up a Key that appeared when you defeated the Molluskas in a certain room
+105		Key_Vire                                ''You've picked up a Key that appeared when you defeated the Vire in a certain room
+106		Knife_Used                              ''The Knife has been used to cut a hole in the canvas in the first room with two Goriyas in it
+107		Pasquinade_LookToYourHeart              ''Pasquinade has spoken when briefly encountered before the boss tile
+108		Pasquinade_WelcomeMyLovely              ''Pasquinade has spoken upon entering the boss tile, starting the battle
+109		Pasquinade_Defeated                     ''Pasquinade has been defeated, opening the entrance to the room that the Celestial Sign of Illusion is kept in
+110		Shurmak_LookBeyondIllusion              ''Shurmak has given her advice at the start of the Shrine of Illusion
