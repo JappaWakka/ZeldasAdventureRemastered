@@ -93,7 +93,7 @@ function UI_SettingsMenu_Tooltip(MenuIndex,TextIndex)
 	switch MenuIndex
 	{
 		case 2: //Settings - Game
-		if TextIndex = 2
+			if TextIndex = 0
 		{
 			return Localize.UI.SettingsMenu.GameSubMenu.RemasteredModeHint //"Action 1 = Use Weapon, Action 2 = Use Treasure, Restored cut content, Action Button 2 replaces Ruby item etc."
 		}
