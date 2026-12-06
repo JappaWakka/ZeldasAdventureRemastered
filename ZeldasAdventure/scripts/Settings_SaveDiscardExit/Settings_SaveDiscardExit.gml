@@ -111,6 +111,6 @@ function Settings_ExitToMain()
 	global.FadeProgress = 0;
 	IsFading = true;
 	NextPage = Menu_Page.Main;
-	SavedSettings = false;
+	SavedSettings = true;
 	
 }

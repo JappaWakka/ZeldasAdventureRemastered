@@ -146,4 +146,4 @@ ResetPlayerVariables()
 
 Settings_Update()
 
-SavedSettings = false
+SavedSettings = true

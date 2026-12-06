@@ -560,7 +560,7 @@ else //Settings Menu
 						{
 							Settings_Update()
 						}
-						SavedSettings = false
+						SavedSettings = true
 						//Return to Main Menu
 						global.FadeSpeed = 16;
 						global.FadeProgress = 0;

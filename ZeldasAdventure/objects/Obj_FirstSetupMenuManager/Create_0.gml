@@ -49,4 +49,4 @@ FirstChangeDone = false
 
 Settings_Update()
 
-SavedSettings = false
+SavedSettings = true
