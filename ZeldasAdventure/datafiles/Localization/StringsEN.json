@@ -37,7 +37,8 @@
 				"AudioVolume": "Audio Volume",
 				"Controls": "Controls",
 				"ResetSettings": "Reset Settings",
-				"SaveSettings": "Save Settings"
+				"SaveSettings": "Save Settings",
+				"UnsavedChangesHint": "There are unsaved changes.\nIf you exit this menu, they will be discarded."
 			},
 			"GameSubMenu": {
 				"ToggleOff": "Off",

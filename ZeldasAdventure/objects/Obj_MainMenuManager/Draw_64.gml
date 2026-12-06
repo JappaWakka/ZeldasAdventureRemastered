@@ -582,7 +582,7 @@ else //Settings Menu
 	//Draw Tooltip
 	var TooltipText = UI_SettingsMenu_Tooltip(PageIndex,Menu_CurrentEntry[PageIndex])
 	draw_set_halign(fa_center);
-	draw_set_valign(fa_bottom);
+	draw_set_valign(fa_top);
 	
 	var DrawColor = make_color_rgb(141,48,18);
 	var ToolTipFont = Font_Subtitles_1x
@@ -612,7 +612,14 @@ else //Settings Menu
 	}
 	
 	draw_set_font(ToolTipFont);
-	draw_text_ext_transformed_color(ViewWidth / 2, ViewHeight - 28, string(TooltipText), 12 * global.WindowScale, ViewWidth * global.WindowScale * 0.73, 1 / global.WindowScale, 1 / global.WindowScale, 0, DrawColor, DrawColor, DrawColor, DrawColor, 1);
+	
+	var OneStringHeight = string_height_ext("TEXT",12 * global.WindowScale,ViewWidth * global.WindowScale * 0.73)
+	var StringHeight = string_height_ext(TooltipText,12 * global.WindowScale,ViewWidth * global.WindowScale * 0.73)
+	if StringHeight < 3 * OneStringHeight
+	{
+		StringHeight = 3 * OneStringHeight
+	}
+	draw_text_ext_transformed_color(ViewWidth / 2, ViewHeight - 28 - (1 / global.WindowScale * StringHeight), string(TooltipText), 12 * global.WindowScale, ViewWidth * global.WindowScale * 0.73, 1 / global.WindowScale, 1 / global.WindowScale, 0, DrawColor, DrawColor, DrawColor, DrawColor, 1);
 	
 	draw_set_halign(fa_left);
 	draw_set_valign(fa_top);	

@@ -37,7 +37,8 @@
 				"AudioVolume": "Lautstärke",
 				"Controls": "Steuerung",
 				"ResetSettings": "Voreinstellungen",
-				"SaveSettings": "Speichern"
+				"SaveSettings": "Speichern",
+				"UnsavedChangesHint": "Es gibt nicht gespeicherte Änderungen.\nWenn du dieses Menü verlässt, gehen diese verloren."
 			},
 			"GameSubMenu": {
 				"ToggleOff": "Aus",

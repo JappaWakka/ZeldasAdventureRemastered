@@ -37,7 +37,8 @@
 				"AudioVolume": "Geluidsvolume",
 				"Controls": "Besturing",
 				"ResetSettings": "Opties Herstellen",
-				"SaveSettings": "Opties Opslaan"
+				"SaveSettings": "Opties Opslaan",
+				"UnsavedChangesHint": "Er zijn nog niet opgeslagen wijzigingen.\nAls je dit menu verlaat, gaan deze verloren."
 			},
 			"GameSubMenu": {
 				"ToggleOff": "Uit",

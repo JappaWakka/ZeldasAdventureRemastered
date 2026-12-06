@@ -92,11 +92,18 @@ function UI_SettingsMenu_Tooltip(MenuIndex,TextIndex)
 {		
 	switch MenuIndex
 	{
+		case 1: //Settings - Main
+			if SavedSettings = false
+			{
+				return Localize.UI.SettingsMenu.MainSubMenu.UnsavedChangesHint //"There are unsaved changes.\nIf you exit this menu, they will be discarded."
+			}
+			
+		break
 		case 2: //Settings - Game
 			if TextIndex = 0
-		{
-			return Localize.UI.SettingsMenu.GameSubMenu.RemasteredModeHint //"Action 1 = Use Weapon, Action 2 = Use Treasure, Restored cut content, Action Button 2 replaces Ruby item etc."
-		}
+			{
+				return Localize.UI.SettingsMenu.GameSubMenu.RemasteredModeHint //"Action 1 = Use Weapon, Action 2 = Use Treasure, Restored cut content, Action Button 2 replaces Ruby item etc."
+			}
 		break
 	}
 	return ""
