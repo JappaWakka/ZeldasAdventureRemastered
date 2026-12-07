@@ -7,7 +7,7 @@ function AddRubies(Amount)
 			audio_play_sound_relative_toplayer(SFX_Pickup_Ruby,999,false)
 		}
 	}
-	global.DesiredRubies = clamp(global.CurrentRubies + Amount, 0, 999)
+	global.DesiredRubies = clamp(global.DesiredRubies + Amount, 0, 999)
 	
 	if global.CurrentRubies < global.DesiredRubies
 	{
@@ -23,7 +23,7 @@ function RemoveRubies(Amount)
 			audio_play_sound_relative_toplayer(SFX_Pickup_Ruby,999,false)
 		}
 	}
-	global.DesiredRubies = clamp(global.CurrentRubies - Amount, 0, 999)
+	global.DesiredRubies = clamp(global.DesiredRubies - Amount, 0, 999)
 	
 	if global.CurrentRubies > global.DesiredRubies
 	{
