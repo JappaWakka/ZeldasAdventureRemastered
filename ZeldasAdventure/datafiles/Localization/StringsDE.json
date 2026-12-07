@@ -260,13 +260,13 @@
 			},
 			"PlainOfAndor": {
 				"BeggarWoman": {
-					"BeforeGiveRupees": {
+					"BeforeGiveRubies": {
 						"Line01": "Bettler: Oh! Schöne Prinzessin,",
 						"Line02": "hab Erbarmen mit einem leidenden Geschöpf, das aus dem großen Wimbich im Norden verbannt wurde!",
 						"Line03": "Ich bitte nur um genug für eine einzige Mahlzeit für meine Kinder,",
 						"Line04": "die hungern und frieren."
 					},
-					"AfterGiveRupees": {
+					"AfterGiveRubies": {
 						"Line01": "Bettler: Seid tausendfach gesegnet,",
 						"Line02": "tausendfach, schöne Prinzessin!"
 					},

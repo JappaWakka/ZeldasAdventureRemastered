@@ -263,13 +263,13 @@
 			},
 			"PlainOfAndor": {
 				"BeggarWoman": {
-					"BeforeGiveRupees": {
+					"BeforeGiveRubies": {
 						"Line01": "Mendiante : Oh, belle princesse,",
 						"Line02": "ayez pitié des souffrances d'une créature\nexilée de Grand Wimbich, au nord !",
 						"Line03": "Je ne demande qu'un simple\nrepas pour mes enfants",
 						"Line04": "qui sont affamés\net frigorifiés par le vent."
 					},
-					"AfterGiveRupees": {
+					"AfterGiveRubies": {
 						"Line01": "Mendiante : Que mille merci\nvous soient rendus,",
 						"Line02": "ô belle princesse !"
 					},

@@ -267,13 +267,13 @@
 			},
 			"PlainOfAndor": {
 				"BeggarWoman": {
-					"BeforeGiveRupees": {
+					"BeforeGiveRubies": {
 						"Line01": "Bedelaar: Oh, schone prinses,",
 						"Line02": "heb meelij met een arm wezen, verbannen uit Great Wimbich in het noorden!",
 						"Line03": "Ik vraag alleen genoeg voor één maaltijd voor mijn kinderen,",
 						"Line04": "die honger lijden en het koud hebben van de wind."
 					},
-					"AfterGiveRupees": {
+					"AfterGiveRubies": {
 						"Line01": "Bedelaar: U zijt duizendmaal gezegend,",
 						"Line02": "duizendmaal, schone prinses!"
 					},

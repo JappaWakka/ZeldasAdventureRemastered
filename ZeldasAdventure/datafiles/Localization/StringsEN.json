@@ -260,13 +260,13 @@
 			},
 			"PlainOfAndor": {
 				"BeggarWoman": {
-					"BeforeGiveRupees": {
+					"BeforeGiveRubies": {
 						"Line01": "Beggar: Oh, fair princess,",
 						"Line02": "pity a suffering creature exiled from Great Wimbich in the north!",
 						"Line03": "I ask only enough for a single meal for my children,",
 						"Line04": "who hunger and are chilled by the wind."
 					},
-					"AfterGiveRupees": {
+					"AfterGiveRubies": {
 						"Line01": "Beggar: You will be blessed a thousand times,",
 						"Line02": "a thousand, fair princess!"
 					},
