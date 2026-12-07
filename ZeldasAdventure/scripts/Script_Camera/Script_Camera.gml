@@ -254,6 +254,17 @@ function Camera_Pan()
 								FrameIndex = 0;
 							}
 						}
+						//Activate Idle Thrower NPCs
+						if instance_exists(Entity_Parent_Enemy_IdleThrower) = true
+						{
+							with Entity_Parent_Enemy_IdleThrower
+							{
+								if EnemyState != EnemyStates.Attack and alarm[1] = -1
+								{
+									alarm_set(1, round(random_range(MinThrowDelay, MaxThrowDelay)));
+								}
+							}
+						}
 						HasPanned = false
 					}
 				}
@@ -388,6 +399,17 @@ function Camera_Pan()
 							image_index = 0;
 							direction = global.Directions.North;
 							FrameIndex = 0;
+						}
+					}
+					//Activate Idle Thrower NPCs
+					if instance_exists(Entity_Parent_Enemy_IdleThrower) = true
+					{
+						with Entity_Parent_Enemy_IdleThrower
+						{
+							if EnemyState != EnemyStates.Attack and alarm[1] = -1
+							{
+								alarm_set(1, round(random_range(MinThrowDelay, MaxThrowDelay)));
+							}
 						}
 					}
 					//Activate enemies that move on a path

@@ -18,11 +18,10 @@ else
 if IsPlayerOnSameTile_EnemyOrNPC() = true && global.CameraIsFading = false
 {
 	//Activate
-	if EnemyState != EnemyStates.Attack and alarm[1] = -1
+	if direction <> StartDirection
 	{
-		alarm_set(1, 2);
+		direction = StartDirection
 	}
-	
 	//Wait for next attack
 	if image_speed = 1
 	{

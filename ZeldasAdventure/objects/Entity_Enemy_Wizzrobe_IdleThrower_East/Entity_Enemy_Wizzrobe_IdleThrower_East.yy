@@ -1,9 +1,7 @@
 {
   "$GMObject":"",
   "%Name":"Entity_Enemy_Wizzrobe_IdleThrower_East",
-  "eventList":[
-    {"$GMEvent":"v1","%Name":"","collisionObjectId":null,"eventNum":0,"eventType":0,"isDnD":false,"name":"","resourceType":"GMEvent","resourceVersion":"2.0",},
-  ],
+  "eventList":[],
   "managed":true,
   "name":"Entity_Enemy_Wizzrobe_IdleThrower_East",
   "overriddenProperties":[
@@ -17,8 +15,8 @@
     {"$GMOverriddenProperty":"v1","%Name":"","name":"","objectId":{"name":"Entity_Parent_Enemy","path":"objects/Entity_Parent_Enemy/Entity_Parent_Enemy.yy",},"propertyId":{"name":"HitBox_Defense","path":"objects/Entity_Parent_Enemy/Entity_Parent_Enemy.yy",},"resourceType":"GMOverriddenProperty","resourceVersion":"2.0","value":"[44,44]",},
     {"$GMOverriddenProperty":"v1","%Name":"","name":"","objectId":{"name":"Entity_Parent_Enemy_IdleThrower","path":"objects/Entity_Parent_Enemy_IdleThrower/Entity_Parent_Enemy_IdleThrower.yy",},"propertyId":{"name":"ProjectileAsset","path":"objects/Entity_Parent_Enemy_IdleThrower/Entity_Parent_Enemy_IdleThrower.yy",},"resource":{"name":"Entity_Projectile_Enemy_Wizzrobe","path":"objects/Entity_Projectile_Enemy_Wizzrobe/Entity_Projectile_Enemy_Wizzrobe.yy",},"resourceType":"GMOverriddenProperty","resourceVersion":"2.0","value":"Entity_Projectile_Enemy_Wizzrobe",},
     {"$GMOverriddenProperty":"v1","%Name":"","name":"","objectId":{"name":"Entity_Parent_Enemy","path":"objects/Entity_Parent_Enemy/Entity_Parent_Enemy.yy",},"propertyId":{"name":"WeakToSpell","path":"objects/Entity_Parent_Enemy/Entity_Parent_Enemy.yy",},"resourceType":"GMOverriddenProperty","resourceVersion":"2.0","value":"Spells.Dagger",},
-    {"$GMOverriddenProperty":"v1","%Name":"","name":"","objectId":{"name":"Entity_Parent_Enemy_IdleThrower","path":"objects/Entity_Parent_Enemy_IdleThrower/Entity_Parent_Enemy_IdleThrower.yy",},"propertyId":{"name":"MaxThrowDelay","path":"objects/Entity_Parent_Enemy_IdleThrower/Entity_Parent_Enemy_IdleThrower.yy",},"resourceType":"GMOverriddenProperty","resourceVersion":"2.0","value":"9 * FrameRate",},
     {"$GMOverriddenProperty":"v1","%Name":"","name":"","objectId":{"name":"Entity_Parent_Enemy_IdleThrower","path":"objects/Entity_Parent_Enemy_IdleThrower/Entity_Parent_Enemy_IdleThrower.yy",},"propertyId":{"name":"ThrowProjectileFrame","path":"objects/Entity_Parent_Enemy_IdleThrower/Entity_Parent_Enemy_IdleThrower.yy",},"resourceType":"GMOverriddenProperty","resourceVersion":"2.0","value":"2",},
+    {"$GMOverriddenProperty":"v1","%Name":"","name":"","objectId":{"name":"Entity_Parent_Enemy_IdleThrower","path":"objects/Entity_Parent_Enemy_IdleThrower/Entity_Parent_Enemy_IdleThrower.yy",},"propertyId":{"name":"StartDirection","path":"objects/Entity_Parent_Enemy_IdleThrower/Entity_Parent_Enemy_IdleThrower.yy",},"resourceType":"GMOverriddenProperty","resourceVersion":"2.0","value":"global.Directions.East",},
     {"$GMOverriddenProperty":"v1","%Name":"","name":"","objectId":{"name":"Entity_Parent_Enemy_IdleThrower","path":"objects/Entity_Parent_Enemy_IdleThrower/Entity_Parent_Enemy_IdleThrower.yy",},"propertyId":{"name":"MinThrowDelay","path":"objects/Entity_Parent_Enemy_IdleThrower/Entity_Parent_Enemy_IdleThrower.yy",},"resourceType":"GMOverriddenProperty","resourceVersion":"2.0","value":"2 * FrameRate",},
   ],
   "parent":{

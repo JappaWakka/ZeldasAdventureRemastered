@@ -1,10 +1,8 @@
 // Create Event
 OriginX = x;
 OriginY = y;
-//direction = global.Directions.North;
-//direction = global.Directions.South;
-//direction = global.Directions.East;
-//direction = global.Directions.West;
 
+direction = StartDirection
 speed = 0;
 image_speed = 0;
+image_index = StillFrame

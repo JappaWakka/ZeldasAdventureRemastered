@@ -1,13 +1,12 @@
 {
   "$GMObject":"",
   "%Name":"Entity_Enemy_Dolomite_South",
-  "eventList":[
-    {"$GMEvent":"v1","%Name":"","collisionObjectId":null,"eventNum":0,"eventType":0,"isDnD":false,"name":"","resourceType":"GMEvent","resourceVersion":"2.0",},
-  ],
+  "eventList":[],
   "managed":true,
   "name":"Entity_Enemy_Dolomite_South",
   "overriddenProperties":[
     {"$GMOverriddenProperty":"v1","%Name":"","name":"","objectId":{"name":"Entity_Parent_Enemy_IdleThrower","path":"objects/Entity_Parent_Enemy_IdleThrower/Entity_Parent_Enemy_IdleThrower.yy",},"propertyId":{"name":"ThrowProjectileFrame","path":"objects/Entity_Parent_Enemy_IdleThrower/Entity_Parent_Enemy_IdleThrower.yy",},"resourceType":"GMOverriddenProperty","resourceVersion":"2.0","value":"7",},
+    {"$GMOverriddenProperty":"v1","%Name":"","name":"","objectId":{"name":"Entity_Parent_Enemy_IdleThrower","path":"objects/Entity_Parent_Enemy_IdleThrower/Entity_Parent_Enemy_IdleThrower.yy",},"propertyId":{"name":"StartDirection","path":"objects/Entity_Parent_Enemy_IdleThrower/Entity_Parent_Enemy_IdleThrower.yy",},"resourceType":"GMOverriddenProperty","resourceVersion":"2.0","value":"global.Directions.South",},
   ],
   "parent":{
     "name":"Dolomites",
