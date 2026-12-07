@@ -28,6 +28,7 @@ if IsPlayerOnSameTile() = true
 							global.CurrentDialogue_ID = audio_play_sound_relative_toentity(Entity_NPC_Alice,global.CurrentDialogue_Asset,500,false)
 							HasTalked = true
 							AliceDialogue = 4
+							Register_Add(Registers.Alice_Greeting,true)
 						}
 					}
 				}
@@ -150,7 +151,6 @@ if IsPlayerOnSameTile() = true
 							Register_Add(Registers.Alice_DoneTalking)
 							break
 						case 4:
-							Register_Add(Registers.Alice_Greeting,true)
 							instance_destroy()
 							break
 					}

@@ -2,20 +2,21 @@ if IsPlayerOnSameTile() = true
 {
 	if global.RemasteredMode = true
 	{
-		if global.FadeAlpha = 0
+		if global.FadeAlpha < 64
 		{
-			if Register_Registered(Registers.Yvonne) = false and Item_FindIndex(Treasures.Flute,0) = -1
+			if Register_Registered(Registers.Yvonne) = false and Item_FindIndex(Treasures.Flute,0) = -1 and HasTalked = false
 			{
 				if global.CurrentDialogue_Asset = Dialog_None and place_meeting(x,y,Entity_Player)
 				{
 					global.CurrentDialogue_Asset = Dialog_GreatWimbich_Yvonne_GiveFlute
 					global.CurrentDialogue_ID = audio_play_sound_relative_toentity(Entity_NPC_Yvonne,global.CurrentDialogue_Asset,500,false)
 					Register_Add(Registers.Yvonne)
+					HasTalked = true
 				}
 			}
 			else
 			{
-				if YvonneSings = false and place_meeting(x,y,Entity_Player)
+				if YvonneSings = false and place_meeting(x,y,Entity_Player) and HasTalked = false
 				{
 					if global.CurrentDialogue_Asset = Dialog_None
 					{
@@ -29,7 +30,7 @@ if IsPlayerOnSameTile() = true
 	}
 	else
 	{
-		if global.FadeAlpha = 0 and Register_Registered(Registers.Yvonne) = false
+		if global.FadeAlpha < 64 and Register_Registered(Registers.Yvonne) = false
 		{
 			if global.CurrentDialogue_Asset = Dialog_None and place_meeting(x,y,Entity_Player)
 			{
@@ -40,7 +41,7 @@ if IsPlayerOnSameTile() = true
 		}
 	}
 	
-		
+	
 	if global.CurrentDialogue_Asset != Dialog_None
 	{
 		if IsMenuVisible() = false
@@ -84,6 +85,10 @@ if IsPlayerOnSameTile() = true
 					instance_destroy()
 				}
 			}
+			if place_meeting(x,y,Entity_Player) = false
+			{
+				HasTalked = false
+			}
 			
 		}
 		else
@@ -101,6 +106,9 @@ if IsPlayerOnSameTile() = true
 }
 else
 {
+	
+	HasTalked = false
+	
 	if global.RemasteredMode = false
 	{
 		if Item_FindIndex(Treasures.Flute,0) <> -1

@@ -16,19 +16,11 @@ if IsPlayerOnSameTile() = true
 		{
 			if global.RemasteredMode = true and global.FadeAlpha < 64
 			{
-				if Register_Registered(Registers.Farmer_DialogueA) = true
+				if Register_Registered(Registers.Farmer_DialogueB) = false
 				{
-						Register_Remove(Registers.Farmer_DialogueA,true)
-						global.CurrentDialogue_Asset = Dialog_MeadowOfSkotness_Farmer_WhatBringsYouThisWay
-						global.CurrentDialogue_ID = audio_play_sound_relative_toentity(Entity_NPC_Farmer,global.CurrentDialogue_Asset,500,false)
-						Register_Add(Registers.Farmer_DialogueB,true)
-				}
-				else if Register_Registered(Registers.Farmer_DialogueB) = true
-				{
-						Register_Remove(Registers.Farmer_DialogueB,true)
-						global.CurrentDialogue_Asset = Dialog_MeadowOfSkotness_Farmer_HelloThereMiss
-						global.CurrentDialogue_ID = audio_play_sound_relative_toentity(Entity_NPC_Farmer,global.CurrentDialogue_Asset,500,false)
-						Register_Add(Registers.Farmer_DialogueA,true)
+					global.CurrentDialogue_Asset = Dialog_MeadowOfSkotness_Farmer_WhatBringsYouThisWay
+					global.CurrentDialogue_ID = audio_play_sound_relative_toentity(Entity_NPC_Farmer,global.CurrentDialogue_Asset,500,false)
+					Register_Add(Registers.Farmer_DialogueB,true)
 				}
 			}
 				

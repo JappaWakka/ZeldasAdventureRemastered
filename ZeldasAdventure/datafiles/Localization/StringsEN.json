@@ -484,7 +484,7 @@
 				"EricAndIan": {
 					"MeetTheTwins": {
 						"Line01": "Twins (Eric & Ian): Hello, Zelda. I'm Eric and this is Ian.",
-						"Line02": "- Oh, what do you mean? I'm Eric, I've always been.",
+						"Line02": "- Oh, what do you mean? I'm Eric,\nI've always been.",
 						"Line03": "- No you're not, I'm Eric!"
 					},
 					"MeetOurFather": {
@@ -535,7 +535,7 @@
 					},
 					"ShrineOfWater_Classic": {
 						"Line01": "Ghost Farmhand: Far away, one of Ganon's allies lives in a world of water.",
-						"Line02": "The entrance is hidden, and you may never find it",
+						"Line02": "The entrance is hidden, and you may\nnever find it",
 						"Line03": "if you fear the touch of falling water.",
 						"Line04": "You can cross any fjord in Skotness River with the Red Boots."
 					},

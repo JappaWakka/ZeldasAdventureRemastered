@@ -1,4 +1,4 @@
-if IsPlayerOnSameTile() = true
+if IsPlayerOnSameTile() = true and instance_exists(Entity_NPC_GhostFarmer) = true
 {
 	if HasSpoken = false
 	{

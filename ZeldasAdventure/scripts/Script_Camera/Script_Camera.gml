@@ -164,76 +164,6 @@ function Camera_Pan()
 						SetEnemyCannotTouchEdge = false
 					}
 					
-					//Activate enemies that move on a path
-					if instance_exists(Entity_Parent_Enemy_Path) = true
-					{
-						with Entity_Parent_Enemy_Path
-						{
-							FrameIndex = 0
-							var CoordinateIndex = floor(FrameIndex / 4)
-							if CurrentPath[CoordinateIndex][2] = "wait"
-							{
-								var randomDelay = 0
-				
-								if array_length(CurrentPath[CoordinateIndex]) > 4
-								{
-									randomDelay = round(random_range(CurrentPath[CoordinateIndex][3],CurrentPath[CoordinateIndex][4]))
-								}
-								else
-								{
-									randomDelay = CurrentPath[CoordinateIndex][3]
-								}
-								
-								image_speed = 0
-								CurrentCoordinates = [x + CurrentPath[CoordinateIndex][0], y + CurrentPath[CoordinateIndex][1]]
-								CanContinue = false
-								EnemyState = EnemyStates.Idle
-								FrameIndex = 4
-								if randomDelay = 0
-								{
-									alarm_set(0,4)
-								}
-								else
-								{
-									alarm_set(0, randomDelay);
-								}
-							}
-							else
-							{
-								alarm_set(0, 1);
-							}
-						}
-					}
-					//Activate NPCs that move on a path
-					if instance_exists(Entity_Parent_NPC_Path) = true
-					{
-						with Entity_Parent_NPC_Path
-						{
-							var CoordinateIndex = floor(FrameIndex / 4)
-							if CurrentPath[CoordinateIndex][2] = "wait"
-							{
-								var randomDelay = round(random_range(CurrentPath[CoordinateIndex][3],CurrentPath[CoordinateIndex][4]))
-								
-								image_speed = 0
-								CurrentCoordinates = [x + CurrentPath[CoordinateIndex][0], y + CurrentPath[CoordinateIndex][1]]
-								CanContinue = false
-								EnemyState = NPCStates.Idle
-								FrameIndex = 4
-								if randomDelay = 0
-								{
-									alarm_set(1,4)
-								}
-								else
-								{
-									alarm_set(1, randomDelay);
-								}
-							}
-							else
-							{
-								alarm_set(1, 1);
-							}
-						}
-					}
 					//Change music track
 					if audio_is_playing(SFX_Zelda_Death) = false
 					{
@@ -448,7 +378,6 @@ function Camera_Pan()
 							image_index = 0
 						}
 					}
-					HasPanned = false
 					//Reset Path NPCs
 					if instance_exists(Entity_Parent_NPC_Path) = true
 					{
@@ -461,6 +390,77 @@ function Camera_Pan()
 							FrameIndex = 0;
 						}
 					}
+					//Activate enemies that move on a path
+					if instance_exists(Entity_Parent_Enemy_Path) = true
+					{
+						with Entity_Parent_Enemy_Path
+						{
+							FrameIndex = 0
+							var CoordinateIndex = floor(FrameIndex / 4)
+							if CurrentPath[CoordinateIndex][2] = "wait"
+							{
+								var randomDelay = 0
+				
+								if array_length(CurrentPath[CoordinateIndex]) > 4
+								{
+									randomDelay = round(random_range(CurrentPath[CoordinateIndex][3],CurrentPath[CoordinateIndex][4]))
+								}
+								else
+								{
+									randomDelay = CurrentPath[CoordinateIndex][3]
+								}
+								
+								image_speed = 0
+								CurrentCoordinates = [x + CurrentPath[CoordinateIndex][0], y + CurrentPath[CoordinateIndex][1]]
+								CanContinue = false
+								EnemyState = EnemyStates.Idle
+								FrameIndex = 4
+								if randomDelay = 0
+								{
+									alarm_set(0,4)
+								}
+								else
+								{
+									alarm_set(0, randomDelay);
+								}
+							}
+							else
+							{
+								alarm_set(0, 1);
+							}
+						}
+					}
+					//Activate NPCs that move on a path
+					if instance_exists(Entity_Parent_NPC_Path) = true
+					{
+						with Entity_Parent_NPC_Path
+						{
+							var CoordinateIndex = floor(FrameIndex / 4)
+							if CurrentPath[CoordinateIndex][2] = "wait"
+							{
+								var randomDelay = round(random_range(CurrentPath[CoordinateIndex][3],CurrentPath[CoordinateIndex][4]))
+								
+								image_speed = 0
+								CurrentCoordinates = [x + CurrentPath[CoordinateIndex][0], y + CurrentPath[CoordinateIndex][1]]
+								CanContinue = false
+								EnemyState = NPCStates.Idle
+								FrameIndex = 4
+								if randomDelay = 0
+								{
+									alarm_set(1,4)
+								}
+								else
+								{
+									alarm_set(1, randomDelay);
+								}
+							}
+							else
+							{
+								alarm_set(1, 1);
+							}
+						}
+					}
+					HasPanned = false
 				}
 			}
 			//Reset global.CandleUsed after panning

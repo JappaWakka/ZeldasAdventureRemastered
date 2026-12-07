@@ -128,7 +128,7 @@ function EnemyChangeDirection_Straight()
 				{					
 					x_target = x+lengthdir_x(speed * 2, _otherdirection);
 					y_target = y+lengthdir_y(speed * 2, _otherdirection);
-					if IsNextPositionOutsideBorder(x_target,y_target,_otherdirection) = false and (place_meeting(x_target, y_target, Parent_Solid) = false and place_meeting(x_target, y_target, Parent_UseItem_RedBoots) = false and place_meeting(x_target, y_target, Parent_ProjectilesCanPass) = false)
+					if IsNextPositionOutsideBorder(x_target,y_target,_otherdirection) = false and (place_meeting(x_target, y_target, Parent_Solid) = false and place_meeting(x_target, y_target, Parent_UseItem_RedBoots) = false and place_meeting(x_target, y_target, Parent_ProjectilesCanPass) = false and place_meeting(x_target, y_target, Parent_EnemyNPCSolid) = false)
 					{
 						_direction = _otherdirection
 						FreeToMove = true
@@ -173,7 +173,7 @@ function EnemyChangeDirection_Straight()
 			{					
 				x_target = x+lengthdir_x(speed * 2, _otherdirection);
 				y_target = y+lengthdir_y(speed * 2, _otherdirection);
-				if IsNextPositionOutsideBorder(x_target,y_target,_otherdirection) = false and (place_meeting(x_target, y_target, Parent_Solid) = false and place_meeting(x_target, y_target, Parent_UseItem_RedBoots) = false and place_meeting(x_target, y_target, Parent_ProjectilesCanPass) = false)
+				if IsNextPositionOutsideBorder(x_target,y_target,_otherdirection) = false and (place_meeting(x_target, y_target, Parent_Solid) = false and place_meeting(x_target, y_target, Parent_UseItem_RedBoots) = false and place_meeting(x_target, y_target, Parent_ProjectilesCanPass) = false and place_meeting(x_target, y_target, Parent_EnemyNPCSolid) = false)
 				{
 					_direction = _otherdirection
 					FreeToMove = true

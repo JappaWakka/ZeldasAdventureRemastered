@@ -136,7 +136,7 @@ if IsPlayerOnSameTile_EnemyOrNPC() = true
 							ReceivedDamage = clamp(HitProjectile.Power - Defense,0,HitProjectile.Power)
 						}
 						
-						if ReceivedDamage >= HealthPerHalfHeart
+						if ReceivedDamage >= HealthPerHalfHeart * 0.7
 						{							
 							///Reduce HitPoints, play damage sound
 							HitPoints -= ReceivedDamage

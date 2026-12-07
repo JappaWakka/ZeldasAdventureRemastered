@@ -143,7 +143,7 @@ if IsPlayerOnSameTile_EnemyOrNPC() = true && global.CameraIsFading = false
 					}
 					
 					var ReceivedDamage = GetPower() - Defense
-					if ReceivedDamage >= HealthPerHalfHeart
+					if ReceivedDamage >= HealthPerHalfHeart * 0.7
 					{
 						///Reduce HitPoints, play damage sound
 						HitPoints -= ReceivedDamage
@@ -194,7 +194,7 @@ if IsPlayerOnSameTile_EnemyOrNPC() = true && global.CameraIsFading = false
 							ReceivedDamage = clamp(HitProjectile.Power - Defense,0,HitProjectile.Power)
 						}
 						
-						if ReceivedDamage >= HealthPerHalfHeart
+						if ReceivedDamage >= HealthPerHalfHeart * 0.7
 						{
 							
 							///Reduce HitPoints, play damage sound

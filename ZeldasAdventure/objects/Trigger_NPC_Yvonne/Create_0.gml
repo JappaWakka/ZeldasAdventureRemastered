@@ -1,3 +1,4 @@
+HasTalked = false
 YvonneSings = false
 
 if global.RemasteredMode = false
