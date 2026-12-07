@@ -117,58 +117,13 @@ function EnemyChangeDirection_Straight()
 						_direction = choose(global.Directions.East,global.Directions.South);
 					}
 				}
+				var CheckedDirectionsCount = 0
 				var x_target = x+lengthdir_x(speed * 2, _direction);
 				var y_target = y+lengthdir_y(speed * 2, _direction);
 				
 				var FreeToMove = false
 				var _otherdirection = _direction
 				
-				if IsNextPositionOutsideBorder(x_target,y_target,_otherdirection) = false and (place_meeting(x_target, y_target, Parent_Solid) = false and place_meeting(x_target, y_target, Parent_UseItem_RedBoots) = false and place_meeting(x_target, y_target, Parent_ProjectilesCanPass) = false)
-				{
-					FreeToMove = true
-				}
-				else
-				{
-					while FreeToMove = false
-					{					
-						x_target = x+lengthdir_x(speed * 2, _otherdirection);
-						y_target = y+lengthdir_y(speed * 2, _otherdirection);
-						if IsNextPositionOutsideBorder(x_target,y_target,_otherdirection) = false and (place_meeting(x_target, y_target, Parent_Solid) = false and place_meeting(x_target, y_target, Parent_UseItem_RedBoots) = false and place_meeting(x_target, y_target, Parent_ProjectilesCanPass) = false)
-						{
-							_direction = _otherdirection
-							FreeToMove = true
-						}
-						else
-						{
-							_otherdirection += 90
-							if _otherdirection >=360
-							{
-								_otherdirection = 0
-							}
-						}
-					}
-				}
-				if FreeToMove = true
-				{
-					direction = _direction
-				}
-			}
-		}
-		else
-		{
-			var _direction = choose(global.Directions.North,global.Directions.West,global.Directions.East,global.Directions.South);
-			var x_target = x+lengthdir_x(speed * 2, _direction);
-			var y_target = y+lengthdir_y(speed * 2, _direction);
-			
-			var FreeToMove = false
-			var _otherdirection = _direction
-			
-			if IsNextPositionOutsideBorder(x_target,y_target,_otherdirection) = false and (place_meeting(x_target, y_target, Parent_Solid) = false and place_meeting(x_target, y_target, Parent_UseItem_RedBoots) = false and place_meeting(x_target, y_target, Parent_ProjectilesCanPass) = false)
-			{
-				FreeToMove = true
-			}
-			else
-			{
 				while FreeToMove = false
 				{					
 					x_target = x+lengthdir_x(speed * 2, _otherdirection);
@@ -185,12 +140,67 @@ function EnemyChangeDirection_Straight()
 						{
 							_otherdirection = 0
 						}
+						CheckedDirectionsCount += 1
+						if CheckedDirectionsCount = 4
+						{
+							break
+						}
+					}
+				}
+				
+				if FreeToMove = true
+				{
+					direction = _direction
+				}
+				else
+				{
+					speed = 0
+					ChangeDirection = true
+				}
+			}
+		}
+		else
+		{
+			var CheckedDirectionsCount = 0
+			var _direction = choose(global.Directions.North,global.Directions.West,global.Directions.East,global.Directions.South);
+			var x_target = x+lengthdir_x(speed * 2, _direction);
+			var y_target = y+lengthdir_y(speed * 2, _direction);
+			
+			var FreeToMove = false
+			var _otherdirection = _direction
+			
+			while FreeToMove = false
+			{					
+				x_target = x+lengthdir_x(speed * 2, _otherdirection);
+				y_target = y+lengthdir_y(speed * 2, _otherdirection);
+				if IsNextPositionOutsideBorder(x_target,y_target,_otherdirection) = false and (place_meeting(x_target, y_target, Parent_Solid) = false and place_meeting(x_target, y_target, Parent_UseItem_RedBoots) = false and place_meeting(x_target, y_target, Parent_ProjectilesCanPass) = false)
+				{
+					_direction = _otherdirection
+					FreeToMove = true
+				}
+				else
+				{
+					_otherdirection += 90
+					if _otherdirection >=360
+					{
+						_otherdirection = 0
+					}
+					CheckedDirectionsCount += 1
+					if CheckedDirectionsCount = 4
+					{
+						break
 					}
 				}
 			}
+			
 			if FreeToMove = true
 			{
 				direction = _direction
+			}
+			else
+			{
+				speed = 0
+				ChangeDirection = true
 			}
 		}
 	}
