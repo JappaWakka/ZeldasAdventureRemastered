@@ -261,17 +261,17 @@ function Audio_Init_MusicTileMap()
 	
 	global.Music[9][16] = "Plain_Stream";
 	global.Music[10][16] = "Plain_Stream";
-	global.Music[11][15] = "Plain";
-	global.Music[12][15] = "Plain";
+	global.Music[11][16] = "Plain";
+	global.Music[12][16] = "Plain";
 	global.Music[13][16] = "Canyon_Normal";
 	global.Music[14][16] = "Canyon_Normal";
 	
-	global.Music[16][15] = "Canyon_Normal";
-	global.Music[17][15] = "Canyon_Normal";
-	global.Music[18][15] = "Marsh_Normal";
-	global.Music[19][15] = "Marsh_Normal";
-	global.Music[20][15] = "Marsh_Normal";
-	global.Music[21][15] = "Marsh_Normal";
+	global.Music[16][16] = "Canyon_Normal";
+	global.Music[17][16] = "Canyon_Normal";
+	global.Music[18][16] = "Marsh_Normal";
+	global.Music[19][16] = "Marsh_Normal";
+	global.Music[20][16] = "Marsh_Normal";
+	global.Music[21][16] = "Marsh_Normal";
 	global.Music[22][16] = "Sirram";
 	
 	global.Music[24][16] = "Canyon_Normal";
