@@ -55,31 +55,31 @@ if IsPlayerOnSameTile() = true
 			if global.RemasteredMode = false and Entity_Player.IsAttacking = false
 			{
 				if input_check_pressed("action1") = true or input_check_pressed("action2") = true
+				{
+					if global.CurrentItem[0] = 0 && Item_FindValue(global.CurrentItem[1],0) = Treasures.Rubies and PlayerInBuyRange = true
 					{
-						if global.CurrentItem[0] = 0 && Item_FindValue(global.CurrentItem[1],0) = Treasures.Rubies and PlayerInBuyRange = true
+						if global.CurrentRubies >= ItemCost.Price
 						{
-							if global.CurrentRubies >= ItemCost.Price
+							RemoveRubies(ItemCost.Price);
+							audio_play_sound_relative(SFX_Pickup_Item,ItemCost.Price,false)
+							Item_Add(Treasures.MagicShield,0)
+							if Register_Registered(Registers.OghamMerchant_WisePurchase) = false
 							{
-								RemoveRubies(ItemCost.Price);
-								audio_play_sound_relative(SFX_Pickup_Item,ItemCost.Price,false)
-								Item_Add(Treasures.MagicShield,0)
-								if Register_Registered(Registers.OghamMerchant_WisePurchase) = false
-								{
-									global.CurrentDialogue_Asset = Dialog_ForestOfOgham_02_OghamMerchant_WisePurchase
-									global.CurrentDialogue_ID = audio_play_sound_relative_toentity(Entity_NPC_OghamMerchant,global.CurrentDialogue_Asset,500,false)
-									Register_Add(Registers.OghamMerchant_WisePurchase,true)
-								}
-								instance_create_layer(x,y,"ProjectilesParticlesAndItemDrops",Entity_Particle_Pickup_Disappear)
-								visible = false
-								
+								global.CurrentDialogue_Asset = Dialog_ForestOfOgham_02_OghamMerchant_WisePurchase
+								global.CurrentDialogue_ID = audio_play_sound_relative_toentity(Entity_NPC_OghamMerchant,global.CurrentDialogue_Asset,500,false)
+								Register_Add(Registers.OghamMerchant_WisePurchase,true)
 							}
-							else
-							{
-								audio_play_sound_relative(SFX_Use_Error,100,false);
-							}
+							instance_create_layer(x,y,"ProjectilesParticlesAndItemDrops",Entity_Particle_Pickup_Disappear)
+							visible = false
+							
 						}
-						
+						else
+						{
+							audio_play_sound_relative(SFX_Use_Error,100,false);
+						}
 					}
+					
+				}
 			}
 			if global.RemasteredMode = true and Entity_Player.IsAttacking = false
 			{
@@ -90,10 +90,12 @@ if IsPlayerOnSameTile() = true
 						RemoveRubies(ItemCost.Price);
 						audio_play_sound_relative(SFX_Pickup_Item,ItemCost.Price,false)
 						Item_Add(Treasures.MagicShield,0)
-						
-						global.CurrentDialogue_Asset = Dialog_ForestOfOgham_02_OghamMerchant_WisePurchase
-						global.CurrentDialogue_ID = audio_play_sound_relative_toentity(Entity_NPC_OghamMerchant,global.CurrentDialogue_Asset,500,false)
-						
+						if Register_Registered(Registers.OghamMerchant_WisePurchase) = false
+						{
+							global.CurrentDialogue_Asset = Dialog_ForestOfOgham_02_OghamMerchant_WisePurchase
+							global.CurrentDialogue_ID = audio_play_sound_relative_toentity(Entity_NPC_OghamMerchant,global.CurrentDialogue_Asset,500,false)
+							Register_Add(Registers.OghamMerchant_WisePurchase,true)
+						}
 						instance_create_layer(x,y,"ProjectilesParticlesAndItemDrops",Entity_Particle_Pickup_Disappear)
 						visible = false
 					}
