@@ -224,7 +224,7 @@ if DamageDelay > 0
 {
 	DamageDelay -=1
 }
-if EnemyState != EnemyStates.Damaged
+if EnemyState != EnemyStates.Damaged and IsMenuVisible() = false
 {
 	image_speed = 1
 }

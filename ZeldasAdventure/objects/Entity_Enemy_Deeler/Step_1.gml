@@ -1,4 +1,4 @@
-if IsMenuVisible() = false
+if IsMenuVisible() = false and global.CameraIsFading = false
 {
 	if EnemyState != EnemyStates.Damaged
 	{

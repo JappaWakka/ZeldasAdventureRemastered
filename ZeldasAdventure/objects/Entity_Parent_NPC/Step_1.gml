@@ -17,7 +17,7 @@ else
 
 if IsPlayerOnSameTile_EnemyOrNPC() = true
 {
-	if Animating = true
+	if Animating = true and IsMenuVisible() = false
 	{
 		image_speed = d(ImageSpeed)
 	}

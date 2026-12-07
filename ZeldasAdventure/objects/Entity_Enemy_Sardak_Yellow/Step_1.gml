@@ -3,7 +3,7 @@ if Register_Registered(Registers.YellowSardak_Defeated) = true
 	instance_destroy()
 }
 
-if IsMenuVisible() = false
+if IsMenuVisible() = false and global.CameraIsFading = false
 {
 	if EnemyState != EnemyStates.Damaged
 	{
