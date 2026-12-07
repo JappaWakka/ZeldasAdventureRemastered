@@ -59,6 +59,33 @@ function Script_AggroRange()
 	return false;
 }
 
+function IsNextPositionOutsideBorder(x_position,y_position,dir)
+{
+	//Don't move outside of the current tile
+	if global.EnemyCannotTouchEdge = false
+	{
+		if x_position + 24 > global.CurrentTile.x * tileWidth + tileWidth and dir = global.Directions.East or
+		y_position + 24 > global.CurrentTile.y * tileHeight + tileHeight and dir = global.Directions.South or
+		x_position - 24 < global.CurrentTile.x * tileWidth and dir = global.Directions.West or
+		y_position - 24 < global.CurrentTile.y * tileHeight and dir = global.Directions.North
+		{
+			return true
+		}
+	}
+	else
+	{
+	
+		if x_position + 58 >= global.CurrentTile.x * tileWidth + tileWidth and dir = global.Directions.East or
+		y_position + 58 >= global.CurrentTile.y * tileHeight + tileHeight and dir = global.Directions.South or
+		x_position - 58 <= global.CurrentTile.x * tileWidth and dir = global.Directions.West or
+		y_position - 58 <= global.CurrentTile.y * tileHeight and dir = global.Directions.North
+		{
+			return true
+		}
+	}
+	return false
+}
+
 function EnemyChangeDirection_Straight()
 {
 	if IsPlayerOnSameTile_EnemyOrNPC() = true
@@ -90,25 +117,23 @@ function EnemyChangeDirection_Straight()
 						_direction = choose(global.Directions.East,global.Directions.South);
 					}
 				}
-				var _startdirection = direction
-				
 				var x_target = x+lengthdir_x(speed * 2, _direction);
 				var y_target = y+lengthdir_y(speed * 2, _direction);
-						
+				
 				var FreeToMove = false
 				var _otherdirection = _direction
 				
-				if place_meeting(x_target, y_target, Parent_Solid) = false and place_meeting(x_target, y_target, Parent_UseItem_RedBoots) = false and place_meeting(x_target, y_target, Parent_ProjectilesCanPass) = false
+				if IsNextPositionOutsideBorder(x_target,y_target,_otherdirection) = false and (place_meeting(x_target, y_target, Parent_Solid) = false and place_meeting(x_target, y_target, Parent_UseItem_RedBoots) = false and place_meeting(x_target, y_target, Parent_ProjectilesCanPass) = false)
 				{
 					FreeToMove = true
 				}
 				else
 				{
-					while FreeToMove = false and _otherdirection != _startdirection
+					while FreeToMove = false
 					{					
 						x_target = x+lengthdir_x(speed * 2, _otherdirection);
 						y_target = y+lengthdir_y(speed * 2, _otherdirection);
-						if place_meeting(x_target, y_target, Parent_Solid) = false and place_meeting(x_target, y_target, Parent_UseItem_RedBoots) = false and place_meeting(x_target, y_target, Parent_ProjectilesCanPass) = false
+						if IsNextPositionOutsideBorder(x_target,y_target,_otherdirection) = false and (place_meeting(x_target, y_target, Parent_Solid) = false and place_meeting(x_target, y_target, Parent_UseItem_RedBoots) = false and place_meeting(x_target, y_target, Parent_ProjectilesCanPass) = false)
 						{
 							_direction = _otherdirection
 							FreeToMove = true
@@ -131,7 +156,6 @@ function EnemyChangeDirection_Straight()
 		}
 		else
 		{
-			var _startdirection = direction
 			var _direction = choose(global.Directions.North,global.Directions.West,global.Directions.East,global.Directions.South);
 			var x_target = x+lengthdir_x(speed * 2, _direction);
 			var y_target = y+lengthdir_y(speed * 2, _direction);
@@ -139,17 +163,17 @@ function EnemyChangeDirection_Straight()
 			var FreeToMove = false
 			var _otherdirection = _direction
 			
-			if place_meeting(x_target, y_target, Parent_Solid) = false and place_meeting(x_target, y_target, Parent_UseItem_RedBoots) = false and place_meeting(x_target, y_target, Parent_ProjectilesCanPass) = false
+			if IsNextPositionOutsideBorder(x_target,y_target,_otherdirection) = false and (place_meeting(x_target, y_target, Parent_Solid) = false and place_meeting(x_target, y_target, Parent_UseItem_RedBoots) = false and place_meeting(x_target, y_target, Parent_ProjectilesCanPass) = false)
 			{
 				FreeToMove = true
 			}
 			else
 			{
-				while FreeToMove = false and _otherdirection != _startdirection
+				while FreeToMove = false
 				{					
 					x_target = x+lengthdir_x(speed * 2, _otherdirection);
 					y_target = y+lengthdir_y(speed * 2, _otherdirection);
-					if place_meeting(x_target, y_target, Parent_Solid) = false and place_meeting(x_target, y_target, Parent_UseItem_RedBoots) = false and place_meeting(x_target, y_target, Parent_ProjectilesCanPass) = false
+					if IsNextPositionOutsideBorder(x_target,y_target,_otherdirection) = false and (place_meeting(x_target, y_target, Parent_Solid) = false and place_meeting(x_target, y_target, Parent_UseItem_RedBoots) = false and place_meeting(x_target, y_target, Parent_ProjectilesCanPass) = false)
 					{
 						_direction = _otherdirection
 						FreeToMove = true
