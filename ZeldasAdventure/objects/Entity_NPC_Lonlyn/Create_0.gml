@@ -7,7 +7,7 @@ Animating = true
 visible = false
 
 //If Gwynla is Gone
-if Register_Registered(Registers.Gwynla_YouLookTiredMyLady) = true and Item_FindIndex(Spells.Noise,1) <> -1
+if Register_Registered(Registers.Gwynla_YouLookTiredMyLady) = true and Item_FindIndex(Spells.Noise,1) <> -1 and global.CameraIsPanning = false
 {
 	visible = true
 }

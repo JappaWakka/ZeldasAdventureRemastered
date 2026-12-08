@@ -26,7 +26,7 @@ if IsPlayerOnSameTile() = true
 }
 else
 {
-	if Register_Registered(Registers.Gwynla_YouLookTiredMyLady) = true and Item_FindIndex(Spells.Noise,1) <> -1
+	if Register_Registered(Registers.Gwynla_YouLookTiredMyLady) = true and Item_FindIndex(Spells.Noise,1) <> -1 and global.CameraIsPanning = false
 	{
 		instance_destroy()
 	}

@@ -72,7 +72,7 @@ if IsPlayerOnSameTile() = true
 	}
 	else
 	{
-		if Register_Registered(Registers.Gwynla_YouLookTiredMyLady) = true and Item_FindIndex(Spells.Noise,1) <> -1
+		if Register_Registered(Registers.Gwynla_YouLookTiredMyLady) = true and Item_FindIndex(Spells.Noise,1) = -1
 		{
 			if instance_exists(Entity_Pickup_Noise) = false
 			{
@@ -92,5 +92,9 @@ if IsPlayerOnSameTile() = true
 }
 else
 {
+	if Register_Registered(Registers.Lonlyn_Greetings) = true and Register_Registered(Registers.Lonlyn_HasGivenMoney) = false
+	{
+		Register_Remove(Registers.Lonlyn_Greetings)
+	}
 	HasTalked = false
 }

@@ -1,5 +1,5 @@
 /// @description Do path actions
-if IsPlayerOnSameTile_EnemyOrNPC() = true && global.CameraIsFading = false && NPCState <> NPCStates.StopPath
+if IsPlayerOnSameTile_EnemyOrNPC() = true && global.CameraIsFading = false && NPCState <> NPCStates.StopPath && IsMenuVisible() = false
 {
 	var CoordinateIndex = floor(FrameIndex / 4)
 	if CoordinateIndex > array_length(CurrentPath) - 1

@@ -28,14 +28,14 @@ else
 {
 	if global.RemasteredMode = false
 	{
-		if Register_Registered(Registers.Lonlyn_Greetings) = true and Register_Registered(Registers.Lonlyn_HasGivenMoney) = true
+		if Register_Registered(Registers.Lonlyn_Greetings) = true and Register_Registered(Registers.Lonlyn_HasGivenMoney) = true and global.CameraIsPanning = false
 		{
 			instance_destroy()
 		}
 	}
 	else
 	{
-		if Register_Registered(Registers.Lonlyn_CannotHelpYou) = true
+		if Register_Registered(Registers.Lonlyn_CannotHelpYou) = true and global.CameraIsPanning = false
 		{
 			instance_destroy()
 		}

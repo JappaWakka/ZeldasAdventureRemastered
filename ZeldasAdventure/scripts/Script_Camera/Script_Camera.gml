@@ -252,6 +252,7 @@ function Camera_Pan()
 								image_index = 0;
 								direction = global.Directions.North;
 								FrameIndex = 0;
+								alarm_set(1, 1)
 							}
 						}
 						//Activate Idle Thrower NPCs
@@ -337,39 +338,39 @@ function Camera_Pan()
 								}
 							}
 						}
-						//Activate NPCs that move on a path
-						if instance_exists(Entity_Parent_NPC_Path) = true
-						{
-							with Entity_Parent_NPC_Path
-							{
-								var CoordinateIndex = floor(FrameIndex / 4)
-								if CoordinateIndex = 0
-								{
-									if CurrentPath[CoordinateIndex][2] = "wait"
-									{
-										var randomDelay = round(random_range(CurrentPath[CoordinateIndex][3],CurrentPath[CoordinateIndex][4]))
-										
-										image_speed = 0
-										CurrentCoordinates = [x + CurrentPath[CoordinateIndex][0], y + CurrentPath[CoordinateIndex][1]]
-										CanContinue = false
-										EnemyState = NPCStates.Idle
-										FrameIndex = 4
-										if randomDelay = 0
-										{
-											alarm_set(1,4)
-										}
-										else
-										{
-											alarm_set(1, randomDelay);
-										}
-									}
-									else
-									{
-										alarm_set(1, 1);
-									}
-								}
-							}
-						}
+						////Activate NPCs that move on a path
+						//if instance_exists(Entity_Parent_NPC_Path) = true
+						//{
+						//	with Entity_Parent_NPC_Path
+						//	{
+						//		var CoordinateIndex = floor(FrameIndex / 4)
+						//		if CoordinateIndex = 0
+						//		{
+						//			if CurrentPath[CoordinateIndex][2] = "wait"
+						//			{
+						//				var randomDelay = round(random_range(CurrentPath[CoordinateIndex][3],CurrentPath[CoordinateIndex][4]))
+						//				
+						//				image_speed = 0
+						//				CurrentCoordinates = [x + CurrentPath[CoordinateIndex][0], y + CurrentPath[CoordinateIndex][1]]
+						//				CanContinue = false
+						//				EnemyState = NPCStates.Idle
+						//				FrameIndex = 4
+						//				if randomDelay = 0
+						//				{
+						//					alarm_set(1,4)
+						//				}
+						//				else
+						//				{
+						//					alarm_set(1, randomDelay);
+						//				}
+						//			}
+						//			else
+						//			{
+						//				alarm_set(1, 1);
+						//			}
+						//		}
+						//	}
+						//}
 					}
 					global.CameraIsPanning = false;
 				}
@@ -399,6 +400,7 @@ function Camera_Pan()
 							image_index = 0;
 							direction = global.Directions.North;
 							FrameIndex = 0;
+							alarm_set(1, 1)
 						}
 					}
 					//Activate Idle Thrower NPCs
@@ -453,35 +455,35 @@ function Camera_Pan()
 						}
 					}
 					//Activate NPCs that move on a path
-					if instance_exists(Entity_Parent_NPC_Path) = true
-					{
-						with Entity_Parent_NPC_Path
-						{
-							var CoordinateIndex = floor(FrameIndex / 4)
-							if CurrentPath[CoordinateIndex][2] = "wait"
-							{
-								var randomDelay = round(random_range(CurrentPath[CoordinateIndex][3],CurrentPath[CoordinateIndex][4]))
-								
-								image_speed = 0
-								CurrentCoordinates = [x + CurrentPath[CoordinateIndex][0], y + CurrentPath[CoordinateIndex][1]]
-								CanContinue = false
-								EnemyState = NPCStates.Idle
-								FrameIndex = 4
-								if randomDelay = 0
-								{
-									alarm_set(1,4)
-								}
-								else
-								{
-									alarm_set(1, randomDelay);
-								}
-							}
-							else
-							{
-								alarm_set(1, 1);
-							}
-						}
-					}
+					//if instance_exists(Entity_Parent_NPC_Path) = true
+					//{
+					//	with Entity_Parent_NPC_Path
+					//	{
+					//		var CoordinateIndex = floor(FrameIndex / 4)
+					//		if CurrentPath[CoordinateIndex][2] = "wait"
+					//		{
+					//			var randomDelay = round(random_range(CurrentPath[CoordinateIndex][3],CurrentPath[CoordinateIndex][4]))
+					//			
+					//			image_speed = 0
+					//			CurrentCoordinates = [x + CurrentPath[CoordinateIndex][0], y + CurrentPath[CoordinateIndex][1]]
+					//			CanContinue = false
+					//			EnemyState = NPCStates.Idle
+					//			FrameIndex = 4
+					//			if randomDelay = 0
+					//			{
+					//				alarm_set(1,4)
+					//			}
+					//			else
+					//			{
+					//				alarm_set(1, randomDelay);
+					//			}
+					//		}
+					//		else
+					//		{
+					//			alarm_set(1, 1);
+					//		}
+					//	}
+					//}
 					HasPanned = false
 				}
 			}
