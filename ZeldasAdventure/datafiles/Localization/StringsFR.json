@@ -38,7 +38,7 @@
 				"Controls": "Contrôles",
 				"ResetSettings": "Réinitialiser",
 				"SaveSettings": "Sauvegarder",
-				"UnsavedChangesHint": "Vous n'avez pas enregistré vos changements.\nIls seront perdus si vous quittez ce menu."
+				"UnsavedChangesHint": "Des modifications n'ont pas été sauvegardées.\nSi vous quittez ce menu, elles seront perdues."
 			},
 			"GameSubMenu": {
 				"ToggleOff": "Non",
