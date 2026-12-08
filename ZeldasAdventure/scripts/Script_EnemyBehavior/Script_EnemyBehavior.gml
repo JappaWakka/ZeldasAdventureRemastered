@@ -10,7 +10,7 @@ function Script_AggroRange()
 				{
 					if Entity_Player.y < self.y
 					{
-						if self.y - Entity_Player.y <= 60
+						if self.y - Entity_Player.y <= 80
 						{
 							ChangeDelay_Min = 0.5 * FrameRate
 							ChangeDelay_Max = 1 * FrameRate
@@ -19,7 +19,7 @@ function Script_AggroRange()
 					}
 					else
 					{
-						if Entity_Player.y - self.y <= 60
+						if Entity_Player.y - self.y <= 80
 						{
 							ChangeDelay_Min = 0.5 * FrameRate
 							ChangeDelay_Max = 1 * FrameRate
@@ -34,7 +34,7 @@ function Script_AggroRange()
 				{
 					if Entity_Player.y < self.y
 					{
-						if self.y - Entity_Player.y <= 60
+						if self.y - Entity_Player.y <= 80
 						{
 							ChangeDelay_Min = 0.5 * FrameRate
 							ChangeDelay_Max = 1 * FrameRate
@@ -43,7 +43,7 @@ function Script_AggroRange()
 					}
 					else
 					{
-						if Entity_Player.y - self.y <= 60
+						if Entity_Player.y - self.y <= 80
 						{
 							ChangeDelay_Min = 0.5 * FrameRate
 							ChangeDelay_Max = 1 * FrameRate
@@ -99,10 +99,20 @@ function EnemyChangeDirection_Straight()
 				{
 					if Entity_Player.y < self.y
 					{
+						if point_distance(x,y,Entity_Player.x,y) > point_distance(x,y,x,Entity_Player.y)
+						_direction = global.Directions.West
+						else if point_distance(x,y,Entity_Player.x,y) < point_distance(x,y,x,Entity_Player.y)
+						_direction = global.Directions.North
+						else
 						_direction = choose(global.Directions.West,global.Directions.North);
 					}
 					else
 					{
+						if point_distance(x,y,Entity_Player.x,y) > point_distance(x,y,x,Entity_Player.y)
+						_direction = global.Directions.West
+						else if point_distance(x,y,Entity_Player.x,y) < point_distance(x,y,x,Entity_Player.y)
+						_direction = global.Directions.South
+						else
 						_direction = choose(global.Directions.West,global.Directions.South);
 					}
 				}
@@ -110,10 +120,20 @@ function EnemyChangeDirection_Straight()
 				{
 					if Entity_Player.y < self.y
 					{
+						if point_distance(x,y,Entity_Player.x,y) > point_distance(x,y,x,Entity_Player.y)
+						_direction = global.Directions.East
+						else if point_distance(x,y,Entity_Player.x,y) < point_distance(x,y,x,Entity_Player.y)
+						_direction = global.Directions.North
+						else
 						_direction = choose(global.Directions.East,global.Directions.North);
 					}
 					else
 					{
+						if point_distance(x,y,Entity_Player.x,y) > point_distance(x,y,x,Entity_Player.y)
+						_direction = global.Directions.East
+						else if point_distance(x,y,Entity_Player.x,y) < point_distance(x,y,x,Entity_Player.y)
+						_direction = global.Directions.South
+						else
 						_direction = choose(global.Directions.East,global.Directions.South);
 					}
 				}
@@ -154,8 +174,31 @@ function EnemyChangeDirection_Straight()
 				}
 				else
 				{
-					speed = 0
-					ChangeDirection = true
+					move_bounce_all(true)
+					
+					var plus90 = direction + 90
+					x_target = x+lengthdir_x(speed, plus90);
+					y_target = y+lengthdir_y(speed, plus90);
+					
+					var CanTurnRight = false
+					var CanTurnLeft = false
+					if IsNextPositionOutsideBorder(x_target,y_target,plus90) = false and (place_meeting(x_target, y_target, Parent_Solid) = false and place_meeting(x_target, y_target, Parent_UseItem_RedBoots) = false and place_meeting(x_target, y_target, Parent_ProjectilesCanPass) = false and place_meeting(x_target, y_target, Parent_EnemyNPCSolid) = false)
+					{
+						CanTurnRight = true
+					}
+					var min90 = direction - 90
+					x_target = x+lengthdir_x(speed, min90);
+					y_target = y+lengthdir_y(speed, min90);
+					if IsNextPositionOutsideBorder(x_target,y_target,min90) = false and (place_meeting(x_target, y_target, Parent_Solid) = false and place_meeting(x_target, y_target, Parent_UseItem_RedBoots) = false and place_meeting(x_target, y_target, Parent_ProjectilesCanPass) = false and place_meeting(x_target, y_target, Parent_EnemyNPCSolid) = false)
+					{
+						CanTurnLeft = true
+					}
+					if CanTurnLeft = true and CanTurnRight = true
+					direction = choose(plus90,min90)
+					else if CanTurnLeft = true and CanTurnRight = false
+					direction = min90
+					else if CanTurnLeft = false and CanTurnRight = true
+					direction = plus90
 				}
 			}
 		}
@@ -199,8 +242,29 @@ function EnemyChangeDirection_Straight()
 			}
 			else
 			{
-				speed = 0
-				ChangeDirection = true
+				var plus90 = direction + 90
+				x_target = x+lengthdir_x(speed, plus90);
+				y_target = y+lengthdir_y(speed, plus90);
+				
+				var CanTurnRight = false
+				var CanTurnLeft = false
+				if IsNextPositionOutsideBorder(x_target,y_target,plus90) = false and (place_meeting(x_target, y_target, Parent_Solid) = false and place_meeting(x_target, y_target, Parent_UseItem_RedBoots) = false and place_meeting(x_target, y_target, Parent_ProjectilesCanPass) = false and place_meeting(x_target, y_target, Parent_EnemyNPCSolid) = false)
+				{
+					CanTurnRight = true
+				}
+				var min90 = direction - 90
+				x_target = x+lengthdir_x(speed, min90);
+				y_target = y+lengthdir_y(speed, min90);
+				if IsNextPositionOutsideBorder(x_target,y_target,min90) = false and (place_meeting(x_target, y_target, Parent_Solid) = false and place_meeting(x_target, y_target, Parent_UseItem_RedBoots) = false and place_meeting(x_target, y_target, Parent_ProjectilesCanPass) = false and place_meeting(x_target, y_target, Parent_EnemyNPCSolid) = false)
+				{
+					CanTurnLeft = true
+				}
+				if CanTurnLeft = true and CanTurnRight = true
+				direction = choose(plus90,min90)
+				else if CanTurnLeft = true and CanTurnRight = false
+				direction = min90
+				else if CanTurnLeft = false and CanTurnRight = true
+				direction = plus90
 			}
 		}
 	}

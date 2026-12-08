@@ -41,6 +41,10 @@ if DamageDelay = 0
 				}
 			}
 		}
+		else
+		{
+			instance_create_layer(other.x,other.y,"ProjectilesParticlesAndItemDrops",Entity_Particle_ProjectileDestroy)
+		}
 	}
 }
 instance_destroy(other)

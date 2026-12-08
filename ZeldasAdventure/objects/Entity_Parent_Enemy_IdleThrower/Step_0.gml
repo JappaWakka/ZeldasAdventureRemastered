@@ -39,8 +39,8 @@ if IsPlayerOnSameTile_EnemyOrNPC() = true && global.CameraIsFading = false
 				{
 					alarm_set(1, round(random_range(MinThrowDelay, MaxThrowDelay)));
 				}
+				PreviousFrame = floor(image_index)
 			}
-			PreviousFrame = floor(image_index)
 		}
 		else if (floor(image_index) >= image_number - 1)
 		{

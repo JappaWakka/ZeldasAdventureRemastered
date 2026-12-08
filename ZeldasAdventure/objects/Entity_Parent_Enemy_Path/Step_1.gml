@@ -135,3 +135,7 @@ if IsPlayerOnSameTile_EnemyOrNPC() = true && global.CameraIsFading = false and I
 		}
 	}
 }
+if IsMenuVisible() = true or global.CameraIsFading = true
+{
+	image_speed = 0
+}

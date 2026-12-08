@@ -3,7 +3,7 @@ if IsPlayerOnSameTile() = true
 {
 	if Item_FindIndex(Spells.Feather,1) = -1
 	{
-		if global.CameraIsPanning = false
+		if global.CameraIsPanning = false and global.CurrentDialogue_Asset = Dialog_None
 		{
 			if Register_Registered(Registers.Waldensop_Intro) = false
 			{

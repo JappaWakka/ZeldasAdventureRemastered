@@ -1,10 +1,29 @@
 //If the player is on the same tile
 if IsPlayerOnSameTile() = true
 {
-	//Activate
-	visible = true;
-	speed = ProjectileSpeed
-	image_speed = 1
+	if global.CameraIsFading = false
+	{
+		//Activate
+		timeline_running = true
+		visible = true;
+		speed = ProjectileSpeed
+		image_speed = 1
+	}
+	else
+	{
+		timeline_running = false
+		//Deactivate
+		if global.RemasteredMode = false
+		{
+			visible = false;
+		}
+		else
+		{
+			visible = true
+		}
+		speed = 0
+		image_speed = 0
+	}
 }
 else
 {

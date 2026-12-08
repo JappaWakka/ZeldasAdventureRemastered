@@ -17,7 +17,14 @@ if IsPlayerOnSameTile() = true
 	else
 	{
 		//Deactivate
-		visible = false;
+		if global.RemasteredMode = false
+		{
+			visible = false;
+		}
+		else
+		{
+			visible = true
+		}
 		speed = 0
 		image_speed = 0
 	}
