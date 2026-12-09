@@ -12,11 +12,14 @@ switch Price
 	case 150:
 		image_index = 3
 		break;
-	case 300:
+	case 200:
 		image_index = 4
 		break;
-	case 500:
+	case 300:
 		image_index = 5
+		break;
+	case 500:
+		image_index = 6
 		break;
 }
 if Animate = false
