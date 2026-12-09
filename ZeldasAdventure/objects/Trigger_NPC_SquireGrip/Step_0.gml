@@ -81,7 +81,7 @@ if IsPlayerOnSameTile() = true
 else
 {
 	HasTalked = false
-	if global.RemasteredMode = true and Register_Registered(Registers.SquireGrip_SoBusyGotToGo) = true and global.CameraIsPanning = false
+	if global.RemasteredMode = true and Register_Registered(Registers.SquireGrip_SoBusyGotToGo) = true and IsPlayerOnSameTile(true,false) = false and global.CameraIsPanning = false
 	{
 		instance_destroy(Entity_NPC_SquireGrip)
 		instance_destroy()

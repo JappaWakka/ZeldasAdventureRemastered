@@ -1,10 +1,5 @@
 if IsPlayerOnSameTile() = true
 {
-	if Register_Registered(Registers.Llort_Defeated) = true
-	{
-		instance_destroy()
-	}
-	
 	if Register_Registered(Registers.Llort_YouAreNotWanted) = false and global.FadeAlpha < 64
 	{
 		if global.CurrentDialogue_Asset = Dialog_None
@@ -15,7 +10,7 @@ if IsPlayerOnSameTile() = true
 		}
 		
 	}
-		
+			
 	if global.CurrentDialogue_Asset != Dialog_None
 	{
 		if IsMenuVisible() = false

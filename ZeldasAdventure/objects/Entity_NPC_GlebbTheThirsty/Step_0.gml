@@ -103,7 +103,7 @@ if IsPlayerOnSameTile() = true
 }
 else
 {
-	if Item_FindIndex(Treasures.VialOfWind,0) <> -1
+	if Item_FindIndex(Treasures.VialOfWind,0) <> -1 and IsPlayerOnSameTile(true,false) = false and global.CameraIsPanning = false
 	{
 		instance_destroy()
 	}

@@ -2,9 +2,9 @@
   "$GMSprite":"v2",
   "%Name":"ForestOfTorian_23_Warp",
   "bboxMode":0,
-  "bbox_bottom":150,
+  "bbox_bottom":146,
   "bbox_left":316,
-  "bbox_right":328,
+  "bbox_right":327,
   "bbox_top":125,
   "collisionKind":0,
   "collisionTolerance":0,
@@ -12,14 +12,14 @@
   "edgeFiltering":false,
   "For3D":false,
   "frames":[
-    {"$GMSpriteFrame":"v1","%Name":"e32d19cf-1049-45a3-9fce-bffb54b73cc8","name":"e32d19cf-1049-45a3-9fce-bffb54b73cc8","resourceType":"GMSpriteFrame","resourceVersion":"2.0",},
+    {"$GMSpriteFrame":"v1","%Name":"dcc868bc-d69b-4405-8eee-486c53cca156","name":"dcc868bc-d69b-4405-8eee-486c53cca156","resourceType":"GMSpriteFrame","resourceVersion":"2.0",},
   ],
   "gridX":0,
   "gridY":0,
   "height":240,
   "HTile":false,
   "layers":[
-    {"$GMImageLayer":"","%Name":"1bde6732-70e0-48fb-af82-2fe570508b3c","blendMode":0,"displayName":"default","isLocked":false,"name":"1bde6732-70e0-48fb-af82-2fe570508b3c","opacity":100.0,"resourceType":"GMImageLayer","resourceVersion":"2.0","visible":true,},
+    {"$GMImageLayer":"","%Name":"b0390de8-cf44-4d2d-a50f-9e3c4c4ec060","blendMode":0,"displayName":"default","isLocked":false,"name":"b0390de8-cf44-4d2d-a50f-9e3c4c4ec060","opacity":100.0,"resourceType":"GMImageLayer","resourceVersion":"2.0","visible":true,},
   ],
   "name":"ForestOfTorian_23_Warp",
   "nineSlice":null,
@@ -69,8 +69,8 @@
     "tracks":[
       {"$GMSpriteFramesTrack":"","builtinName":0,"events":[],"inheritsTrackColour":true,"interpolation":1,"isCreationTrack":false,"keyframes":{"$KeyframeStore<SpriteFrameKeyframe>":"","Keyframes":[
             {"$Keyframe<SpriteFrameKeyframe>":"","Channels":{
-                "0":{"$SpriteFrameKeyframe":"","Id":{"name":"e32d19cf-1049-45a3-9fce-bffb54b73cc8","path":"sprites/ForestOfTorian_23_Warp/ForestOfTorian_23_Warp.yy",},"resourceType":"SpriteFrameKeyframe","resourceVersion":"2.0",},
-              },"Disabled":false,"id":"528285df-86e2-41c3-8dc0-51cee53446a6","IsCreationKey":false,"Key":0.0,"Length":1.0,"resourceType":"Keyframe<SpriteFrameKeyframe>","resourceVersion":"2.0","Stretch":false,},
+                "0":{"$SpriteFrameKeyframe":"","Id":{"name":"dcc868bc-d69b-4405-8eee-486c53cca156","path":"sprites/ForestOfTorian_23_Warp/ForestOfTorian_23_Warp.yy",},"resourceType":"SpriteFrameKeyframe","resourceVersion":"2.0",},
+              },"Disabled":false,"id":"5c54829e-fecc-4a5b-9661-8fafc4ac09df","IsCreationKey":false,"Key":0.0,"Length":1.0,"resourceType":"Keyframe<SpriteFrameKeyframe>","resourceVersion":"2.0","Stretch":false,},
           ],"resourceType":"KeyframeStore<SpriteFrameKeyframe>","resourceVersion":"2.0",},"modifiers":[],"name":"frames","resourceType":"GMSpriteFramesTrack","resourceVersion":"2.0","spriteId":null,"trackColour":0,"tracks":[],"traits":0,},
     ],
     "visibleRange":null,

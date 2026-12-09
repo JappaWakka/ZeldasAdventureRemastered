@@ -26,18 +26,21 @@ if IsPlayerOnSameTile() = true
 }
 else
 {
-	if global.RemasteredMode = false
+	if IsPlayerOnSameTile(true,false) = false and global.CameraIsPanning = false
 	{
-		if Register_Registered(Registers.Lonlyn_Greetings) = true and Register_Registered(Registers.Lonlyn_HasGivenMoney) = true and global.CameraIsPanning = false
+		if global.RemasteredMode = false
 		{
-			instance_destroy()
+			if Register_Registered(Registers.Lonlyn_Greetings) = true and Register_Registered(Registers.Lonlyn_HasGivenMoney) = true
+			{
+				instance_destroy()
+			}
 		}
-	}
-	else
-	{
-		if Register_Registered(Registers.Lonlyn_CannotHelpYou) = true and global.CameraIsPanning = false
+		else
 		{
-			instance_destroy()
+			if Register_Registered(Registers.Lonlyn_CannotHelpYou) = true
+			{
+				instance_destroy()
+			}
 		}
 	}
 }

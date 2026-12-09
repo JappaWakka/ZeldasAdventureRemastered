@@ -1,7 +1,9 @@
 {
   "$GMObject":"",
   "%Name":"Entity_Parent_Enemy_Keese",
-  "eventList":[],
+  "eventList":[
+    {"$GMEvent":"v1","%Name":"","collisionObjectId":null,"eventNum":2,"eventType":3,"isDnD":false,"name":"","resourceType":"GMEvent","resourceVersion":"2.0",},
+  ],
   "managed":true,
   "name":"Entity_Parent_Enemy_Keese",
   "overriddenProperties":[

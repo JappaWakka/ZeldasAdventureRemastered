@@ -47,7 +47,7 @@ if IsPlayerOnSameTile() = true
 }
 else
 {
-	if Register_Registered(Registers.Enid_StolenHeart) = true
+	if Register_Registered(Registers.Enid_StolenHeart) = true and IsPlayerOnSameTile(true,false) = false and global.CameraIsPanning = false
 	{
 		instance_destroy()
 	}

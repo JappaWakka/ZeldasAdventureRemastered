@@ -113,9 +113,9 @@ function UseTreasure_Rubies()
 		}
 	}
 	//Wimbich Town Merchant
-	else if global.CurrentTile.x = 10 && global.CurrentTile.y = 12
+	else if global.CurrentTile.x = 10 && global.CurrentTile.y = 13
 	{
-		//If you already have both the Magic Shield and Candle
+		//If you already have both the Life Potion and the Candle
 		if Item_FindIndex(Treasures.LifePotion,0) <> -1 && Item_FindIndex(Treasures.Candle,0) <> -1 and instance_exists(Entity_Particle_Pickup_Disappear) = false
 		{
 			if global.RemasteredMode = true

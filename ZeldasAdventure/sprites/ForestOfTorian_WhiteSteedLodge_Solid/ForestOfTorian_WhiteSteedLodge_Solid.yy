@@ -12,14 +12,14 @@
   "edgeFiltering":false,
   "For3D":false,
   "frames":[
-    {"$GMSpriteFrame":"v1","%Name":"c092f332-0f11-4805-8b6b-baf392392872","name":"c092f332-0f11-4805-8b6b-baf392392872","resourceType":"GMSpriteFrame","resourceVersion":"2.0",},
+    {"$GMSpriteFrame":"v1","%Name":"3d4f006a-d86c-45e4-ad58-cd406ed82c79","name":"3d4f006a-d86c-45e4-ad58-cd406ed82c79","resourceType":"GMSpriteFrame","resourceVersion":"2.0",},
   ],
   "gridX":0,
   "gridY":0,
   "height":240,
   "HTile":false,
   "layers":[
-    {"$GMImageLayer":"","%Name":"709c082b-251a-4bf9-bb9d-e151bc41b299","blendMode":0,"displayName":"default","isLocked":false,"name":"709c082b-251a-4bf9-bb9d-e151bc41b299","opacity":100.0,"resourceType":"GMImageLayer","resourceVersion":"2.0","visible":true,},
+    {"$GMImageLayer":"","%Name":"aa9069b0-fd97-4c9a-834b-8b7f0c30a113","blendMode":0,"displayName":"default","isLocked":false,"name":"aa9069b0-fd97-4c9a-834b-8b7f0c30a113","opacity":100.0,"resourceType":"GMImageLayer","resourceVersion":"2.0","visible":true,},
   ],
   "name":"ForestOfTorian_WhiteSteedLodge_Solid",
   "nineSlice":null,
@@ -69,8 +69,8 @@
     "tracks":[
       {"$GMSpriteFramesTrack":"","builtinName":0,"events":[],"inheritsTrackColour":true,"interpolation":1,"isCreationTrack":false,"keyframes":{"$KeyframeStore<SpriteFrameKeyframe>":"","Keyframes":[
             {"$Keyframe<SpriteFrameKeyframe>":"","Channels":{
-                "0":{"$SpriteFrameKeyframe":"","Id":{"name":"c092f332-0f11-4805-8b6b-baf392392872","path":"sprites/ForestOfTorian_WhiteSteedLodge_Solid/ForestOfTorian_WhiteSteedLodge_Solid.yy",},"resourceType":"SpriteFrameKeyframe","resourceVersion":"2.0",},
-              },"Disabled":false,"id":"f348c565-78a0-41ad-8b14-f22ef9d44d52","IsCreationKey":false,"Key":0.0,"Length":1.0,"resourceType":"Keyframe<SpriteFrameKeyframe>","resourceVersion":"2.0","Stretch":false,},
+                "0":{"$SpriteFrameKeyframe":"","Id":{"name":"3d4f006a-d86c-45e4-ad58-cd406ed82c79","path":"sprites/ForestOfTorian_WhiteSteedLodge_Solid/ForestOfTorian_WhiteSteedLodge_Solid.yy",},"resourceType":"SpriteFrameKeyframe","resourceVersion":"2.0",},
+              },"Disabled":false,"id":"6b66ad73-8f66-4a20-8e9b-215248279a2b","IsCreationKey":false,"Key":0.0,"Length":1.0,"resourceType":"Keyframe<SpriteFrameKeyframe>","resourceVersion":"2.0","Stretch":false,},
           ],"resourceType":"KeyframeStore<SpriteFrameKeyframe>","resourceVersion":"2.0",},"modifiers":[],"name":"frames","resourceType":"GMSpriteFramesTrack","resourceVersion":"2.0","spriteId":null,"trackColour":0,"tracks":[],"traits":0,},
     ],
     "visibleRange":null,

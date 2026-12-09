@@ -9,7 +9,7 @@ draw_rectangle(DrawStart.x,DrawStart.y,DrawStart.x + 384,DrawStart.y + 240,false
 draw_set_color(c_white)
 draw_set_alpha(1)
 
-if Alpha > 0 && IsMenuVisible() = false && IsPlayerOnSameTile() = true
+if Alpha > 0 and IsPlayerOnSameTile(false) = true
 {
 	//Draw Player
 	with Entity_Player

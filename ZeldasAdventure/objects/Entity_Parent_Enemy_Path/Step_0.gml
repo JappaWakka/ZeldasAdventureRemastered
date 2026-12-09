@@ -188,10 +188,6 @@ else
 	if IsMenuVisible() = false
 	{
 		CanContinue = false;
-		FrameIndex = 0;
-		x = OriginX;
-		y = OriginY;
-		image_index = 0;
 		direction = 90;
 	}
 	speed = global.EnemySpeeds.Still;

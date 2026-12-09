@@ -1,9 +1,5 @@
 if IsPlayerOnSameTile() = true
 {
-	if Register_Registered(Registers.Pasquinade_Defeated) = true
-	{
-		instance_destroy()
-	}
 	
 	if Register_Registered(Registers.Pasquinade_WelcomeMyLovely) = false and global.FadeAlpha < 64
 	{

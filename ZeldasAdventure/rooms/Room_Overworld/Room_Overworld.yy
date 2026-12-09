@@ -263,7 +263,6 @@
     {"name":"inst_308262C2","path":"rooms/Room_Overworld/Room_Overworld.yy",},
     {"name":"inst_FAB56C0","path":"rooms/Room_Overworld/Room_Overworld.yy",},
     {"name":"inst_4332211B","path":"rooms/Room_Overworld/Room_Overworld.yy",},
-    {"name":"inst_226A69E","path":"rooms/Room_Overworld/Room_Overworld.yy",},
     {"name":"inst_18093387","path":"rooms/Room_Overworld/Room_Overworld.yy",},
     {"name":"inst_3B81C2F1","path":"rooms/Room_Overworld/Room_Overworld.yy",},
     {"name":"inst_32E4AF5B","path":"rooms/Room_Overworld/Room_Overworld.yy",},
@@ -842,6 +841,7 @@
     {"name":"inst_40330726","path":"rooms/Room_Overworld/Room_Overworld.yy",},
     {"name":"inst_557E60C1","path":"rooms/Room_Overworld/Room_Overworld.yy",},
     {"name":"inst_1D808A48","path":"rooms/Room_Overworld/Room_Overworld.yy",},
+    {"name":"inst_226A69E","path":"rooms/Room_Overworld/Room_Overworld.yy",},
   ],
   "isDnd":false,
   "layers":[

@@ -30,6 +30,20 @@ if room == Room_Overworld
 		global.CurrentDialogue_Asset = Dialog_None
 		global.Subtitle = ""
 	}
+	
+	
+	if global.CurrentDialogue_Asset <> Dialog_None
+	{
+		if IsMenuVisible() = true
+		{
+			audio_pause_sound(global.CurrentDialogue_ID)
+			global.Subtitle = ""
+		}
+		else
+		{
+			audio_resume_sound(global.CurrentDialogue_ID)
+		}
+	}
 
 }
 

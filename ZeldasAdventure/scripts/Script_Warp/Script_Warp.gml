@@ -28,11 +28,11 @@ function WarpTo(WarpArray, DeleteEnemiesIfDied = false, FadeSpeed = 12)
 			{
 				if timeline_index = Timeline_Damage_Player
 				{
-					visible = true
 					timeline_running = false
 					timeline_index = -1
 					DamageDelay = 0
 					DistanceLeftToKnockBack = 0
+					image_alpha = 1;
 				}
 			}
 		}
@@ -337,13 +337,13 @@ function SetWarpLocations()
 			
 		//GreatWimbich
 		GreatWimbich_GeneralStore_Inside : [7,11,204,200,global.Directions.North],
-		GreatWimbich_GeneralStore_Outside : [10,12,62,160,global.Directions.South],
+		GreatWimbich_GeneralStore_Outside : [10,12,62,166,global.Directions.South],
 		GreatWimbich_MagicStore_Inside : [8,11,124,200,global.Directions.North],
-		GreatWimbich_MagicStore_Outside : [10,12,276,160,global.Directions.South],
+		GreatWimbich_MagicStore_Outside : [10,12,276,166,global.Directions.South],
 		GreatWimbich_Blacksmith_Inside : [9,11,156,200,global.Directions.North],
-		GreatWimbich_Blacksmith_Outside : [11,12,128,160,global.Directions.South],
+		GreatWimbich_Blacksmith_Outside : [11,12,128,166,global.Directions.South],
 		GreatWimbich_TwinFatherHouse_Inside : [9,12,204,196,global.Directions.North],
-		GreatWimbich_TwinFatherHouse_Outside : [11,13,248,176,global.Directions.South],
+		GreatWimbich_TwinFatherHouse_Outside : [11,13,248,180,global.Directions.South],
 		
 		//Forest of Torian
 		ForestOfTorian_WhiteSteedLodge_Inside : [13,6,180,208,global.Directions.North],
@@ -373,7 +373,7 @@ function SetWarpLocations()
 		ShrineOfEarth_Spawn_Entrance : [6,35,106,118,global.Directions.South],
 		ShrineOfEarth_Spawn_Boss : [12,31,87,136,global.Directions.East],
 		ShrineOfEarth_09_to_11 : [11,35,288,208,global.Directions.North],
-		ShrineOfEarth_11_to_09 : [11,38,288,24,global.Directions.South],
+		ShrineOfEarth_11_to_09 : [11,38,288,28,global.Directions.South],
 		ShrineOfEarth_13_to_14 : [9,34,360,136,global.Directions.West],
 		ShrineOfEarth_14_to_13 : [11,34,24,136,global.Directions.East],
 		ShrineOfEarth_20_to_21 : [12,30,184,204,global.Directions.North],

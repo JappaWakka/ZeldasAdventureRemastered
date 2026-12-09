@@ -47,7 +47,7 @@ if IsPlayerOnSameTile() = true and global.CameraIsPanning = false
 }
 else
 {
-	if Item_FindIndex(Spells.JadeRing,1) <> -1
+	if Item_FindIndex(Spells.JadeRing,1) <> -1 and IsPlayerOnSameTile(true,false) = false and global.CameraIsPanning = false
 	{
 		instance_destroy()
 	}

@@ -12,14 +12,14 @@
   "edgeFiltering":false,
   "For3D":false,
   "frames":[
-    {"$GMSpriteFrame":"v1","%Name":"55ed70df-0bb6-45ec-8cb9-54ee067ba1bf","name":"55ed70df-0bb6-45ec-8cb9-54ee067ba1bf","resourceType":"GMSpriteFrame","resourceVersion":"2.0",},
+    {"$GMSpriteFrame":"v1","%Name":"6f0f35a2-128c-403c-ab7b-00f1aac2be52","name":"6f0f35a2-128c-403c-ab7b-00f1aac2be52","resourceType":"GMSpriteFrame","resourceVersion":"2.0",},
   ],
   "gridX":0,
   "gridY":0,
   "height":240,
   "HTile":false,
   "layers":[
-    {"$GMImageLayer":"","%Name":"4e5cc802-497c-4548-86bf-7b48bef19cd5","blendMode":0,"displayName":"default","isLocked":false,"name":"4e5cc802-497c-4548-86bf-7b48bef19cd5","opacity":100.0,"resourceType":"GMImageLayer","resourceVersion":"2.0","visible":true,},
+    {"$GMImageLayer":"","%Name":"25490af1-edf8-4ddb-b6de-2bb6f9255e97","blendMode":0,"displayName":"default","isLocked":false,"name":"25490af1-edf8-4ddb-b6de-2bb6f9255e97","opacity":100.0,"resourceType":"GMImageLayer","resourceVersion":"2.0","visible":true,},
   ],
   "name":"ForestOfTorian_TreeTrunkCave_Solid",
   "nineSlice":null,
@@ -69,8 +69,8 @@
     "tracks":[
       {"$GMSpriteFramesTrack":"","builtinName":0,"events":[],"inheritsTrackColour":true,"interpolation":1,"isCreationTrack":false,"keyframes":{"$KeyframeStore<SpriteFrameKeyframe>":"","Keyframes":[
             {"$Keyframe<SpriteFrameKeyframe>":"","Channels":{
-                "0":{"$SpriteFrameKeyframe":"","Id":{"name":"55ed70df-0bb6-45ec-8cb9-54ee067ba1bf","path":"sprites/ForestOfTorian_TreeTrunkCave_Solid/ForestOfTorian_TreeTrunkCave_Solid.yy",},"resourceType":"SpriteFrameKeyframe","resourceVersion":"2.0",},
-              },"Disabled":false,"id":"2e7ab0cd-25da-4d70-bc0e-b472a2b000f4","IsCreationKey":false,"Key":0.0,"Length":1.0,"resourceType":"Keyframe<SpriteFrameKeyframe>","resourceVersion":"2.0","Stretch":false,},
+                "0":{"$SpriteFrameKeyframe":"","Id":{"name":"6f0f35a2-128c-403c-ab7b-00f1aac2be52","path":"sprites/ForestOfTorian_TreeTrunkCave_Solid/ForestOfTorian_TreeTrunkCave_Solid.yy",},"resourceType":"SpriteFrameKeyframe","resourceVersion":"2.0",},
+              },"Disabled":false,"id":"727a74f3-e1f0-40ae-ba72-d8f327b8c52c","IsCreationKey":false,"Key":0.0,"Length":1.0,"resourceType":"Keyframe<SpriteFrameKeyframe>","resourceVersion":"2.0","Stretch":false,},
           ],"resourceType":"KeyframeStore<SpriteFrameKeyframe>","resourceVersion":"2.0",},"modifiers":[],"name":"frames","resourceType":"GMSpriteFramesTrack","resourceVersion":"2.0","spriteId":null,"trackColour":0,"tracks":[],"traits":0,},
     ],
     "visibleRange":null,

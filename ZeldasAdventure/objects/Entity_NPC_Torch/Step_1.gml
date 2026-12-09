@@ -1,7 +1,21 @@
 ///@description Torch NPC Step Event
-if IsPlayerOnSameTile() = true
+if global.RemasteredMode = true
 {
 	visible = true
+}
+else
+{
+	if global.CameraIsPanning = true or IsPlayerOnSameTile_EnemyOrNPC() = false
+	{
+		visible = false
+	}
+	else
+	{
+		visible = true
+	}
+}
+if IsPlayerOnSameTile() = true
+{
 	if Animating = true
 	{
 		image_speed = d(ImageSpeed)
@@ -18,5 +32,4 @@ else
 	Animating = true
 	image_speed = 0
 	image_index = 0
-	visible = false
 }

@@ -35,16 +35,20 @@ if OpeningClosing = true
 			if Obj_InventoryManager.Alpha = 0
 			{
 				instance_activate_object(Entity_Parent_Player)
+				instance_activate_region(global.CurrentTile.x * tileWidth, global.CurrentTile.y *tileHeight, tileWidth, tileHeight,true);
+				instance_activate_object(Entity_Parent_NPC_Path);
 				if object_exists(Entity_Parent_NPC) = true
 				{
 					with(Entity_Parent_NPC)
 					{
-						image_speed = ImageSpeed;
+						if Animating = true
+						{
+							image_speed = d(ImageSpeed)
+						}
+						
 						visible = true;
 					}
 				}
-				instance_activate_region(global.CurrentTile.x * tileWidth, global.CurrentTile.y *tileHeight, tileWidth, tileHeight,true);
-				instance_activate_object(Entity_Parent_NPC_Path);
 			}
 		}
 		OpeningClosing = false;

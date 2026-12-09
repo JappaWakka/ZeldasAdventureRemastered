@@ -102,7 +102,7 @@ if IsPlayerOnSameTile() = true
 }
 else
 {
-	if Item_FindIndex(Spells.Firestorm,1) <> -1
+	if Item_FindIndex(Spells.Firestorm,1) <> -1 and IsPlayerOnSameTile(true,false) = false and global.CameraIsPanning = false
 	{
 		instance_destroy()
 	}

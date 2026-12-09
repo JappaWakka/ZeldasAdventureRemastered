@@ -1,7 +1,7 @@
 ///@description Lonlyn NPC Begin Step Event
 if global.RemasteredMode = true
 {
-	if Register_Registered(Registers.Gwynla_YouLookTiredMyLady) = true and Item_FindIndex(Spells.Noise,1) <> -1 and instance_exists(Entity_NPC_Gwynla) = 0 and global.CameraIsPanning = false
+	if Register_Registered(Registers.Gwynla_YouLookTiredMyLady) = true and Item_FindIndex(Spells.Noise,1) <> -1 and instance_exists(Entity_NPC_Gwynla) = 0 and IsPlayerOnSameTile(true,false) = false
 	{
 		visible = true
 	}
@@ -14,7 +14,7 @@ else
 	}
 	else
 	{
-		if Register_Registered(Registers.Gwynla_YouLookTiredMyLady) = true and Item_FindIndex(Spells.Noise,1) <> -1 and instance_exists(Entity_NPC_Gwynla) = 0 and global.CameraIsPanning = false
+		if Register_Registered(Registers.Gwynla_YouLookTiredMyLady) = true and Item_FindIndex(Spells.Noise,1) <> -1 and instance_exists(Entity_NPC_Gwynla) = 0 and IsPlayerOnSameTile(true,false) = false
 		{
 			visible = true
 		}
@@ -39,13 +39,10 @@ else
 	if IsMenuVisible() = false
 	{
 		CanContinue = false;
-		FrameIndex = 0;
 		if NPCState = NPCStates.StopPath
 		{
 			NPCState = NPCStates.Idle
 		}
-		x = OriginX;
-		y = OriginY;
 		image_index = 0;
 		direction = 90;
 	}

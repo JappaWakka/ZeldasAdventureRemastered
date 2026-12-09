@@ -1,10 +1,5 @@
 if IsPlayerOnSameTile() = true
 {
-	if Register_Registered(Registers.Pasquinade_Defeated) = true
-	{
-		instance_destroy()
-	}
-	
 	if Register_Registered(Registers.Shurmak_LookBeyondIllusion) = false and global.FadeAlpha < 64
 	{
 		if global.CurrentDialogue_Asset = Dialog_None

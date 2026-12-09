@@ -1,10 +1,5 @@
 if IsPlayerOnSameTile() = true
 {
-	if Register_Registered(Registers.Llort_Defeated) = true
-	{
-		instance_destroy()
-	}
-	
 	if Register_Registered(Registers.RedSardak_Intro) = false and instance_exists(Entity_Enemy_Sardak_Red) = true and global.FadeAlpha < 64
 	{
 		if global.CurrentDialogue_Asset = Dialog_None

@@ -1,26 +1,40 @@
 // Script assets have changed for v2.3.0 see
 // https://help.yoyogames.com/hc/en-us/articles/360005277377 for more information
-function IsPlayerOnSameTile()
+function IsPlayerOnSameTile(CheckForCameraPanning = true,PlayerTileBasedOnPlayerPosition = true)
 {
 	var PlayerTile =
 	{
 		x : global.CurrentTile.x * tileWidth,
 		y : global.CurrentTile.y * tileHeight
 	}
-	if instance_number(Entity_Parent_Player) > 0
+	if PlayerTileBasedOnPlayerPosition = true
 	{
-		PlayerTile =
+		if instance_number(Entity_Parent_Player) > 0
 		{
-			x : (Entity_Collision_Player.x / tileWidth - frac(Entity_Collision_Player.x / tileWidth)) * tileWidth,
-			y : (Entity_Collision_Player.y / tileHeight - frac(Entity_Collision_Player.y / tileHeight)) * tileHeight
+			PlayerTile =
+			{
+				x : (Entity_Collision_Player.x / tileWidth - frac(Entity_Collision_Player.x / tileWidth)) * tileWidth,
+				y : (Entity_Collision_Player.y / tileHeight - frac(Entity_Collision_Player.y / tileHeight)) * tileHeight
+			}
 		}
 	}
 	
 	if x >= PlayerTile.x and x < PlayerTile.x + tileWidth and
-	y >= PlayerTile.y and y < PlayerTile.y + tileHeight and
-	global.CameraIsPanning = false
+	y >= PlayerTile.y and y < PlayerTile.y + tileHeight
 	{
-		return true
+		if CheckForCameraPanning = false
+		{
+			return true
+		}
+		else
+		if global.CameraIsPanning = false
+		{
+			return true
+		}
+		else
+		{
+			return false
+		}
 	}
 	else
 	{

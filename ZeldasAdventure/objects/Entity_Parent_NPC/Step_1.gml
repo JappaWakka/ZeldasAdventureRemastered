@@ -33,13 +33,10 @@ else
 	if IsMenuVisible() = false
 	{
 		CanContinue = false;
-		FrameIndex = 0;
 		if NPCState = NPCStates.StopPath
 		{
 			NPCState = NPCStates.Idle
 		}
-		x = OriginX;
-		y = OriginY;
 		image_index = 0;
 		direction = 90;
 	}

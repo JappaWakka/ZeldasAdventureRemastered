@@ -1,9 +1,5 @@
 if IsPlayerOnSameTile() = true
 {
-	if Register_Registered(Registers.Llort_Defeated) = true
-	{
-		instance_destroy()
-	}
 	
 	if Register_Registered(Registers.Llort_TakingMyThings) = false and global.FadeAlpha < 64
 	{
