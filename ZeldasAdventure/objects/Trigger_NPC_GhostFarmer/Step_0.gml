@@ -53,10 +53,6 @@ if IsPlayerOnSameTile() = true and instance_exists(Entity_NPC_GhostFarmer) = tru
 	{
 		if IsMenuVisible() = false
 		{
-			if audio_is_paused(global.CurrentDialogue_ID) = true
-			{
-				audio_resume_sound(global.CurrentDialogue_ID)
-			}
 			var AudioPosition = audio_sound_get_track_position(global.CurrentDialogue_ID)
 			if global.CurrentDialogue_Asset = Dialog_GreatWimbich_GhostFarmer_StayBack
 			{
@@ -71,14 +67,6 @@ if IsPlayerOnSameTile() = true and instance_exists(Entity_NPC_GhostFarmer) = tru
 				global.Subtitle = Subtitle_GreatWimbich_GhostFarmer_ShrineOfWater_Remastered(AudioPosition)
 			}
 			
-		}
-		else
-		{
-			if audio_is_paused(global.CurrentDialogue_ID) = false
-			{
-				audio_pause_sound(global.CurrentDialogue_ID)
-			}
-			global.Subtitle = ""
 		}
 	}
 	else

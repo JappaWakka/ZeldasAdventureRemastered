@@ -38,10 +38,6 @@ if IsPlayerOnSameTile() = true
 	{
 		if IsMenuVisible() = false
 		{
-			if audio_is_paused(global.CurrentDialogue_ID) = true
-			{
-				audio_resume_sound(global.CurrentDialogue_ID)
-			}
 			var AudioPosition = audio_sound_get_track_position(global.CurrentDialogue_ID)
 			if global.CurrentDialogue_Asset = Dialog_ForestOfTorian_22_Waldensop_GoodMorn
 			{

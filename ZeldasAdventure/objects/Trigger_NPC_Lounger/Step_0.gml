@@ -41,10 +41,6 @@ if IsPlayerOnSameTile() = true
 	{
 		if IsMenuVisible() = false
 		{
-			if audio_is_paused(global.CurrentDialogue_ID) = true
-			{
-				audio_resume_sound(global.CurrentDialogue_ID)
-			}
 			var AudioPosition = audio_sound_get_track_position(global.CurrentDialogue_ID)
 			if global.CurrentDialogue_Asset = Dialog_GreatWimbich_Lounger_HiThere
 			{
@@ -59,14 +55,6 @@ if IsPlayerOnSameTile() = true
 				global.Subtitle = Subtitle_GreatWimbich_Lounger_GoAway(AudioPosition)
 			}
 			
-		}
-		else
-		{
-			if audio_is_paused(global.CurrentDialogue_ID) = false
-			{
-				audio_pause_sound(global.CurrentDialogue_ID)
-			}
-			global.Subtitle = ""
 		}
 	}
 }
