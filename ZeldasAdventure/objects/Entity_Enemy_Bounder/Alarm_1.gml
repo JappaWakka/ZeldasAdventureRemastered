@@ -1,5 +1,5 @@
 /// @description Create Projectile
-if EnemyState != EnemyStates.Attack
+if EnemyState != EnemyStates.Attack and IsMenuVisible() = false
 {
 	var WaterGlob = instance_create_layer(x,y,"ProjectilesParticlesAndItemDrops",Projectile)
 	WaterGlob.direction = direction

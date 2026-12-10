@@ -23,7 +23,7 @@
   ],
   "name":"Sprite_Projectile_Enemy_Wizzrobe_South",
   "nineSlice":null,
-  "origin":4,
+  "origin":9,
   "parent":{
     "name":"Wizzrobe",
     "path":"folders/Sprites/Entities/Projectiles_Enemies/Wizzrobe.yy",
@@ -75,7 +75,7 @@
     ],
     "visibleRange":null,
     "volume":1.0,
-    "xorigin":17,
+    "xorigin":18,
     "yorigin":10,
   },
   "swatchColours":null,

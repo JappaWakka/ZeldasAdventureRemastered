@@ -1,2 +1,0 @@
-instance_create_layer(x,y,"ProjectilesParticlesAndItemDrops",Entity_Particle_ProjectileDestroy)
-instance_destroy()

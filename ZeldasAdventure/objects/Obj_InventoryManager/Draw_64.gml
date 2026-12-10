@@ -16,6 +16,7 @@ if OpeningClosing = true
 		{
 			Alpha = 255;
 			instance_deactivate_object(Entity_Parent_Player)
+			instance_deactivate_object(Entity_Parent_NPC_Path);
 			if object_exists(Entity_Parent_NPC) = true
 			{
 				with(Entity_Parent_NPC)
@@ -28,14 +29,12 @@ if OpeningClosing = true
 			instance_deactivate_layer("Enemies_AboveForeground");
 			instance_deactivate_layer("ProjectilesParticlesAndItemDrops");
 			instance_deactivate_layer("TemporaryProgressionBlocker_Spikes");
-			instance_deactivate_object(Entity_Parent_NPC_Path);
 		}
 		else
 		{
 			Alpha = 0;
 			instance_activate_object(Entity_Parent_Player)
 			instance_activate_region(global.CurrentTile.x * tileWidth, global.CurrentTile.y *tileHeight, tileWidth, tileHeight,true);
-			instance_activate_object(Entity_Parent_NPC_Path);
 			if object_exists(Entity_Parent_NPC) = true
 			{
 				with(Entity_Parent_NPC)
@@ -47,6 +46,7 @@ if OpeningClosing = true
 					visible = true;
 				}
 			}
+			instance_activate_object(Entity_Parent_NPC_Path);			
 		}
 		OpeningClosing = false;
 	}

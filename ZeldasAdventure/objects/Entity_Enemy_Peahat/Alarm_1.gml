@@ -1,5 +1,5 @@
 /// @description Create Projectile
-if EnemyState != EnemyStates.Attack
+if EnemyState != EnemyStates.Attack and IsMenuVisible() = false
 {
 	instance_create_layer(x,y,"ProjectilesParticlesAndItemDrops",Entity_Projectile_Enemy_Peahat)
 	EnemyState = EnemyStates.Attack

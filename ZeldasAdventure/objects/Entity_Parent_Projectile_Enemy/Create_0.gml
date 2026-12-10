@@ -9,3 +9,7 @@ if ProjectileDirection = "TowardsPlayer"
 		SetDirectionLater = true
 	}
 }
+else
+{
+	direction = -1
+}

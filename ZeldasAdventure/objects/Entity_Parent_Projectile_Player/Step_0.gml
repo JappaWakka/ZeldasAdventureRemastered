@@ -31,6 +31,15 @@ else
 	}
 }
 
+//Collision with Solid Objects
+if collision_rectangle(x-7,y-4,x+7,y+4,Parent_Solid,true,true)
+{
+	if direction != -1
+	{
+		instance_create_layer(x,y,"ProjectilesParticlesAndItemDrops",Entity_Particle_ProjectileDestroy)
+		instance_destroy()
+	}
+}
 
 //Don't move outside of the current tile
 if x + abs(hspeed) * 3 >= global.CurrentTile.x * tileWidth + tileWidth && hspeed > 0 or

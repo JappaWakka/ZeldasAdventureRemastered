@@ -173,7 +173,7 @@ if room = Room_Overworld
 		}
 	}
 	
-	if EnemySound = -1 and global.EnemySoundPlaying = false
+	if EnemySound = -1 and global.EnemySoundPlaying = false and global.CameraIsPanning = false and global.CameraIsFading = false
 	{
 		if global.EnemySound[0] != -1 and global.EnemySound[1] != -1
 		{

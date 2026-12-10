@@ -1,17 +1,24 @@
-if global.RemasteredMode = true
+if IsMenuVisible(false) = false and Register_Registered(Registers.Door_Stalfos_19) = false
 {
-	visible = true
-}
-else
-{
-	if global.CameraIsPanning = true or IsPlayerOnSameTile_EnemyOrNPC() = false
-	{
-		visible = false
-	}
-	else
+	if global.RemasteredMode = true
 	{
 		visible = true
 	}
+	else
+	{
+		if global.CameraIsPanning = true or IsPlayerOnSameTile_EnemyOrNPC() = false
+		{
+			visible = false
+		}
+		else
+		{
+			visible = true
+		}
+	}
+}
+else
+{
+	visible = false
 }
 
 //If the player is on the same tile

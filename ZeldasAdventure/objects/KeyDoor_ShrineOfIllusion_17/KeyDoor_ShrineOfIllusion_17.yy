@@ -32,7 +32,7 @@
   "properties":[],
   "resourceType":"GMObject",
   "resourceVersion":"2.0",
-  "solid":true,
+  "solid":false,
   "spriteId":{
     "name":"Shrine_Illusion_17_Collision_KeyDoor",
     "path":"sprites/Shrine_Illusion_17_Collision_KeyDoor/Shrine_Illusion_17_Collision_KeyDoor.yy",

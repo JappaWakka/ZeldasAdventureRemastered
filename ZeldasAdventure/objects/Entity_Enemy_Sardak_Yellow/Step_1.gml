@@ -33,12 +33,7 @@ if IsMenuVisible() = false and global.CameraIsFading = false
 			speed = RegularSpeed
 		}
 	}
-	
-	if EnemyState = EnemyStates.Attack
-	{
-		run_alarm(ResetAlarm)
-	}
-	
+		
 	if ChangeDirection = true
 	{
 		if EnemyState != EnemyStates.Damaged && EnemyState != EnemyStates.Attack
@@ -56,4 +51,13 @@ if IsMenuVisible() = false and global.CameraIsFading = false
 else
 {
 	speed = global.EnemySpeeds.Still
+}
+
+if IsMenuVisible(false) = false
+{
+	if EnemyState = EnemyStates.Attack
+	{
+		run_alarm(ResetAlarm)
+	}
+	
 }

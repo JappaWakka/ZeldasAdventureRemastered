@@ -105,7 +105,7 @@ function InitGameVariables()
 	
 	//System Variables
 	#macro FrameRate 60
-	#macro CurrentVersion 0.10
+	#macro CurrentVersion 0.12
 	Init_SpawnPoints_TileMap()
 	WorldMap_Tiles_Init()
 	Font_CreateFonts()

@@ -120,17 +120,7 @@ function Camera_Pan()
 			//Set the player's acceleration when a Slippery Floor trigger is there or not
 			if instance_exists(SlipperyFloor) = true
 			{
-				with SlipperyFloor
-				{
-					if IsPlayerOnSameTile() = true
-					{
-						Entity_Collision_Player.Acceleration = PlayerAcceleration_Slippery
-					}
-					else
-					{
-						Entity_Collision_Player.Acceleration = PlayerBaseSpeed * Entity_Collision_Player.SpeedMultiplier
-					}
-				}				
+				Entity_Collision_Player.Acceleration = PlayerAcceleration_Slippery
 			}
 			else
 			{
@@ -279,6 +269,16 @@ function Camera_Pan()
 								}
 							}
 						}
+						//Set the player's acceleration when a Slippery Floor trigger is there or not
+						if instance_exists(SlipperyFloor) = true
+						{
+							Entity_Collision_Player.Acceleration = PlayerAcceleration_Slippery
+						}
+						else
+						{
+							Entity_Collision_Player.Acceleration = PlayerBaseSpeed * Entity_Collision_Player.SpeedMultiplier
+						}
+						
 						HasPanned = false
 					}
 				}
@@ -393,6 +393,16 @@ function Camera_Pan()
 			{
 				if HasPanned = true and global.CameraIsPanning = false
 				{
+					//Set the player's acceleration when a Slippery Floor trigger is there or not
+					if instance_exists(SlipperyFloor) = true
+					{
+						Entity_Collision_Player.Acceleration = PlayerAcceleration_Slippery
+					}
+					else
+					{
+						Entity_Collision_Player.Acceleration = PlayerBaseSpeed * Entity_Collision_Player.SpeedMultiplier
+					}
+					
 					//Reset Enemies
 					if instance_exists(Entity_Parent_Enemy) = true
 					{

@@ -7,26 +7,34 @@ if IsPlayerOnSameTile() = true
 		SetDirectionLater = false
 	}
 	
-	if global.CameraIsFading = false
+	if direction = -1
 	{
-		//Activate
-		visible = true;
-		speed = ProjectileSpeed
-		image_speed = 1
+		visible = false
+		speed = 0
 	}
 	else
 	{
-		//Deactivate
-		if global.RemasteredMode = false
+		if global.CameraIsFading = false
 		{
-			visible = false;
+			//Activate
+			visible = true;
+			speed = ProjectileSpeed
+			image_speed = 1
 		}
 		else
 		{
-			visible = true
+			//Deactivate
+			if global.RemasteredMode = false
+			{
+				visible = false;
+			}
+			else
+			{
+				visible = true
+			}
+			speed = 0
+			image_speed = 0
 		}
-		speed = 0
-		image_speed = 0
 	}
 }
 else
@@ -37,6 +45,15 @@ else
 	}
 }
 
+//Collision with Solid Objects
+if collision_rectangle(x-7,y-4,x+7,y+4,Parent_Solid,true,true)
+{
+	if direction != -1
+	{
+		instance_create_layer(x,y,"ProjectilesParticlesAndItemDrops",Entity_Particle_ProjectileDestroy)
+		instance_destroy()
+	}
+}
 
 //Don't move outside of the current tile
 if x + abs(hspeed) * 3 >= global.CurrentTile.x * tileWidth + tileWidth && hspeed > 0 or

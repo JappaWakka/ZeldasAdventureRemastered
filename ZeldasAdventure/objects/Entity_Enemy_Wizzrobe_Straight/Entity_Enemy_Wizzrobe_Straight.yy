@@ -49,8 +49,8 @@
     "path":"sprites/Sprite_Enemy_Wizzrobe_Straight_North/Sprite_Enemy_Wizzrobe_Straight_North.yy",
   },
   "spriteMaskId":{
-    "name":"Enemy_Collision_Solid_48px",
-    "path":"sprites/Enemy_Collision_Solid_48px/Enemy_Collision_Solid_48px.yy",
+    "name":"Enemy_Collision_Solid_64px",
+    "path":"sprites/Enemy_Collision_Solid_64px/Enemy_Collision_Solid_64px.yy",
   },
   "visible":true,
 }

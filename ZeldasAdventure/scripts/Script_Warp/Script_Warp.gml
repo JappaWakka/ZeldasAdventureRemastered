@@ -209,17 +209,7 @@ function WarpTo(WarpArray, DeleteEnemiesIfDied = false, FadeSpeed = 12)
 		//Set the player's acceleration when a Slippery Floor trigger is there or not
 		if instance_exists(SlipperyFloor) = true
 		{
-			with SlipperyFloor
-			{
-				if IsPlayerOnSameTile() = true
-				{
-					Entity_Collision_Player.Acceleration = PlayerAcceleration_Slippery
-				}
-				else
-				{
-					Entity_Collision_Player.Acceleration = PlayerBaseSpeed * Entity_Collision_Player.SpeedMultiplier
-				}
-			}				
+			Entity_Collision_Player.Acceleration = PlayerAcceleration_Slippery
 		}
 		else
 		{

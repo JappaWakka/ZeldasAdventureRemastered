@@ -1,18 +1,26 @@
-if global.RemasteredMode = true
+if IsMenuVisible(false) = false
 {
-	visible = true
-}
-else
-{
-	if global.CameraIsPanning = true or IsPlayerOnSameTile_EnemyOrNPC() = false
-	{
-		visible = false
-	}
-	else
+	if global.RemasteredMode = true
 	{
 		visible = true
 	}
+	else
+	{
+		if global.CameraIsPanning = true or IsPlayerOnSameTile_EnemyOrNPC() = false
+		{
+			visible = false
+		}
+		else
+		{
+			visible = true
+		}
+	}
 }
+else
+{
+	visible = false
+}
+
 
 //If the player is on the same tile
 if IsPlayerOnSameTile_EnemyOrNPC() = true
