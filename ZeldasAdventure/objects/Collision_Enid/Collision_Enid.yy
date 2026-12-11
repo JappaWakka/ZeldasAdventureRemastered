@@ -32,7 +32,7 @@
   "properties":[],
   "resourceType":"GMObject",
   "resourceVersion":"2.0",
-  "solid":true,
+  "solid":false,
   "spriteId":{
     "name":"ForestOfOgham_14_Collision_Enid",
     "path":"sprites/ForestOfOgham_14_Collision_Enid/ForestOfOgham_14_Collision_Enid.yy",

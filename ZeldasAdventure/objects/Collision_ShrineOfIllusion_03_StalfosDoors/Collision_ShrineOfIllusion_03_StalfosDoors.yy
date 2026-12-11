@@ -29,7 +29,7 @@
   "properties":[],
   "resourceType":"GMObject",
   "resourceVersion":"2.0",
-  "solid":true,
+  "solid":false,
   "spriteId":{
     "name":"Shrine_Illusion_03_Collision_StalfosDoors",
     "path":"sprites/Shrine_Illusion_03_Collision_StalfosDoors/Shrine_Illusion_03_Collision_StalfosDoors.yy",

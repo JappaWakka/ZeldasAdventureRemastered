@@ -25,7 +25,8 @@ if IsPlayerOnSameTile_EnemyOrNPC() = true
 	if global.CameraIsFading = false
 	{
 		//Deal Damage to Player
-		if collision_ellipse(x + HitBox_Offset[0] - (HitBox_Attack[0]/2),y + HitBox_Offset[1] - (HitBox_Attack[1]/2),x + HitBox_Offset[0] + (HitBox_Attack[0]/2),y + HitBox_Offset[1] + (HitBox_Attack[1]/2),Entity_Player,true,true) and EnemyState != EnemyStates.Damaged and global.CanControlPlayer = true
+		if global.CameraIsPanning = false and global.CameraIsFading = false and
+		collision_ellipse(x + HitBox_Offset[0] - (HitBox_Attack[0]/2),y + HitBox_Offset[1] - (HitBox_Attack[1]/2),x + HitBox_Offset[0] + (HitBox_Attack[0]/2),y + HitBox_Offset[1] + (HitBox_Attack[1]/2),Entity_Player,true,true) and EnemyState != EnemyStates.Damaged and global.CanControlPlayer = true
 		{
 			if DeathAnimationCounter = -1
 			{

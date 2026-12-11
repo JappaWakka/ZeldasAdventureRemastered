@@ -29,7 +29,7 @@
   "properties":[],
   "resourceType":"GMObject",
   "resourceVersion":"2.0",
-  "solid":true,
+  "solid":false,
   "spriteId":{
     "name":"Shrine_Illusion_14_Collision_BlackOrbDoor",
     "path":"sprites/Shrine_Illusion_14_Collision_BlackOrbDoor/Shrine_Illusion_14_Collision_BlackOrbDoor.yy",

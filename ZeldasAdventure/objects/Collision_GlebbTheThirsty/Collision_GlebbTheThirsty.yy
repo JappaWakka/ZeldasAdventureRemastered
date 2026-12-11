@@ -32,7 +32,7 @@
   "properties":[],
   "resourceType":"GMObject",
   "resourceVersion":"2.0",
-  "solid":true,
+  "solid":false,
   "spriteId":{
     "name":"PlainOfAndor_20_Collision_GlebbTheThirsty",
     "path":"sprites/PlainOfAndor_20_Collision_GlebbTheThirsty/PlainOfAndor_20_Collision_GlebbTheThirsty.yy",

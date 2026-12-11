@@ -29,7 +29,7 @@
   "properties":[],
   "resourceType":"GMObject",
   "resourceVersion":"2.0",
-  "solid":true,
+  "solid":false,
   "spriteId":{
     "name":"Shrine_Illusion_07_Collision_PolsVoiceDoors",
     "path":"sprites/Shrine_Illusion_07_Collision_PolsVoiceDoors/Shrine_Illusion_07_Collision_PolsVoiceDoors.yy",

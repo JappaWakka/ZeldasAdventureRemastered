@@ -29,7 +29,7 @@
   "properties":[],
   "resourceType":"GMObject",
   "resourceVersion":"2.0",
-  "solid":true,
+  "solid":false,
   "spriteId":{
     "name":"Shrine_Illusion_24_Collision_BossDoors",
     "path":"sprites/Shrine_Illusion_24_Collision_BossDoors/Shrine_Illusion_24_Collision_BossDoors.yy",

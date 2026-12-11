@@ -32,7 +32,7 @@
   "properties":[],
   "resourceType":"GMObject",
   "resourceVersion":"2.0",
-  "solid":true,
+  "solid":false,
   "spriteId":{
     "name":"UbatoHills_02_TempSolid_ShrineOfDestiny",
     "path":"sprites/UbatoHills_02_TempSolid_ShrineOfDestiny/UbatoHills_02_TempSolid_ShrineOfDestiny.yy",

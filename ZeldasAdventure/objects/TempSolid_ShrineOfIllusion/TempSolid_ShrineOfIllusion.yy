@@ -32,7 +32,7 @@
   "properties":[],
   "resourceType":"GMObject",
   "resourceVersion":"2.0",
-  "solid":true,
+  "solid":false,
   "spriteId":{
     "name":"ForestOfTorian_01_TempSolid_ShrineOfIllusion",
     "path":"sprites/ForestOfTorian_01_TempSolid_ShrineOfIllusion/ForestOfTorian_01_TempSolid_ShrineOfIllusion.yy",

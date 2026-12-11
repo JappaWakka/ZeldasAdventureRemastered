@@ -29,7 +29,7 @@
   "properties":[],
   "resourceType":"GMObject",
   "resourceVersion":"2.0",
-  "solid":true,
+  "solid":false,
   "spriteId":{
     "name":"MeadowOfSkotness_01_Solid",
     "path":"sprites/MeadowOfSkotness_01_Solid/MeadowOfSkotness_01_Solid.yy",

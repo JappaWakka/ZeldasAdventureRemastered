@@ -29,7 +29,7 @@
   "properties":[],
   "resourceType":"GMObject",
   "resourceVersion":"2.0",
-  "solid":true,
+  "solid":false,
   "spriteId":{
     "name":"Shrine_Illusion_19_Collsion_StalfosSpikes",
     "path":"sprites/Shrine_Illusion_19_Collsion_StalfosSpikes/Shrine_Illusion_19_Collsion_StalfosSpikes.yy",

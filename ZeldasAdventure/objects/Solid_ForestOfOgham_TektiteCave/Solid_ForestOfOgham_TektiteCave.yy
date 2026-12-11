@@ -29,7 +29,7 @@
   "properties":[],
   "resourceType":"GMObject",
   "resourceVersion":"2.0",
-  "solid":true,
+  "solid":false,
   "spriteId":{
     "name":"ForestOfOgham_TektiteCave_Solid",
     "path":"sprites/ForestOfOgham_TektiteCave_Solid/ForestOfOgham_TektiteCave_Solid.yy",

@@ -29,7 +29,7 @@
   "properties":[],
   "resourceType":"GMObject",
   "resourceVersion":"2.0",
-  "solid":true,
+  "solid":false,
   "spriteId":{
     "name":"Shrine_Illusion_06_Collision_VireDoor",
     "path":"sprites/Shrine_Illusion_06_Collision_VireDoor/Shrine_Illusion_06_Collision_VireDoor.yy",

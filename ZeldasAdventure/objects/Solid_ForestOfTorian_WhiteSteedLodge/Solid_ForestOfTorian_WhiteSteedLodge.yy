@@ -29,7 +29,7 @@
   "properties":[],
   "resourceType":"GMObject",
   "resourceVersion":"2.0",
-  "solid":true,
+  "solid":false,
   "spriteId":{
     "name":"ForestOfTorian_WhiteSteedLodge_Solid",
     "path":"sprites/ForestOfTorian_WhiteSteedLodge_Solid/ForestOfTorian_WhiteSteedLodge_Solid.yy",

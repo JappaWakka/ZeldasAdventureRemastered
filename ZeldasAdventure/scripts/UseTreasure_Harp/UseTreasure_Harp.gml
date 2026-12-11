@@ -2,6 +2,7 @@ function UseTreasure_Harp()
 {
 	if global.CameraIsPanning = false and global.CurrentMap <> Maps.Overworld and global.CurrentMap <> Maps.Gauntlet
 	{
+		ResetDeathAmountForTriggers()
 		switch global.CurrentMap
 		{
 			case Maps.Shrine1:

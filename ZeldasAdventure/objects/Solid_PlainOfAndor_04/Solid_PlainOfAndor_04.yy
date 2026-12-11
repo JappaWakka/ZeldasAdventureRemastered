@@ -29,7 +29,7 @@
   "properties":[],
   "resourceType":"GMObject",
   "resourceVersion":"2.0",
-  "solid":true,
+  "solid":false,
   "spriteId":{
     "name":"PlainOfAndor_04_Solid",
     "path":"sprites/PlainOfAndor_04_Solid/PlainOfAndor_04_Solid.yy",

@@ -29,7 +29,7 @@
   "properties":[],
   "resourceType":"GMObject",
   "resourceVersion":"2.0",
-  "solid":true,
+  "solid":false,
   "spriteId":{
     "name":"Shrine_Illusion_15_Collision_KnifeDoor",
     "path":"sprites/Shrine_Illusion_15_Collision_KnifeDoor/Shrine_Illusion_15_Collision_KnifeDoor.yy",

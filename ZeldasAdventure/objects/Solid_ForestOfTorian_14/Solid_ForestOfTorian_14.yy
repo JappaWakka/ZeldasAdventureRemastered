@@ -29,7 +29,7 @@
   "properties":[],
   "resourceType":"GMObject",
   "resourceVersion":"2.0",
-  "solid":true,
+  "solid":false,
   "spriteId":{
     "name":"ForestOfTorian_14_Solid",
     "path":"sprites/ForestOfTorian_14_Solid/ForestOfTorian_14_Solid.yy",

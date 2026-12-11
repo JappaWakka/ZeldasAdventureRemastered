@@ -29,7 +29,7 @@
   "properties":[],
   "resourceType":"GMObject",
   "resourceVersion":"2.0",
-  "solid":true,
+  "solid":false,
   "spriteId":{
     "name":"UbatoHills_04_Solid",
     "path":"sprites/UbatoHills_04_Solid/UbatoHills_04_Solid.yy",

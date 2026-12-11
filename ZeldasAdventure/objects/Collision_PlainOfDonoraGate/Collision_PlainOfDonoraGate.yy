@@ -29,7 +29,7 @@
   "properties":[],
   "resourceType":"GMObject",
   "resourceVersion":"2.0",
-  "solid":true,
+  "solid":false,
   "spriteId":{
     "name":"PlainOfDonora_10_Collision_Gate",
     "path":"sprites/PlainOfDonora_10_Collision_Gate/PlainOfDonora_10_Collision_Gate.yy",

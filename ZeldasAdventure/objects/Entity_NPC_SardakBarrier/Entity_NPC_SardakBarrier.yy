@@ -36,7 +36,7 @@
   "properties":[],
   "resourceType":"GMObject",
   "resourceVersion":"2.0",
-  "solid":true,
+  "solid":false,
   "spriteId":{
     "name":"Sprite_NPC_SardakBarrier",
     "path":"sprites/Sprite_NPC_SardakBarrier/Sprite_NPC_SardakBarrier.yy",

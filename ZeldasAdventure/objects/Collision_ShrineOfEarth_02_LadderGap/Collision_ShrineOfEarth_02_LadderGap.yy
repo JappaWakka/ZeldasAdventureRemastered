@@ -29,7 +29,7 @@
   "properties":[],
   "resourceType":"GMObject",
   "resourceVersion":"2.0",
-  "solid":true,
+  "solid":false,
   "spriteId":{
     "name":"Shrine_Earth_02_Ladder",
     "path":"sprites/Shrine_Earth_02_Ladder/Shrine_Earth_02_Ladder.yy",

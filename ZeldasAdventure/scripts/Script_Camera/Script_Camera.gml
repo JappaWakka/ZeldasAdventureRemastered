@@ -48,8 +48,10 @@ function Camera_Pan()
 			y: clamp(Desired.y - Current.y, -global.CameraPanSpeed.y, +global.CameraPanSpeed.y),
 		}
 				
-		if ((Desired.x != Current.x) || (Desired.y != Current.y))
+		if ((Desired.x != Current.x) || (Desired.y != Current.y)) and IsMenuVisible() = false
 		{
+			global.CanControlPlayer = false
+			alarm_set(1,2)
 			//Set previous tile coordinates
 			global.PreviousTile.x = global.CurrentTile.x
 			global.PreviousTile.y = global.CurrentTile.y

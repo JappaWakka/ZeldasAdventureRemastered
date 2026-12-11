@@ -29,7 +29,7 @@
   "properties":[],
   "resourceType":"GMObject",
   "resourceVersion":"2.0",
-  "solid":true,
+  "solid":false,
   "spriteId":{
     "name":"ForestOfFindo_SeacoastPlain_Shortcut_Solid",
     "path":"sprites/ForestOfFindo_SeacoastPlain_Shortcut_Solid/ForestOfFindo_SeacoastPlain_Shortcut_Solid.yy",

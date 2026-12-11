@@ -2,6 +2,7 @@ if Triggered = true
 {
 	if Register_Registered(Registers.Pasquinade_Defeated) = true
 	{
+		ResetDeathAmountForTriggers()
 		WarpToLocation("Spawn_ShrineOfIllusion");
 	}
 	else
