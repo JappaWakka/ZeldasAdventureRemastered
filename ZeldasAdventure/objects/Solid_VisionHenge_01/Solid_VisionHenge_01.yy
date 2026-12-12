@@ -29,7 +29,7 @@
   "properties":[],
   "resourceType":"GMObject",
   "resourceVersion":"2.0",
-  "solid":false,
+  "solid":true,
   "spriteId":{
     "name":"VisionHenge_01_Solid",
     "path":"sprites/VisionHenge_01_Solid/VisionHenge_01_Solid.yy",

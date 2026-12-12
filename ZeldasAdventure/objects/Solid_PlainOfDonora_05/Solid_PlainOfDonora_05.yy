@@ -29,7 +29,7 @@
   "properties":[],
   "resourceType":"GMObject",
   "resourceVersion":"2.0",
-  "solid":false,
+  "solid":true,
   "spriteId":{
     "name":"PlainOfDonora_05_Solid",
     "path":"sprites/PlainOfDonora_05_Solid/PlainOfDonora_05_Solid.yy",

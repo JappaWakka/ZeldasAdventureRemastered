@@ -15,3 +15,5 @@ else
 }
 DistanceLeftToKnockBack = 0
 ChangeDirection = true
+if sprite_index != Sprite_Enemy_FloorSpikes and sprite_index != Sprite_Enemy_TallFire
+move_outside_solid(direction - 180,1)

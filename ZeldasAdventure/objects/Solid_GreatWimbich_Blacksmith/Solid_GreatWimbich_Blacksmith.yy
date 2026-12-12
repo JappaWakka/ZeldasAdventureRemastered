@@ -29,7 +29,7 @@
   "properties":[],
   "resourceType":"GMObject",
   "resourceVersion":"2.0",
-  "solid":false,
+  "solid":true,
   "spriteId":{
     "name":"GreatWimbich_Blacksmith_Solid",
     "path":"sprites/GreatWimbich_Blacksmith_Solid/GreatWimbich_Blacksmith_Solid.yy",

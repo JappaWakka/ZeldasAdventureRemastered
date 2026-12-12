@@ -82,6 +82,15 @@ function Camera_Pan()
 			//For resetting the positions of the enemies
 			HasPanned = true
 			
+			//Reset Straight Enemies start direction
+			if instance_exists(Entity_Parent_Enemy_Straight) = true
+			{
+				with Entity_Parent_Enemy_Straight
+				{
+					SetStartDirection = false
+				}
+			}
+			
 			//Temporarily prevent cycling platforms from disappearing
 			if global.CurrentTile.x = 20 && global.CurrentTile.y = 24
 			{
@@ -312,81 +321,18 @@ function Camera_Pan()
 			{
 				if global.FadeProgress = 2
 				{
-					//Activate enemies that move on a path
-					//if instance_exists(Entity_Parent_Enemy_Path) = true
-					//{
-					//	with Entity_Parent_Enemy_Path
-					//	{
-					//		var CoordinateIndex = floor(FrameIndex / 4)
-					//		if CoordinateIndex = 0
-					//		{
-					//			if CurrentPath[CoordinateIndex][2] = "wait"
-					//			{
-					//				var randomDelay = 0
-					//			
-					//				if array_length(CurrentPath[CoordinateIndex]) > 4
-					//				{
-					//					randomDelay = round(random_range(CurrentPath[CoordinateIndex][3],CurrentPath[CoordinateIndex][4]))
-					//				}
-					//				else
-					//				{
-					//					randomDelay = CurrentPath[CoordinateIndex][3]
-					//				}
-					//				
-					//				image_speed = 0
-					//				CurrentCoordinates = [x + CurrentPath[CoordinateIndex][0], y + CurrentPath[CoordinateIndex][1]]
-					//				CanContinue = false
-					//				EnemyState = EnemyStates.Idle
-					//				FrameIndex = 4
-					//				if randomDelay = 0
-					//				{
-					//					alarm_set(0,4)
-					//				}
-					//				else
-					//				{
-					//					alarm_set(0, randomDelay);
-					//				}
-					//			}
-					//			else
-					//			{
-					//				alarm_set(0, 1);
-					//			}
-					//		}
-					//	}
-					//}
-					////Activate NPCs that move on a path
-					//if instance_exists(Entity_Parent_NPC_Path) = true
-					//{
-					//	with Entity_Parent_NPC_Path
-					//	{
-					//		var CoordinateIndex = floor(FrameIndex / 4)
-					//		if CoordinateIndex = 0
-					//		{
-					//			if CurrentPath[CoordinateIndex][2] = "wait"
-					//			{
-					//				var randomDelay = round(random_range(CurrentPath[CoordinateIndex][3],CurrentPath[CoordinateIndex][4]))
-					//				
-					//				image_speed = 0
-					//				CurrentCoordinates = [x + CurrentPath[CoordinateIndex][0], y + CurrentPath[CoordinateIndex][1]]
-					//				CanContinue = false
-					//				EnemyState = NPCStates.Idle
-					//				FrameIndex = 4
-					//				if randomDelay = 0
-					//				{
-					//					alarm_set(1,4)
-					//				}
-					//				else
-					//				{
-					//					alarm_set(1, randomDelay);
-					//				}
-					//			}
-					//			else
-					//			{
-					//				alarm_set(1, 1);
-					//			}
-					//		}
-					//	}
-					//}
+					//Make Straight Enemies pick a direction
+					if instance_exists(Entity_Parent_Enemy_Straight) = true
+					{
+						with Entity_Parent_Enemy_Straight
+						{
+							if EnemyState = EnemyStates.Move and SetStartDirection = false
+							{
+								ChangeDirection = true
+								SetStartDirection = true
+							}
+						}
+					}
 					
 					global.CameraIsPanning = false;
 				}
@@ -414,6 +360,18 @@ function Camera_Pan()
 							y = OriginY
 							direction = global.Directions.North
 							image_index = 0
+						}
+					}
+					//Make Straight Enemies pick a direction
+					if instance_exists(Entity_Parent_Enemy_Straight) = true
+					{
+						with Entity_Parent_Enemy_Straight
+						{
+							if EnemyState = EnemyStates.Move and SetStartDirection = false
+							{
+								ChangeDirection = true
+								SetStartDirection = true
+							}
 						}
 					}
 					//Activate enemies that move on a path
@@ -454,75 +412,6 @@ function Camera_Pan()
 						}
 					}
 					
-					//if instance_exists(Entity_Parent_Enemy_Path) = true
-					//{
-					//	with Entity_Parent_Enemy_Path
-					//	{
-					//		FrameIndex = 0
-					//		var CoordinateIndex = floor(FrameIndex / 4)
-					//		if CurrentPath[CoordinateIndex][2] = "wait"
-					//		{
-					//			var randomDelay = 0
-					//
-					//			if array_length(CurrentPath[CoordinateIndex]) > 4
-					//			{
-					//				randomDelay = round(random_range(CurrentPath[CoordinateIndex][3],CurrentPath[CoordinateIndex][4]))
-					//			}
-					//			else
-					//			{
-					//				randomDelay = CurrentPath[CoordinateIndex][3]
-					//			}
-					//			
-					//			image_speed = 0
-					//			CurrentCoordinates = [x + CurrentPath[CoordinateIndex][0], y + CurrentPath[CoordinateIndex][1]]
-					//			CanContinue = false
-					//			EnemyState = EnemyStates.Idle
-					//			FrameIndex = 4
-					//			if randomDelay = 0
-					//			{
-					//				alarm_set(0,4)
-					//			}
-					//			else
-					//			{
-					//				alarm_set(0, randomDelay);
-					//			}
-					//		}
-					//		else
-					//		{
-					//			alarm_set(0, 1);
-					//		}
-					//	}
-					//}
-					//Activate NPCs that move on a path
-					//if instance_exists(Entity_Parent_NPC_Path) = true
-					//{
-					//	with Entity_Parent_NPC_Path
-					//	{
-					//		var CoordinateIndex = floor(FrameIndex / 4)
-					//		if CurrentPath[CoordinateIndex][2] = "wait"
-					//		{
-					//			var randomDelay = round(random_range(CurrentPath[CoordinateIndex][3],CurrentPath[CoordinateIndex][4]))
-					//			
-					//			image_speed = 0
-					//			CurrentCoordinates = [x + CurrentPath[CoordinateIndex][0], y + CurrentPath[CoordinateIndex][1]]
-					//			CanContinue = false
-					//			EnemyState = NPCStates.Idle
-					//			FrameIndex = 4
-					//			if randomDelay = 0
-					//			{
-					//				alarm_set(1,4)
-					//			}
-					//			else
-					//			{
-					//				alarm_set(1, randomDelay);
-					//			}
-					//		}
-					//		else
-					//		{
-					//			alarm_set(1, 1);
-					//		}
-					//	}
-					//}
 					HasPanned = false
 				}
 			}

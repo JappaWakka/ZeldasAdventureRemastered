@@ -29,7 +29,7 @@
   "properties":[],
   "resourceType":"GMObject",
   "resourceVersion":"2.0",
-  "solid":false,
+  "solid":true,
   "spriteId":{
     "name":"Shrine_Earth_09_Solid",
     "path":"sprites/Shrine_Earth_09_Solid/Shrine_Earth_09_Solid.yy",

@@ -29,7 +29,7 @@
   "properties":[],
   "resourceType":"GMObject",
   "resourceVersion":"2.0",
-  "solid":false,
+  "solid":true,
   "spriteId":{
     "name":"Verna_01_Solid",
     "path":"sprites/Verna_01_Solid/Verna_01_Solid.yy",

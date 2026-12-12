@@ -51,6 +51,14 @@ function WarpTo(WarpArray, DeleteEnemiesIfDied = false, FadeSpeed = 12)
 	//When fading in
 	if global.FadeProgress = 1
 	{
+		//Reset Straight Enemies start direction
+		if instance_exists(Entity_Parent_Enemy_Straight) = true
+		{
+			with Entity_Parent_Enemy_Straight
+			{
+				SetStartDirection = false
+			}
+		}
 		var DestinationX = PlayerX
 		if PlayerX = -1 and instance_exists(Entity_Collision_Player) = true
 		{
@@ -196,6 +204,18 @@ function WarpTo(WarpArray, DeleteEnemiesIfDied = false, FadeSpeed = 12)
 	}
 	if global.FadeProgress = 2 //Finished warping
 	{
+		//Make Straight Enemies pick a direction
+		if instance_exists(Entity_Parent_Enemy_Straight) = true
+		{
+			with Entity_Parent_Enemy_Straight
+			{
+				if EnemyState = EnemyStates.Move and SetStartDirection = false
+				{
+					ChangeDirection = true
+					SetStartDirection = true
+				}
+			}
+		}
 		//Disable Cycling Platforms Object after panning
 		if DisablePlatformsObject = true && global.CurrentTile.x != 20 && global.CurrentTile.y != 24
 		{

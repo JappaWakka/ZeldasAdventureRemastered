@@ -29,7 +29,7 @@
   "properties":[],
   "resourceType":"GMObject",
   "resourceVersion":"2.0",
-  "solid":false,
+  "solid":true,
   "spriteId":{
     "name":"ForestOfTorian_TreeTrunkCave_Solid",
     "path":"sprites/ForestOfTorian_TreeTrunkCave_Solid/ForestOfTorian_TreeTrunkCave_Solid.yy",

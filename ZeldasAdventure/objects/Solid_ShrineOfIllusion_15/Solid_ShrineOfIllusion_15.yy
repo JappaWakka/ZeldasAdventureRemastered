@@ -29,7 +29,7 @@
   "properties":[],
   "resourceType":"GMObject",
   "resourceVersion":"2.0",
-  "solid":false,
+  "solid":true,
   "spriteId":{
     "name":"Shrine_Illusion_15_Solid",
     "path":"sprites/Shrine_Illusion_15_Solid/Shrine_Illusion_15_Solid.yy",

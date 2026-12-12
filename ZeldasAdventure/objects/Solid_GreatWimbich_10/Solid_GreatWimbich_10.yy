@@ -29,7 +29,7 @@
   "properties":[],
   "resourceType":"GMObject",
   "resourceVersion":"2.0",
-  "solid":false,
+  "solid":true,
   "spriteId":{
     "name":"GreatWimbich_10_Solid",
     "path":"sprites/GreatWimbich_10_Solid/GreatWimbich_10_Solid.yy",

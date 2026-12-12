@@ -29,7 +29,7 @@
   "properties":[],
   "resourceType":"GMObject",
   "resourceVersion":"2.0",
-  "solid":false,
+  "solid":true,
   "spriteId":{
     "name":"UbatoHills_GubashaDesert_Shortcut_Solid",
     "path":"sprites/UbatoHills_GubashaDesert_Shortcut_Solid/UbatoHills_GubashaDesert_Shortcut_Solid.yy",

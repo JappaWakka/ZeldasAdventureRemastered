@@ -29,7 +29,7 @@
   "properties":[],
   "resourceType":"GMObject",
   "resourceVersion":"2.0",
-  "solid":false,
+  "solid":true,
   "spriteId":{
     "name":"ForestOfOgham_11_Solid",
     "path":"sprites/ForestOfOgham_11_Solid/ForestOfOgham_11_Solid.yy",

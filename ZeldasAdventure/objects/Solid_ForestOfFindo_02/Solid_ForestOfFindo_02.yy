@@ -29,7 +29,7 @@
   "properties":[],
   "resourceType":"GMObject",
   "resourceVersion":"2.0",
-  "solid":false,
+  "solid":true,
   "spriteId":{
     "name":"ForestOfFindo_02_Solid",
     "path":"sprites/ForestOfFindo_02_Solid/ForestOfFindo_02_Solid.yy",

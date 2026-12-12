@@ -29,7 +29,7 @@
   "properties":[],
   "resourceType":"GMObject",
   "resourceVersion":"2.0",
-  "solid":false,
+  "solid":true,
   "spriteId":{
     "name":"GreatWimbich_TwinFatherHouse_Solid",
     "path":"sprites/GreatWimbich_TwinFatherHouse_Solid/GreatWimbich_TwinFatherHouse_Solid.yy",

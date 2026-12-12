@@ -32,7 +32,7 @@
   "properties":[],
   "resourceType":"GMObject",
   "resourceVersion":"2.0",
-  "solid":false,
+  "solid":true,
   "spriteId":{
     "name":"Shrine_Earth_21_BossDoor_South",
     "path":"sprites/Shrine_Earth_21_BossDoor_South/Shrine_Earth_21_BossDoor_South.yy",
