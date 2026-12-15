@@ -1,10 +1,32 @@
+if IsMenuVisible(false) = false
+{
+	if global.RemasteredMode = true
+	{
+		visible = true
+	}
+	else
+	{
+		if global.CameraIsPanning = true or IsPlayerOnSameTile_EnemyOrNPC() = false
+		{
+			visible = false
+		}
+		else
+		{
+			visible = true
+		}
+	}
+}
+else
+{
+	visible = false
+}
+
 //If the player is on the same tile
 if IsPlayerOnSameTile_EnemyOrNPC() = true
 {
 	if global.CameraIsFading = false
 	{
 		//Activate
-		visible = true;
 		if alarm_get(0) = -1
 		{
 			if EnemyState = EnemyStates.Move
@@ -25,7 +47,6 @@ if IsPlayerOnSameTile_EnemyOrNPC() = true
 else
 {
 	//Deactivate
-	visible = false
 	if IsMenuVisible() = false && global.CameraIsFading = false
 	{
 		if path_index != -1

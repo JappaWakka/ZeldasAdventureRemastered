@@ -35,7 +35,7 @@ if room == Room_Overworld //Check if we're in the Overworld room and not in the 
 
 if global.Initialized = true
 {
-	if room == Room_Overworld //Check if we're in the Overworld room and not in the Main Menu or a Cutscene room for example
+	if room == Room_Overworld and global.CameraIsFading = false //Check if we're in the Overworld room and not in the Main Menu or a Cutscene room for example
 	{
 		global.CameraIsPanning = false; //Make the player able to move again
 		//Set the various global.CurrentMusic properties to the ones defined in the global.Music[x][y] array based on the current tile the player is on
@@ -45,6 +45,13 @@ if global.Initialized = true
 			Audio_SetCurrentMusic(global.Music[global.CurrentTile.x][global.CurrentTile.y])
 		}
 	}
+	else
+	{
+		global.CameraIsPanning = false; //Make the player able to move again
+		Audio_StopMusic()
+		Audio_SetCurrentMusic("Silence")
+	}
+	
 	global.CurrentDialogue_Asset = Dialog_None;
 	global.CurrentDialogue_ID = audio_play_sound(Dialog_None,500,false);
 	BGAudio_Track = Audio_PlayMusic(global.CurrentMusic_Asset); //Play the current song

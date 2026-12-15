@@ -60,7 +60,7 @@ if IsPlayerOnSameTile() = true
 }
 else
 {
-	if Register_Registered(Registers.Waldensop_HaveLeftTile) = false
+	if Register_Registered(Registers.Waldensop_HaveLeftTile) = false and Register_Registered(Registers.Waldensop_Intro) = true
 	{
 		Register_Add(Registers.Waldensop_HaveLeftTile)
 	}
