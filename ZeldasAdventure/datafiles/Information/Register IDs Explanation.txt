@@ -82,12 +82,12 @@ ID		Internal Variable Name					What the game thinks happened if the ID is added 
 61		TownMerchant_ForThirtySuns				''Great Wimbich Town Merchant has spoken upon entering the tile she is on for the first time
 62		TownMerchant_KindaTiredToday			''Great Wimbich Town Merchant has spoken upon entering the tile she is on for the second time (Remastered Mode)
 63		TwinFather_WelcomeToMyHome				''Twins' Father has spoken his introduction dialogue upon entering his house for the first time
-64		WimbichSmithy_Intro						''Great Wimbich Smithy has spoken upon entering his establishment for the first time
-65		WimbichSmithy_ChooseItemAndHurry		''Great Wimbich Smithy has spoken upon entering his establishment for the second time (Remastered Mode)
-66		WimbichSmithy_Coal						''Great Wimbich Smithy has spoken and given you a Diamond after giving him Coal
-67		TwinFather_CoalAndRubies				''Twins' Father has given the hint about Coal and Diamonds after his introduction (Remastered Mode)
-68		TwinFather_VaguelyFamiliar				''Twins' Father has spoken upon entering his house for the second time (Remastered Mode)
-69		Yvonne									''Yvonne has spoken and at the end of her dialogue has given you the Flute
+64		TwinFather_CoalAndRubies				''Twins' Father has given the hint about Coal and Diamonds after his introduction (Remastered Mode)
+65		TwinFather_VaguelyFamiliar				''Twins' Father has spoken upon entering his house for the second time (Remastered Mode)
+66		Yvonne									''Yvonne has spoken and at the end of her dialogue has given you the Flute
+67		WimbichSmithy_Intro						''Great Wimbich Smithy has spoken upon entering his establishment for the first time
+68		WimbichSmithy_ChooseItemAndHurry		''Great Wimbich Smithy has spoken upon entering his establishment for the second time (Remastered Mode)
+69		WimbichSmithy_Coal						''Great Wimbich Smithy has spoken and given you a Diamond after giving him Coal
 
 		''Forest of Torian
 70		CrystalHeart_TreeTrunkCave				''Crystal Heart in the Tree Trunk Cave in the Forest of Torian has been picked up

@@ -156,6 +156,7 @@ if IsPlayerOnSameTile_EnemyOrNPC() = true && global.CameraIsFading = false
 						///Reduce HitPoints, play damage sound
 						HitPoints -= ReceivedDamage
 						audio_play_sound_relative(SFX_Enemy_Damage,1000,false)
+						PreviousState = EnemyState
 						EnemyState = EnemyStates.Damaged
 						StartDamageAnimation = true
 						HitFromDirection = Entity_Player.Facing
@@ -165,6 +166,7 @@ if IsPlayerOnSameTile_EnemyOrNPC() = true && global.CameraIsFading = false
 						///Reduce HitPoints, play no or not enough damage sound
 						HitPoints -= ReceivedDamage
 						audio_play_sound_relative(SFX_Enemy_Immune,1000,false)
+						PreviousState = EnemyState
 						EnemyState = EnemyStates.Damaged
 						StartImmuneAnimation = true
 					}
@@ -208,6 +210,7 @@ if IsPlayerOnSameTile_EnemyOrNPC() = true && global.CameraIsFading = false
 							///Reduce HitPoints, play damage sound
 							HitPoints -= ReceivedDamage
 							audio_play_sound_relative(SFX_Enemy_Damage,1000,false)
+							PreviousState = EnemyState
 							EnemyState = EnemyStates.Damaged
 							StartDamageAnimation = true
 							HitFromDirection = HitProjectile.direction
@@ -217,6 +220,7 @@ if IsPlayerOnSameTile_EnemyOrNPC() = true && global.CameraIsFading = false
 							///Reduce HitPoints, play no or not enough damage sound
 							HitPoints -= ReceivedDamage
 							audio_play_sound_relative(SFX_Enemy_Immune,1000,false)
+							PreviousState = EnemyState
 							EnemyState = EnemyStates.Damaged
 							StartImmuneAnimation = true
 						}
@@ -258,7 +262,11 @@ if timerDuration = 0 and timerIndex > 0
 	if timerIndex = 6
 	{
 		timerIndex = 0
-		EnemyState = EnemyStates.Move
+		if PreviousState = EnemyStates.Attack
+		{
+			image_speed = 1
+		}
+		EnemyState = PreviousState
 		ChangeDirection = true
 	}
 	timerDuration = 4
@@ -268,6 +276,7 @@ if timerIndex >= 1 or DistanceLeftToKnockBack > 0
 	direction = HitFromDirection
 	speed = d(4)
 	DistanceLeftToKnockBack -= speed
+	image_speed = 0
 }
 if DistanceLeftToKnockBack <= 0 && EnemyState = EnemyStates.Damaged
 {

@@ -11,7 +11,7 @@ if IsPlayerOnSameTile() = true
 				Register_Add(Registers.Gwynla_YouLookTiredMyLady)
 				HasTalked = true
 			}
-			else if Item_FindIndex(Spells.Noise,1) <> -1 and instance_exists(Entity_NPC_Gwynla) = 0
+			else if Item_FindIndex(Spells.Noise,1) <> -1 and instance_exists(Entity_NPC_Gwynla) = 0 and IsMenuVisible(false) = false
 			{
 				if Register_Registered(Registers.Lonlyn_Greetings) = false
 				{
@@ -32,7 +32,7 @@ if IsPlayerOnSameTile() = true
 	}
 	else
 	{
-		if Register_Registered(Registers.Gwynla_YouLookTiredMyLady) = true and instance_exists(Entity_NPC_Gwynla) = 0
+		if Register_Registered(Registers.Gwynla_YouLookTiredMyLady) = true and instance_exists(Entity_NPC_Gwynla) = 0 and IsMenuVisible(false) = false
 		{
 			HasTalked = false
 		}
@@ -78,7 +78,7 @@ if IsPlayerOnSameTile() = true
 		}
 	}
 }
-else if IsPlayerOnSameTile(true,false) = false
+else if IsPlayerOnSameTile(true,false) = false and IsMenuVisible(false) = false
 {
 	HasTalked = false
 }

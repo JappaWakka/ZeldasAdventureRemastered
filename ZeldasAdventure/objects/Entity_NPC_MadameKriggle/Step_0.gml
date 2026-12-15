@@ -101,5 +101,8 @@ if IsPlayerOnSameTile() = true
 }
 else
 {
-	Register_Add(Registers.LeftMagicStore)
+	if Register_Registered(Registers.MadameKriggle_Intro) = true
+	{
+		Register_Add(Registers.LeftMagicStore)
+	}
 }

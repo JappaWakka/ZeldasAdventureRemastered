@@ -5,7 +5,14 @@ if IsPlayerOnSameTile() = true
 		global.CurrentDialogue_Asset = Dialog_GreatWimbich_Smithy_WhoGoesThere
 		global.CurrentDialogue_ID = audio_play_sound_relative(global.CurrentDialogue_Asset,500,false)
 		
-		Register_Add(Registers.WimbichSmithy_Intro,true)
+		if global.RemasteredMode = false
+		{
+			Register_Add(Registers.WimbichSmithy_Intro,true)
+		}
+		else
+		{
+			Register_Add(Registers.WimbichSmithy_Intro)
+		}
 	}
 	else
 	{
@@ -54,5 +61,8 @@ if IsPlayerOnSameTile() = true
 }
 else
 {
-	Register_Add(Registers.LeftSmithy)
+	if Register_Registered(Registers.WimbichSmithy_Intro) = true
+	{
+		Register_Add(Registers.LeftSmithy)
+	}
 }

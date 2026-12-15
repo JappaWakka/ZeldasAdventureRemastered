@@ -26,7 +26,7 @@ if IsPlayerOnSameTile() = true
 }
 else
 {
-	if IsPlayerOnSameTile(true,false) = false and global.CameraIsPanning = false
+	if IsPlayerOnSameTile(true,false) = false and global.CameraIsPanning = false and IsMenuVisible(false) = false
 	{
 		if Register_Registered(Registers.Gwynla_YouLookTiredMyLady) = true and Item_FindIndex(Spells.Noise,1) <> -1
 		{

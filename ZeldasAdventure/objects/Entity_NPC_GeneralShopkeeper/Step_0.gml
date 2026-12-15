@@ -76,5 +76,8 @@ if IsPlayerOnSameTile() = true
 }
 else
 {
-	Register_Add(Registers.LeftGeneralStore)
+	if Register_Registered(Registers.GeneralShopkeeper_Intro) = true
+	{
+		Register_Add(Registers.LeftGeneralStore)
+	}
 }
