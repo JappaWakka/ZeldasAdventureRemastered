@@ -110,6 +110,24 @@ function ExitMenu_SaveAndQuit()
 		ini_write_real(Section, "CurrentTreasure", global.CurrentTreasure);
 		ini_write_real(Section, "CurrentSpell", global.CurrentSpell);
 	}
+	//When quitting and saving, don't spawn in front of the boss room
+	switch global.PlayerSpawn
+	{
+		case "Spawn_ShrineOfEarth_Boss" :
+			global.PlayerSpawn = "Spawn_ShrineOfEarth"
+		case "Spawn_ShrineOfIllusion_Boss" :
+			global.PlayerSpawn = "Spawn_ShrineOfIllusion"
+		case "Spawn_ShrineOfAir_Boss" :
+			global.PlayerSpawn = "Spawn_ShrineOfAir"
+		case "Spawn_ShrineOfDestiny_Boss" :
+			global.PlayerSpawn = "Spawn_ShrineOfDestiny"
+		case "Spawn_ShrineOfWater_Boss" :
+			global.PlayerSpawn = "Spawn_ShrineOfWater"
+		case "Spawn_ShrineOfStrength_Boss" :
+			global.PlayerSpawn = "Spawn_ShrineOfStrength"
+		case "Spawn_ShrineOfFire_Boss" :
+			global.PlayerSpawn = "Spawn_ShrineOfFire"
+	}
 	ini_write_string(Section, "PlayerSpawn", global.PlayerSpawn);
 	ini_write_real(Section, "Defense", global.Defense);
 	ini_write_real(Section, "Power", global.Power);

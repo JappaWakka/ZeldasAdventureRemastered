@@ -5,7 +5,7 @@ if room = Room_Overworld
 {
 	if global.CurrentDialogue_Asset = Dialog_None
 	{
-		if IsMenuVisible() = false and global.CameraIsFading = false and global.CurrentMusic_Asset = Music_Silence
+		if IsMenuVisible() = false and global.CameraIsFading = false and global.CurrentMusic_Asset = Music_Silence and audio_is_playing(SFX_Zelda_Death) = false
 		{
 			global.SwitchTracks = true
 		}

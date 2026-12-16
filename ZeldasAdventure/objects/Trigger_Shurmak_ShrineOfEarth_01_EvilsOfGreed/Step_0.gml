@@ -1,4 +1,4 @@
-if IsPlayerOnSameTile() = true
+if IsPlayerOnSameTile() = true and Register_Registered(Registers.Llort_Defeated) = false and global.PlayerIsDead = false
 {
 	
 	if Register_Registered(Registers.Shurmak_EvilsOfGreed) = false and global.FadeAlpha < 64

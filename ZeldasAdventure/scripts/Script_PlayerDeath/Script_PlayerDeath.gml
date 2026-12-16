@@ -45,8 +45,8 @@ function PlayerDeath_Animation()
 		if global.HasResetEnemies = false
 		{
 			global.HasResetEnemies = true
-			room_goto(Room_Overworld)
 			Register_ClearTempRegister()
+			room_goto(Room_Overworld)
 		}
 	}
 	if global.FadeProgress = 2

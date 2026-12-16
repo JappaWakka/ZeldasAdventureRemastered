@@ -35,7 +35,10 @@ if IsPlayerOnSameTile_EnemyOrNPC() = true
 else
 {
 	//Deactivate
-	visible = false
+	if global.RemasteredMode = false
+	{
+		visible = false
+	}
 	if IsMenuVisible() = false
 	{
 		CanContinue = false;

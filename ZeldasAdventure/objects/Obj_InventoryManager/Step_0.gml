@@ -15,6 +15,9 @@ if global.CameraIsPanning = false
 			if global.RemasteredMode = true
 			{
 				SelectedIndex = [global.CurrentTreasure, global.CurrentSpell]
+				if global.CurrentTreasure = -1 and global.CurrentSpell != -1
+				InventoryIndex = 1
+				else
 				InventoryIndex = 0
 			}
 			else
