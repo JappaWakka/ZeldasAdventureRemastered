@@ -49,14 +49,6 @@ if IsPlayerOnSameTile_EnemyOrNPC() = true
 					global.Subtitle = Subtitle_ForestOfTorian_WhiteSteedLodge_Lodgekeeper_CantTalkToYouNow(AudioPosition)
 				}
 			}
-			else
-			{
-				if audio_is_paused(global.CurrentDialogue_ID) = false
-				{
-					audio_pause_sound(global.CurrentDialogue_ID)
-				}
-				global.Subtitle = ""
-			}
 		}
 		
 		if CanContinue = true

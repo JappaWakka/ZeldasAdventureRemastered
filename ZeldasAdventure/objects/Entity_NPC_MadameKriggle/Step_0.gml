@@ -89,14 +89,6 @@ if IsPlayerOnSameTile() = true
 				global.Subtitle = Subtitle_GreatWimbich_MadameKriggle_WiseChoice(AudioPosition)
 			}
 		}
-		else
-		{
-			if audio_is_paused(global.CurrentDialogue_ID) = false
-			{
-				audio_pause_sound(global.CurrentDialogue_ID)
-			}
-			global.Subtitle = ""
-		}
 	}
 }
 else

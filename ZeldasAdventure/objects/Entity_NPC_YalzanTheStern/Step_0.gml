@@ -4,9 +4,9 @@ if Register_Registered(Registers.YalzanTheStern_PaidFee) = false
 	{
 		if HasTalked = false
 		{
-			//Temporarily Block Progress// global.CurrentDialogue_Asset = Dialog_PlainOfDonora_10_YalzanTheStern_Toll10Rubies
-			//Temporarily Block Progress// global.CurrentDialogue_ID = audio_play_sound_relative(global.CurrentDialogue_Asset,500,false,x)
-			//Temporarily Block Progress// Register_Add(Registers.YalzanTheStern_Attacked,true)
+			global.CurrentDialogue_Asset = Dialog_PlainOfDonora_10_YalzanTheStern_Toll10Rubies
+			global.CurrentDialogue_ID = audio_play_sound_relative(global.CurrentDialogue_Asset,500,false,x)
+			Register_Add(Registers.YalzanTheStern_Attacked,true)
 		}
 		var GateFee = 10
 		if global.RemasteredMode = true
@@ -22,8 +22,8 @@ if Register_Registered(Registers.YalzanTheStern_PaidFee) = false
 			{
 				if global.CurrentItem[0] = 0 && Item_FindValue(global.CurrentItem[1],0) = Treasures.Rubies and global.CurrentRubies >= GateFee
 				{
-					//Temporarily Block Progress// RemoveRubies(GateFee);
-					//Temporarily Block Progress// Register_Add(Registers.YalzanTheStern_PaidFee,true)
+					RemoveRubies(GateFee);
+					Register_Add(Registers.YalzanTheStern_PaidFee,true)
 				}
 				
 			}
@@ -34,8 +34,8 @@ if Register_Registered(Registers.YalzanTheStern_PaidFee) = false
 			{
 				if global.CurrentRubies >= GateFee
 				{
-					//Temporarily Block Progress// RemoveRubies(GateFee);
-					//Temporarily Block Progress// Register_Add(Registers.YalzanTheStern_PaidFee,true)
+					RemoveRubies(GateFee);
+					Register_Add(Registers.YalzanTheStern_PaidFee,true)
 				}
 			}
 		}
@@ -52,27 +52,19 @@ if IsPlayerOnSameTile_EnemyOrNPC()
 	{
 		if IsMenuVisible() = false
 		{
-			//Temporarily Block Progress//  if audio_is_paused(global.CurrentDialogue_ID) = true
-			//Temporarily Block Progress//  {
-			//Temporarily Block Progress//  	audio_resume_sound(global.CurrentDialogue_ID)
-			//Temporarily Block Progress//  }
-			//Temporarily Block Progress//  var AudioPosition = audio_sound_get_track_position(global.CurrentDialogue_ID)
-			//Temporarily Block Progress//  if global.CurrentDialogue_Asset = Dialog_PlainOfDonora_10_YalzanTheStern_Toll10Rubies
-			//Temporarily Block Progress//  {
-			//Temporarily Block Progress//  	global.Subtitle = Subtitle_PlainOfDonora_10_YalzanTheStern_Toll10Rubies(AudioPosition)
-			//Temporarily Block Progress//  }
-			//Temporarily Block Progress//  if global.CurrentDialogue_Asset = Dialog_PlainOfDonora_10_YalzanTheStern_Toll20Rubies
-			//Temporarily Block Progress//  {
-			//Temporarily Block Progress//  	global.Subtitle = Subtitle_PlainOfDonora_10_YalzanTheStern_Toll20Rubies(AudioPosition)
-			//Temporarily Block Progress//  }
-		}
-		else
-		{
-			if audio_is_paused(global.CurrentDialogue_ID) = false
+			if audio_is_paused(global.CurrentDialogue_ID) = true
 			{
-				audio_pause_sound(global.CurrentDialogue_ID)
+				audio_resume_sound(global.CurrentDialogue_ID)
 			}
-			global.Subtitle = ""
+			var AudioPosition = audio_sound_get_track_position(global.CurrentDialogue_ID)
+			if global.CurrentDialogue_Asset = Dialog_PlainOfDonora_10_YalzanTheStern_Toll10Rubies
+			{
+				global.Subtitle = Subtitle_PlainOfDonora_10_YalzanTheStern_Toll10Rubies(AudioPosition)
+			}
+			if global.CurrentDialogue_Asset = Dialog_PlainOfDonora_10_YalzanTheStern_Toll20Rubies
+			{
+				global.Subtitle = Subtitle_PlainOfDonora_10_YalzanTheStern_Toll20Rubies(AudioPosition)
+			}
 		}
 	}
 }
