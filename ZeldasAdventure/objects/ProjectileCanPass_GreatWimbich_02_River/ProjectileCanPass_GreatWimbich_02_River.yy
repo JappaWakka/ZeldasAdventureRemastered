@@ -6,8 +6,8 @@
   "name":"ProjectileCanPass_GreatWimbich_02_River",
   "overriddenProperties":[],
   "parent":{
-    "name":"ProjectilesCanPass",
-    "path":"folders/Objects/SpecialCollisions/ProjectilesCanPass.yy",
+    "name":"GreatWimbich",
+    "path":"folders/Objects/SpecialCollisions/ProjectilesCanPass/GreatWimbich.yy",
   },
   "parentObjectId":{
     "name":"Parent_ProjectilesCanPass",

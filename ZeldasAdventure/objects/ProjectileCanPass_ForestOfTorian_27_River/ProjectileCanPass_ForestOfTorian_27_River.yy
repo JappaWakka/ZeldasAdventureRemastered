@@ -6,8 +6,8 @@
   "name":"ProjectileCanPass_ForestOfTorian_27_River",
   "overriddenProperties":[],
   "parent":{
-    "name":"ProjectilesCanPass",
-    "path":"folders/Objects/SpecialCollisions/ProjectilesCanPass.yy",
+    "name":"ForestOfTorian",
+    "path":"folders/Objects/SpecialCollisions/ProjectilesCanPass/ForestOfTorian.yy",
   },
   "parentObjectId":{
     "name":"Parent_ProjectilesCanPass",

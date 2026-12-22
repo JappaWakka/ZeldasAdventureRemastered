@@ -6,8 +6,8 @@
   "name":"ProjectileCanPass_MeadowOfSkotness_07_River",
   "overriddenProperties":[],
   "parent":{
-    "name":"ProjectilesCanPass",
-    "path":"folders/Objects/SpecialCollisions/ProjectilesCanPass.yy",
+    "name":"MeadowOfSkotness",
+    "path":"folders/Objects/SpecialCollisions/ProjectilesCanPass/MeadowOfSkotness.yy",
   },
   "parentObjectId":{
     "name":"Parent_ProjectilesCanPass",

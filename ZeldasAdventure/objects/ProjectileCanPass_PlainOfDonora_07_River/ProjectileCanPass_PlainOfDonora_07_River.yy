@@ -6,8 +6,8 @@
   "name":"ProjectileCanPass_PlainOfDonora_07_River",
   "overriddenProperties":[],
   "parent":{
-    "name":"ProjectilesCanPass",
-    "path":"folders/Objects/SpecialCollisions/ProjectilesCanPass.yy",
+    "name":"PlainOfDonora",
+    "path":"folders/Objects/SpecialCollisions/ProjectilesCanPass/PlainOfDonora.yy",
   },
   "parentObjectId":{
     "name":"Parent_ProjectilesCanPass",
