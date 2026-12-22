@@ -32,8 +32,16 @@ function ChangeResolution(Value)
 	]
 	if surface_get_width(application_surface) != Resolution[0] or surface_get_height(application_surface) != Resolution[1]
 	{
+		var windowOffset = 
+		[
+		(ViewWidth * oldSetting - ViewWidth * global.WindowScale) / 2,
+		(ViewHeight * oldSetting - (ViewHeight + global.AspectRatio) * global.WindowScale) / 2
+		]
+		var WindowPosition = [window_get_x() + windowOffset[0], window_get_y() + windowOffset[1]]
+		
 		window_set_size(Resolution[0],Resolution[1]);
 		surface_resize(application_surface,Resolution[0],Resolution[1]);
+		window_set_position(WindowPosition[0], WindowPosition[1]);
 	}
 	if oldSetting <> global.WindowScale
 	{
