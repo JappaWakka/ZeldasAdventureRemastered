@@ -63,6 +63,12 @@ function UseItem_Treasure()
 			case Treasures.Compass_Illusion:
 				UseTreasure_Compass_Illusion()
 				break;
+			//case Treasures.Compass_Air:
+			//	UseTreasure_Compass_Air()
+			//	break;
+			case Treasures.Compass_Destiny:
+				UseTreasure_Compass_Destiny()
+				break;
 			case Treasures.Rubies:
 				if global.RemasteredMode = false
 				{

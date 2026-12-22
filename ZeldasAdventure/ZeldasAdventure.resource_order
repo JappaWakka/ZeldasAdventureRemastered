@@ -1184,6 +1184,7 @@
     {"name":"UseTreasure_Bone","order":8,"path":"scripts/UseTreasure_Bone/UseTreasure_Bone.yy",},
     {"name":"UseTreasure_Candle","order":4,"path":"scripts/UseTreasure_Candle/UseTreasure_Candle.yy",},
     {"name":"UseTreasure_Coal","order":9,"path":"scripts/UseTreasure_Coal/UseTreasure_Coal.yy",},
+    {"name":"UseTreasure_Compass_Destiny","order":14,"path":"scripts/UseTreasure_Compass_Destiny/UseTreasure_Compass_Destiny.yy",},
     {"name":"UseTreasure_Compass_Earth","order":5,"path":"scripts/UseTreasure_Compass_Earth/UseTreasure_Compass_Earth.yy",},
     {"name":"UseTreasure_Compass_Illusion","order":11,"path":"scripts/UseTreasure_Compass_Illusion/UseTreasure_Compass_Illusion.yy",},
     {"name":"UseTreasure_Flute","order":7,"path":"scripts/UseTreasure_Flute/UseTreasure_Flute.yy",},

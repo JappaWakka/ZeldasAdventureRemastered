@@ -364,20 +364,24 @@ function SetWarpLocations()
 		ForestOfTorian_ShrineOfIllusion_Warp : [11,7,232,156,global.Directions.South],
 		
 		//Ubato Hills
-		UbatoHills_ShrineOfDestiny_Exit : [18,4,96,176,global.Directions.South],
+		UbatoHills_ShrineOfDestiny_Exit : [18,4,101,173,global.Directions.West],
+		UbatoHills_ShrineOfDestiny_Warp : [18,4,96,192,global.Directions.South],
+		
+		//ForestOfCanvula
+		ForestOfOgham_ShrineOfFire_Exit : [1,6,239,73,global.Directions.West],
+		ForestOfOgham_ShrineOfFire_Warp : [1,6,99,132,global.Directions.South],
 		
 		//Shortcuts
 		SeacoastPlainShortcut_Inside_West : [12,20,64,144,global.Directions.East],
 		SeacoastPlainShortcut_Inside_East : [12,20,332,112,global.Directions.West],
 		SeacoastPlainShortcut_Outside_West : [9,20,320,124,global.Directions.West],
 		//SeacoastPlainShortcut_Outside_East : [14,21,248,112,global.Directions.South], //working
-		SeacoastPlainShortcut_Outside_East : [12,20,332,112,global.Directions.South], //not working
+		SeacoastPlainShortcut_Outside_East : [12,20,332,112,global.Directions.West], //not working
 		
 		GubashaDesertShortcut_Inside_West : [20,4,52,116,global.Directions.East],
 		GubashaDesertShortcut_Inside_East : [20,4,336,112,global.Directions.West],
 		GubashaDesertShortcut_Outside_West : [19,5,284,112,global.Directions.West],
-		//GubashaDesertShortcut_Outside_East : [21,4,76,108,global.Directions.South], //working
-		GubashaDesertShortcut_Outside_East : [20,4,336,112,global.Directions.East], //not working
+		GubashaDesertShortcut_Outside_East : [21,4,76,108,global.Directions.South],
 		
 		//Shrines
 		ShrineOfEarth_Spawn_Entrance : [6,35,106,118,global.Directions.South],
@@ -422,15 +426,15 @@ function SetWarpLocations()
 		ShrineOfIllusion_23_to_24 : [27,19,163,188,global.Directions.North],
 		ShrineOfIllusion_24_to_23 : [27,20,179,56,global.Directions.South],
 		
-		ShrineOfAir_Spawn_Entrance : [5,2,184,128,global.Directions.North],
+		ShrineOfAir_Spawn_Entrance : [5,2,188,124,global.Directions.North],
 		
-		ShrineOfDestiny_Spawn_Entrance : [26,24,188,192,global.Directions.North],
+		ShrineOfDestiny_Spawn_Entrance : [26,24,190,192,global.Directions.North],
 		
 		ShrineOfWater_Spawn_Entrance : [0,0,0,0,global.Directions.East],
 		
 		ShrineOfStrength_Spawn_Entrance : [0,0,0,0,global.Directions.South],
 		
-		ShrineOfFire_Spawn_Entrance : [0,0,0,0,global.Directions.North],
+		ShrineOfFire_Spawn_Entrance : [3,43,214,188,global.Directions.North],
 		
 		Gauntlet_Llort : [0,0,0,0,global.Directions.North],
 		Gauntlet_Pasquinade : [0,0,0,0,global.Directions.North],
@@ -481,6 +485,7 @@ function WarpToLocation(Name)
 		
 		//Ubato Hills
 		case "ShrineOfDestiny_Outside_Exit": WarpTo(global.WarpLocations.UbatoHills_ShrineOfDestiny_Exit) break;
+		case "ShrineOfDestiny_Outside_Warp": WarpTo(global.WarpLocations.UbatoHills_ShrineOfDestiny_Warp) break;
 			
 		//Shorcuts
 		case "SeacoastPlainShortcut_Inside_West": WarpTo(global.WarpLocations.SeacoastPlainShortcut_Inside_West) break;

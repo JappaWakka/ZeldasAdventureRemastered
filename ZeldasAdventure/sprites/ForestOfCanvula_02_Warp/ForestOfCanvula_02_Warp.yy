@@ -3,7 +3,7 @@
   "%Name":"ForestOfCanvula_02_Warp",
   "bboxMode":0,
   "bbox_bottom":106,
-  "bbox_left":278,
+  "bbox_left":296,
   "bbox_right":320,
   "bbox_top":91,
   "collisionKind":0,
@@ -12,14 +12,14 @@
   "edgeFiltering":false,
   "For3D":false,
   "frames":[
-    {"$GMSpriteFrame":"v1","%Name":"2a35c765-7978-4b96-b93b-6f693d260c79","name":"2a35c765-7978-4b96-b93b-6f693d260c79","resourceType":"GMSpriteFrame","resourceVersion":"2.0",},
+    {"$GMSpriteFrame":"v1","%Name":"895465ba-a4e3-4ed3-b55e-926328034e0a","name":"895465ba-a4e3-4ed3-b55e-926328034e0a","resourceType":"GMSpriteFrame","resourceVersion":"2.0",},
   ],
   "gridX":0,
   "gridY":0,
   "height":240,
   "HTile":false,
   "layers":[
-    {"$GMImageLayer":"","%Name":"9624b36c-5844-4e7c-8f50-5d9ca19c509c","blendMode":0,"displayName":"default","isLocked":false,"name":"9624b36c-5844-4e7c-8f50-5d9ca19c509c","opacity":100.0,"resourceType":"GMImageLayer","resourceVersion":"2.0","visible":true,},
+    {"$GMImageLayer":"","%Name":"34ab81e0-9f4b-470d-8ee5-3eb931b90ba9","blendMode":0,"displayName":"default","isLocked":false,"name":"34ab81e0-9f4b-470d-8ee5-3eb931b90ba9","opacity":100.0,"resourceType":"GMImageLayer","resourceVersion":"2.0","visible":true,},
   ],
   "name":"ForestOfCanvula_02_Warp",
   "nineSlice":null,
@@ -69,8 +69,8 @@
     "tracks":[
       {"$GMSpriteFramesTrack":"","builtinName":0,"events":[],"inheritsTrackColour":true,"interpolation":1,"isCreationTrack":false,"keyframes":{"$KeyframeStore<SpriteFrameKeyframe>":"","Keyframes":[
             {"$Keyframe<SpriteFrameKeyframe>":"","Channels":{
-                "0":{"$SpriteFrameKeyframe":"","Id":{"name":"2a35c765-7978-4b96-b93b-6f693d260c79","path":"sprites/ForestOfCanvula_02_Warp/ForestOfCanvula_02_Warp.yy",},"resourceType":"SpriteFrameKeyframe","resourceVersion":"2.0",},
-              },"Disabled":false,"id":"1d35ec6c-4b8c-42a8-8eec-1619a8b20874","IsCreationKey":false,"Key":0.0,"Length":1.0,"resourceType":"Keyframe<SpriteFrameKeyframe>","resourceVersion":"2.0","Stretch":false,},
+                "0":{"$SpriteFrameKeyframe":"","Id":{"name":"895465ba-a4e3-4ed3-b55e-926328034e0a","path":"sprites/ForestOfCanvula_02_Warp/ForestOfCanvula_02_Warp.yy",},"resourceType":"SpriteFrameKeyframe","resourceVersion":"2.0",},
+              },"Disabled":false,"id":"e1f9760b-9714-4d88-b6c8-3be0e7495f20","IsCreationKey":false,"Key":0.0,"Length":1.0,"resourceType":"Keyframe<SpriteFrameKeyframe>","resourceVersion":"2.0","Stretch":false,},
           ],"resourceType":"KeyframeStore<SpriteFrameKeyframe>","resourceVersion":"2.0",},"modifiers":[],"name":"frames","resourceType":"GMSpriteFramesTrack","resourceVersion":"2.0","spriteId":null,"trackColour":0,"tracks":[],"traits":0,},
     ],
     "visibleRange":null,

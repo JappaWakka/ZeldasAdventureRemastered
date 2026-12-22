@@ -1614,6 +1614,7 @@
     {"id":{"name":"UseTreasure_Bone","path":"scripts/UseTreasure_Bone/UseTreasure_Bone.yy",},},
     {"id":{"name":"UseTreasure_Candle","path":"scripts/UseTreasure_Candle/UseTreasure_Candle.yy",},},
     {"id":{"name":"UseTreasure_Coal","path":"scripts/UseTreasure_Coal/UseTreasure_Coal.yy",},},
+    {"id":{"name":"UseTreasure_Compass_Destiny","path":"scripts/UseTreasure_Compass_Destiny/UseTreasure_Compass_Destiny.yy",},},
     {"id":{"name":"UseTreasure_Compass_Earth","path":"scripts/UseTreasure_Compass_Earth/UseTreasure_Compass_Earth.yy",},},
     {"id":{"name":"UseTreasure_Compass_Illusion","path":"scripts/UseTreasure_Compass_Illusion/UseTreasure_Compass_Illusion.yy",},},
     {"id":{"name":"UseTreasure_EmptyPitcher","path":"scripts/UseTreasure_EmptyPitcher/UseTreasure_EmptyPitcher.yy",},},

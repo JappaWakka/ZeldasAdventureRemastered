@@ -1,0 +1,13 @@
+{
+  "$GMScript":"v1",
+  "%Name":"UseTreasure_Compass_Destiny",
+  "isCompatibility":false,
+  "isDnD":false,
+  "name":"UseTreasure_Compass_Destiny",
+  "parent":{
+    "name":"Treasures",
+    "path":"folders/Scripts/UseItem/Treasures.yy",
+  },
+  "resourceType":"GMScript",
+  "resourceVersion":"2.0",
+}
