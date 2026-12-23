@@ -1,0 +1,26 @@
+{
+  "$GMSound":"v2",
+  "%Name":"Dialog_ForestOfCanvula_22_FoodDude_RadicalDudeTotally",
+  "audioGroupId":{
+    "name":"AudioGroup_Dialogue",
+    "path":"audiogroups/AudioGroup_Dialogue",
+  },
+  "bitDepth":1,
+  "channelFormat":0,
+  "compression":0,
+  "compressionQuality":4,
+  "conversionMode":0,
+  "duration":2.4533334,
+  "exportDir":"",
+  "name":"Dialog_ForestOfCanvula_22_FoodDude_RadicalDudeTotally",
+  "parent":{
+    "name":"ForestOfCanvula",
+    "path":"folders/Sounds/Dialogue/ForestOfCanvula.yy",
+  },
+  "preload":false,
+  "resourceType":"GMSound",
+  "resourceVersion":"2.0",
+  "sampleRate":22050,
+  "soundFile":"Dialog_ForestOfCanvula_22_FoodDude_RadicalDudeTotally.ogg",
+  "volume":1.0,
+}

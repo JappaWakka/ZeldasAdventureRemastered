@@ -849,6 +849,11 @@
 						"Line03": "doch vorher muss ein kleiner Test noch sein."
 					}
 				}
+			},
+			"ForestOfCanvula": {
+				"FoodDude": {
+					"Line01": "Food Dude: Radical, dude! Totally!"
+				}
 			}
 		}
 	}

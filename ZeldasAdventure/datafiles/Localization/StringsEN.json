@@ -849,6 +849,11 @@
 						"Line03": "But first, let me give you one small test."
 					}
 				}
+			},
+			"ForestOfCanvula": {
+				"FoodDude": {
+					"Line01": "Food Dude: Radical, dude! Totally!"
+				}
 			}
 		}
 	}

@@ -137,6 +137,7 @@ enum Registers
 	
 //Forest of Canvula
 	CrystalHeart_ForestOfCanvula,
+	FoodDude,
 	
 //South Port
 	Raft_Placed,
