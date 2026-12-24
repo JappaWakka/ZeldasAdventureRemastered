@@ -4,6 +4,7 @@ function InitGameVariables()
 	//Entity Variables
 	#macro PlayerBaseSpeed 1.5
 	#macro PlayerAcceleration_Slippery 0.065
+	#macro PlayerAcceleration_Carpet 0.25
 	
 	global.DeathAmountForTrigger = //Amount of Entities to defeat before executing a trigger script
 	{

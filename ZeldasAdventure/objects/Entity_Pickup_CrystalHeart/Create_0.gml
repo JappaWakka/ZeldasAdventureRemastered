@@ -14,3 +14,11 @@ y >= 9 * tileHeight && y < 9 * tileHeight + tileHeight
 		instance_destroy()
 	}
 }
+if x >= 18 * tileWidth && x < 18 * tileWidth + tileWidth &&
+y >= 17 * tileHeight && y < 17 * tileHeight + tileHeight
+{
+	if Register_Registered(Registers.CrystalHeart_MysteryIsland) = true
+	{
+		instance_destroy()
+	}
+}

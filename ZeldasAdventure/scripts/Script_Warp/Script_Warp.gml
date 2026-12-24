@@ -229,7 +229,15 @@ function WarpTo(WarpArray, DeleteEnemiesIfDied = false, FadeSpeed = 12)
 		//Set the player's acceleration when a Slippery Floor trigger is there or not
 		if instance_exists(SlipperyFloor) = true
 		{
-			Entity_Collision_Player.Acceleration = PlayerAcceleration_Slippery
+			if (global.RemasteredMode = false and global.CurrentItem[0] = 0 and global.CurrentItem[1] = Treasures.Carpet) or
+			(global.RemasteredMode = true and global.CurrentTreasure = Treasures.Carpet)
+			{
+				Entity_Collision_Player.Acceleration = PlayerAcceleration_Carpet
+			}
+			else
+			{
+				Entity_Collision_Player.Acceleration = PlayerAcceleration_Slippery
+			}
 		}
 		else
 		{

@@ -139,6 +139,9 @@ enum Registers
 	CrystalHeart_ForestOfCanvula,
 	FoodDude,
 	
+//Lake Boruna
+	CrystalHeart_MysteryIsland,
+	
 //South Port
 	Raft_Placed,
 	

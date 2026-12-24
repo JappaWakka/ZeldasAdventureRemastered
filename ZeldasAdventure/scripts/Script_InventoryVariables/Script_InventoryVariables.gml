@@ -68,7 +68,7 @@ enum Treasures
 	Bell,
 	Raft,
 	RedBoots,
-	Repellent,
+	ZolaRepellent,
 	RedRibbon,
 	Rubies,
 	VialOfWind,
