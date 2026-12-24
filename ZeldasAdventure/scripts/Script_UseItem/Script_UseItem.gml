@@ -51,6 +51,9 @@ function UseItem_Treasure()
 			case Treasures.Coal:
 				UseTreasure_Coal()
 				break;
+			case Treasures.Diamond:
+				UseTreasure_Diamond()
+				break;
 			case Treasures.Knife:
 				UseTreasure_Knife()
 				break;

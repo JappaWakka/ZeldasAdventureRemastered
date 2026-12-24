@@ -1,6 +1,6 @@
 if IsPlayerOnSameTile() = true
 {
-	if HasUsedDiamond = true and IsMenuVisible(false) = false
+	if HasUsedDiamond = true and IsMenuVisible(false) = false and FoodDudeCounter != -1
 	{
 		if global.RemasteredMode = false
 		{
@@ -24,7 +24,8 @@ if IsPlayerOnSameTile() = true
 				{
 					global.CurrentDialogue_Asset = Dialog_ForestOfCanvula_22_FoodDude_RadicalDudeTotally
 					global.CurrentDialogue_ID = audio_play_sound(global.CurrentDialogue_Asset,500,false)
-					instance_create_layer(6 * tileWidth + 168 + 56, 10 * tileHeight + 161 + 56,"NPCs_BelowPlayer",Entity_NPC_FoodDude)
+					instance_create_layer(6 * tileWidth + 168 + 58, 10 * tileHeight + 161 + 56,"NPCs_BelowPlayer",Entity_NPC_FoodDude)
+					FoodDudeCounter = -1
 				}
 				
 			}
@@ -44,18 +45,15 @@ if IsPlayerOnSameTile() = true
 			
 		}
 	}
-	else
+	if IsMenuVisible(false) = false and FoodDudeCounter = -1 and instance_exists(Entity_NPC_FoodDude) = false
 	{
-		if global.FadeAlpha = 0
-		{
-			Register_Add(Registers.FoodDude)
-			instance_destroy()
-		}
+		Register_Add(Registers.FoodDude)
+		instance_destroy()
 	}
 }
 else
 {
-	if IsMenuVisible(false) = false
+	if IsMenuVisible(false) = false and FoodDudeCounter != -1
 	{
 		FoodDudeCounter = 0
 		HasUsedDiamond = false

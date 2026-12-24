@@ -29,6 +29,6 @@ function NPCPath_ForestOfCanvula_22_FoodDude()
 		[4,-6,"move"],
 		[4,-6,"move"],
 		[4,-6,"move"],
-		[0,0,"stoppath"]
+		[0,0,"remove"]
 	]	
 }

@@ -10,11 +10,19 @@ function UseTreasure_Diamond()
 		{
 			AddRubies(999)
 			Item_Remove(Treasures.Diamond,0);
+			if global.RemasteredMode = true
+			{
+				global.CurrentTreasure = -1
+			}
+			else
+			{
+				global.CurrentItem[1] = -1
+			}
 		}
 		else
 		{
 			audio_play_sound_relative(SFX_Use_Error,100,false)
 		}
 	}
-							
+	
 }
