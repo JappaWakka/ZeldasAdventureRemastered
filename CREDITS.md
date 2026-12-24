@@ -2,6 +2,9 @@
 **Zelda's Adventure Remastered** by Jasper "JappaWakka" Speelman</br>
 Inspired by **Link: The Faces of Evil Remastered & Zelda: The Wand of Gamelon Remastered** by Dopply
 
+## Original Game
+* **Zelda's Adventure** produced by Viridis for the Philips CD-i
+
 ## Assets
 * **Graphics** dumped by Glutko/MundyC, Shikotei & Phlosion
 * **Cutscene Images & Audio** dumped by Glutko/MundyC combined with gameplay recordings by JappaWakka
