@@ -2,9 +2,9 @@
   "$GMSprite":"v2",
   "%Name":"ForestOfCanvula_06_Above",
   "bboxMode":0,
-  "bbox_bottom":119,
+  "bbox_bottom":215,
   "bbox_left":0,
-  "bbox_right":89,
+  "bbox_right":366,
   "bbox_top":11,
   "collisionKind":1,
   "collisionTolerance":0,
@@ -12,14 +12,14 @@
   "edgeFiltering":false,
   "For3D":false,
   "frames":[
-    {"$GMSpriteFrame":"v1","%Name":"230e4290-bbf2-4989-bfaf-d416abaa766d","name":"230e4290-bbf2-4989-bfaf-d416abaa766d","resourceType":"GMSpriteFrame","resourceVersion":"2.0",},
+    {"$GMSpriteFrame":"v1","%Name":"27c39c20-b639-4e19-a3c1-f0866ce926a5","name":"27c39c20-b639-4e19-a3c1-f0866ce926a5","resourceType":"GMSpriteFrame","resourceVersion":"2.0",},
   ],
   "gridX":0,
   "gridY":0,
   "height":240,
   "HTile":false,
   "layers":[
-    {"$GMImageLayer":"","%Name":"d789fd7e-1c7e-4480-ad89-a5eb9fcc94d3","blendMode":0,"displayName":"default","isLocked":false,"name":"d789fd7e-1c7e-4480-ad89-a5eb9fcc94d3","opacity":100.0,"resourceType":"GMImageLayer","resourceVersion":"2.0","visible":true,},
+    {"$GMImageLayer":"","%Name":"7d6c867b-444c-4407-b3f9-d20c29333273","blendMode":0,"displayName":"default","isLocked":false,"name":"7d6c867b-444c-4407-b3f9-d20c29333273","opacity":100.0,"resourceType":"GMImageLayer","resourceVersion":"2.0","visible":true,},
   ],
   "name":"ForestOfCanvula_06_Above",
   "nineSlice":null,
@@ -69,8 +69,8 @@
     "tracks":[
       {"$GMSpriteFramesTrack":"","builtinName":0,"events":[],"inheritsTrackColour":true,"interpolation":1,"isCreationTrack":false,"keyframes":{"$KeyframeStore<SpriteFrameKeyframe>":"","Keyframes":[
             {"$Keyframe<SpriteFrameKeyframe>":"","Channels":{
-                "0":{"$SpriteFrameKeyframe":"","Id":{"name":"230e4290-bbf2-4989-bfaf-d416abaa766d","path":"sprites/ForestOfCanvula_06_Above/ForestOfCanvula_06_Above.yy",},"resourceType":"SpriteFrameKeyframe","resourceVersion":"2.0",},
-              },"Disabled":false,"id":"a348bb3d-187d-4d72-a7bf-cfd924eee19d","IsCreationKey":false,"Key":0.0,"Length":1.0,"resourceType":"Keyframe<SpriteFrameKeyframe>","resourceVersion":"2.0","Stretch":false,},
+                "0":{"$SpriteFrameKeyframe":"","Id":{"name":"27c39c20-b639-4e19-a3c1-f0866ce926a5","path":"sprites/ForestOfCanvula_06_Above/ForestOfCanvula_06_Above.yy",},"resourceType":"SpriteFrameKeyframe","resourceVersion":"2.0",},
+              },"Disabled":false,"id":"02b78386-452c-4d72-bb95-53e475a9889e","IsCreationKey":false,"Key":0.0,"Length":1.0,"resourceType":"Keyframe<SpriteFrameKeyframe>","resourceVersion":"2.0","Stretch":false,},
           ],"resourceType":"KeyframeStore<SpriteFrameKeyframe>","resourceVersion":"2.0",},"modifiers":[],"name":"frames","resourceType":"GMSpriteFramesTrack","resourceVersion":"2.0","spriteId":null,"trackColour":0,"tracks":[],"traits":0,},
     ],
     "visibleRange":null,
@@ -81,8 +81,8 @@
   "swatchColours":null,
   "swfPrecision":0.5,
   "textureGroupId":{
-    "name":"Default",
-    "path":"texturegroups/Default",
+    "name":"TextureGroup_Maps",
+    "path":"texturegroups/TextureGroup_Maps",
   },
   "type":0,
   "VTile":false,
