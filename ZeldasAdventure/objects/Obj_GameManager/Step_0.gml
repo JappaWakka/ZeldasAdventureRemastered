@@ -219,8 +219,23 @@ if room = Room_Overworld
 		else
 		{
 			DoFillHearts = false
-			FillHeartsAlarms[0].restart()
-			FillHeartsAlarms[1].restart()
+			FillHeartsAlarms[0].restart() //Fill HP
+			FillHeartsAlarms[1].restart() //Sound Effect
+		}
+	}
+	//Fairy Heal
+	if DoFairyHeal = true
+	{
+		if global.CurrentHealth < global.MaxHealth
+		{
+			run_alarm(FillHeartsAlarms[2]) //Fill HP
+			run_alarm(FillHeartsAlarms[1]) //Sound Effect
+		}
+		else
+		{
+			DoFairyHeal = false
+			FillHeartsAlarms[2].restart() //Fill HP
+			FillHeartsAlarms[1].restart() //Sound Effect
 		}
 	}
 

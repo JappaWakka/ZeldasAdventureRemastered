@@ -14,6 +14,7 @@ y >= 17 * tileHeight && y < 17 * tileHeight + tileHeight
 {
 	Register_Add(Registers.CrystalHeart_MysteryIsland)
 }
+FillHP(false,true)
 IncreaseMaxHealth()
 instance_create_layer(x,y,"ProjectilesParticlesAndItemDrops",Entity_Particle_Pickup_Disappear)
 audio_play_sound_relative(SFX_Pickup_Item,1000,false);

@@ -38,13 +38,16 @@ if global.CameraIsPanning = false
 					InventoryIndex = 0
 				}
 			}
-			if SelectedIndex[0] < ScrollOffsetX_Treasure or SelectedIndex[0] > ScrollOffsetX_Treasure + 5
+			ScrollOffsetX_Treasure = clamp(SelectedIndex[0],0, ds_list_size(InventoryList(0)) - 6)
+			ScrollOffsetX_Spells = clamp(SelectedIndex[1],0,ds_list_size(InventoryList(1))- 6)
+			
+			if SelectedIndex[0] < ScrollOffsetX_Treasure or SelectedIndex[0] > ScrollOffsetX_Treasure + 6
 			{
-				ScrollOffsetX_Treasure = clamp(SelectedIndex[0],0, global.InventorySlots_Max[0] - 6)
+				ScrollOffsetX_Treasure = clamp(ScrollOffsetX_Treasure,0, ds_list_size(InventoryList(0)) - 6)
 			}
-			if SelectedIndex[1] < ScrollOffsetX_Spells or SelectedIndex[1] > ScrollOffsetX_Spells + 5
+			if SelectedIndex[1] < ScrollOffsetX_Spells or SelectedIndex[1] > ScrollOffsetX_Spells + 6
 			{
-				ScrollOffsetX_Spells = clamp(SelectedIndex[1],0,global.InventorySlots_Max[1] - 6)
+				ScrollOffsetX_Spells = clamp(ScrollOffsetX_Spells,0,ds_list_size(InventoryList(1))- 6)
 			}
 		}
 	}
@@ -252,13 +255,13 @@ if global.CameraIsPanning = false
 				}
 				else if InventoryIndex = 0
 				{
-					if SelectedIndex[0] > 2
+					if (SelectedIndex[0] - ScrollOffsetX_Treasure) < 3
 					{
-						InventoryIndex = 3 // Map Menu Button
+						InventoryIndex = 2 // Map Menu Button
 					}
 					else
 					{
-						InventoryIndex = 2 // Save Menu Button
+						InventoryIndex = 3 // Save Menu Button
 					}
 				}
 			}

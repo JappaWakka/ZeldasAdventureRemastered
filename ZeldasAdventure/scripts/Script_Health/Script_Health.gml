@@ -37,7 +37,7 @@ function IncreaseMaxHealth()
 	global.MaxHealth += 20
 }
 
-function FillHP(PlayHeartFillSound = false, InstantFill = false)
+function FillHP(PlayHeartFillSound = false, InstantFill = false, FairyFountain = false)
 {
 	if global.CurrentHealth < global.MaxHealth
 	{
