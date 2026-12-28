@@ -1,0 +1,9 @@
+﻿1
+00:00:00,000 --> 00:00:04,380
+Friendly Goblin: Not everyone
+here is so ill of temper.
+
+2
+00:00:04,404 --> 00:00:07,927
+Take this as a token of welcome!
+

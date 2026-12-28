@@ -1,8 +1,8 @@
-if IsPlayerOnSameTile_EnemyOrNPC() = false
+if IsPlayerOnSameTile(true,false) = false
 {
 	if global.RemasteredMode = false
 	{
-		if Item_FindIndex(Treasures.Flute,0) <> -1 and IsPlayerOnSameTile(true,false) = false and global.CameraIsPanning = false
+		if Item_FindIndex(Treasures.Flute,0) <> -1 and global.CameraIsPanning = false
 		{
 			instance_destroy()
 		}

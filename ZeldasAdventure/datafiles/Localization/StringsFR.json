@@ -857,6 +857,12 @@
 			"ForestOfCanvula": {
 				"FoodDude": {
 					"Line01": "Food Dude: Radical, dude! Totally!"
+				},
+				"FriendlyGoblin": {
+					"GiveJoust": {
+						"Line01": "Friendly Goblin: Not everyone\nhere is so ill of temper.",
+						"Line02": "Take this as a token of welcome!"
+					}
 				}
 			}
 		}

@@ -138,6 +138,7 @@ enum Registers
 //Forest of Canvula
 	CrystalHeart_ForestOfCanvula,
 	FoodDude,
+	FriendlyGoblin_GiveJoust,
 	
 //Lake Boruna
 	CrystalHeart_MysteryIsland,

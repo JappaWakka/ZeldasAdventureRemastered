@@ -1,0 +1,26 @@
+{
+  "$GMSound":"v2",
+  "%Name":"Dialog_ForestOfCanvula_16_FriendlyGoblin_GiveJoust",
+  "audioGroupId":{
+    "name":"AudioGroup_Dialogue",
+    "path":"audiogroups/AudioGroup_Dialogue",
+  },
+  "bitDepth":1,
+  "channelFormat":0,
+  "compression":0,
+  "compressionQuality":4,
+  "conversionMode":0,
+  "duration":7.8743763,
+  "exportDir":"",
+  "name":"Dialog_ForestOfCanvula_16_FriendlyGoblin_GiveJoust",
+  "parent":{
+    "name":"ForestOfCanvula",
+    "path":"folders/Sounds/Dialogue/ForestOfCanvula.yy",
+  },
+  "preload":false,
+  "resourceType":"GMSound",
+  "resourceVersion":"2.0",
+  "sampleRate":22050,
+  "soundFile":"Dialog_ForestOfCanvula_16_FriendlyGoblin_GiveJoust.ogg",
+  "volume":1.0,
+}

@@ -376,8 +376,12 @@ function SetWarpLocations()
 		UbatoHills_ShrineOfDestiny_Warp : [18,4,96,192,global.Directions.South],
 		
 		//ForestOfCanvula
-		ForestOfOgham_ShrineOfFire_Exit : [1,6,239,73,global.Directions.West],
-		ForestOfOgham_ShrineOfFire_Warp : [1,6,99,132,global.Directions.South],
+		ForestOfCanvula_ShrineOfFire_Exit : [1,6,239,73,global.Directions.West],
+		ForestOfCanvula_ShrineOfFire_Warp : [1,6,99,132,global.Directions.South],
+		
+		//North Gubasha Desert
+		NorthGubashaDesert_ShrineOfAir_Exit : [25,4,275,180,global.Directions.South],
+		NorthGubashaDesert_ShrineOfAir_Warp : [25,4,267,172,global.Directions.South],
 		
 		//Shortcuts
 		SeacoastPlainShortcut_Inside_West : [12,20,64,144,global.Directions.East],
@@ -494,7 +498,15 @@ function WarpToLocation(Name)
 		//Ubato Hills
 		case "ShrineOfDestiny_Outside_Exit": WarpTo(global.WarpLocations.UbatoHills_ShrineOfDestiny_Exit) break;
 		case "ShrineOfDestiny_Outside_Warp": WarpTo(global.WarpLocations.UbatoHills_ShrineOfDestiny_Warp) break;
-			
+		
+		//Forest of Canvula
+		case "ShrineOfFire_Outside_Exit": WarpTo(global.WarpLocations.ForestOfCanvula_ShrineOfFire_Exit) break;
+		case "ShrineOfFire_Outside_Warp": WarpTo(global.WarpLocations.ForestOfCanvula_ShrineOfFire_Warp) break;
+		
+		//North Gubasha Desert
+		case "ShrineOfAir_Outside_Exit": WarpTo(global.WarpLocations.NorthGubashaDesert_ShrineOfAir_Exit) break;
+		case "ShrineOfAir_Outside_Warp": WarpTo(global.WarpLocations.NorthGubashaDesert_ShrineOfAir_Warp) break;
+		
 		//Shorcuts
 		case "SeacoastPlainShortcut_Inside_West": WarpTo(global.WarpLocations.SeacoastPlainShortcut_Inside_West) break;
 		case "SeacoastPlainShortcut_Inside_East": WarpTo(global.WarpLocations.SeacoastPlainShortcut_Inside_East) break;
@@ -516,7 +528,6 @@ function WarpToLocation(Name)
 		case "ShrineOfEarth_21_to_20": WarpTo(global.WarpLocations.ShrineOfEarth_21_to_20) break;
 		case "ShrineOfEarth_21_to_22": WarpTo(global.WarpLocations.ShrineOfEarth_21_to_22) break;
 		case "ShrineOfEarth_22_to_21": WarpTo(global.WarpLocations.ShrineOfEarth_22_to_21) break;
-		
 			
 		//Shrine of Illusion
 		case "Spawn_ShrineOfIllusion": WarpTo(global.WarpLocations.ShrineOfIllusion_Spawn_Entrance) break;

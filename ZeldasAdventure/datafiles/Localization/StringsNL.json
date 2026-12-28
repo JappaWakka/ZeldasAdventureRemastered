@@ -861,6 +861,12 @@
 			"ForestOfCanvula": {
 				"FoodDude": {
 					"Line01": "Voedsel-Gast: Radicaal, man! Echt waar!"
+				},
+				"FriendlyGoblin": {
+					"GiveJoust": {
+						"Line01": "Vriendelijke Kobold: Niet iedereen\nhier is zo slechtgehumeurd.",
+						"Line02": "Neem dit als een welkomstgeschenk!"
+					}
 				}
 			}
 		}

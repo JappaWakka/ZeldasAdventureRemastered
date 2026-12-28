@@ -128,6 +128,9 @@ function UseItem_Spell()
 			case Spells.JadeRing:
 				UseSpell_JadeRing()
 				break;
+			case Spells.Joust:
+				UseSpell_Joust()
+				break;
 			case Spells.Noise:
 				UseSpell_Noise()
 				break;
