@@ -1,0 +1,13 @@
+{
+  "$GMScript":"v1",
+  "%Name":"UI_Items_Text",
+  "isCompatibility":false,
+  "isDnD":false,
+  "name":"UI_Items_Text",
+  "parent":{
+    "name":"UI",
+    "path":"folders/Scripts/Localization/UI.yy",
+  },
+  "resourceType":"GMScript",
+  "resourceVersion":"2.0",
+}

@@ -90,7 +90,88 @@
 			"TreasuresCategory": "TREASURES",
 			"WeaponsCategory": "WEAPONS",
 			"MapButton": "Map",
-			"ExitButton": "Exit"
+			"ExitButton": "Exit",
+			"WeaponNames": {
+				"Wand": "Wand",
+				"Bow": "Bow",
+				"Broadsword": "Broadsword",
+				"Calm": "Calm",
+				"Feather": "Feather",
+				"RingsOfFire": "Rings of Fire",
+				"Firestorm": "Firestorm",
+				"GoldNecklace": "Gold Necklace",
+				"Hammer": "Hammer",
+				"JadeAmulet": "Jade Amulet",
+				"Joust": "Joust",
+				"JadeRing": "Jade Ring",
+				"Dagger": "Dagger",
+				"Noise": "Noise",
+				"Pyros": "Pyros",
+				"RoarStick": "Roar Stick",
+				"ShortAxe": "Short Axe",
+				"TurquoiseRing": "Turquoise Ring",
+				"Boomerang": "Boomerang",
+				//Cut Content
+				"Hourglass": "Hourglass",
+				"LeatherBook": "Leather Book",
+				"EnergyOrb": "Energy Orb",
+				"OpalAmulet": "Opal Amulet",
+				"Trident": "Trident"
+			},
+			"TreasureNames": {
+				"Flowers": "Flowers",
+				"Ticket1": "Ticket 1",
+				"Candle": "Candle",
+				"Compass_Earth": "Earth Compass"
+				"Compass_Illusion": "Illusion Compass"
+				"Compass_Air": "Air Compass"
+				"Compass_Destiny": "Destiny Compass"
+				"Compass_Water": "Water Compass"
+				"Compass_Strength": "Strength Compass"
+				"Compass_Fire": "Fire Compass"
+				"Diamond": "Diamond",
+				"Flute": "Flute",
+				"Knife": "Knife",
+				"Harp": "Harp",
+				"Ticket2": "Ticket 2",
+				"LifePotion": "LifePotion",
+				"UnderworldMap_Earth": "Earth Map",
+				"UnderworldMap_Illusion": "Illusion Map",
+				"UnderworldMap_Air": "Air Map",
+				"UnderworldMap_Destiny": "Destiny Map",
+				"UnderworldMap_Water": "Water Map",
+				"UnderworldMap_Strength": "Strength Map",
+				"UnderworldMap_Fire": "Fire Map",
+				"Rug": "Rug",
+				"MagicShield": "Magic Shield",
+				"Bell": "Bell",
+				"Raft": "Raft",
+				"RedBoots": "Red Boots",
+				"ZolaRepellent": "Zola Repellent",
+				"RedRibbon": "Red Ribbon",
+				"Rubies": "Rubies",
+				"VialOfWind": "Vial of Wind",
+				"GoldenBoots": "Golden Boots",
+				"Ladder": "Ladder",
+				"Bone": "Bone",
+				"BlackOrb": "Black Orb",
+				"Plank": "Plank",
+				"Coal": "Coal",
+				"EmptyPitcher": "Empty Pitcher",
+				"FullPitcher": "Full Pitcher",
+				//Cut Content
+				"VialOfAcid": "Vial of Acid",
+				"AlligatorShoes": "Alligator Shoes",
+				"BrownJar": "Brown Jar",
+				"Brush": "Brush",
+				"RawSteak": "Raw Steak",
+				"GoldTrumpet": "Gold Trumpet",
+				"FishingNet": "Fishing Net",
+				"WhiteOrb": "White Orb",
+				"Scroll": "Scroll",
+				"WoodenSpoon": "WoodenSpoon",
+				"SilverTrumpet": "SilverTrumpet"
+			}
 		},
 		"MapMenu": {
 			"LocationTitles": {

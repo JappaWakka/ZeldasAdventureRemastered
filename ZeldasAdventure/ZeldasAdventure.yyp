@@ -1611,6 +1611,7 @@
     {"id":{"name":"UI_Cutscene_Skip_Text","path":"scripts/UI_Cutscene_Skip_Text/UI_Cutscene_Skip_Text.yy",},},
     {"id":{"name":"UI_ExitMenu_Text","path":"scripts/UI_ExitMenu_Text/UI_ExitMenu_Text.yy",},},
     {"id":{"name":"UI_Inventory_Text","path":"scripts/UI_Inventory_Text/UI_Inventory_Text.yy",},},
+    {"id":{"name":"UI_Items_Text","path":"scripts/UI_Items_Text/UI_Items_Text.yy",},},
     {"id":{"name":"UI_MainMenu_Text","path":"scripts/UI_MainMenu_Text/UI_MainMenu_Text.yy",},},
     {"id":{"name":"UI_NameEntryMenu_Text","path":"scripts/UI_NameEntryMenu_Text/UI_NameEntryMenu_Text.yy",},},
     {"id":{"name":"UI_SettingsMenu_Text","path":"scripts/UI_SettingsMenu_Text/UI_SettingsMenu_Text.yy",},},
