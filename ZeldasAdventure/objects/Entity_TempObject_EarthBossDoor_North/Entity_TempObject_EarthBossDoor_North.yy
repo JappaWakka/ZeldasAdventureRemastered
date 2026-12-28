@@ -7,9 +7,7 @@
   ],
   "managed":true,
   "name":"Entity_TempObject_EarthBossDoor_North",
-  "overriddenProperties":[
-    {"$GMOverriddenProperty":"v1","%Name":"","name":"","objectId":{"name":"Entity_Parent_NPC_Solid","path":"objects/Entity_Parent_NPC_Solid/Entity_Parent_NPC_Solid.yy",},"propertyId":{"name":"EnableAnimationAlarm","path":"objects/Entity_Parent_NPC_Solid/Entity_Parent_NPC_Solid.yy",},"resourceType":"GMOverriddenProperty","resourceVersion":"2.0","value":"False",},
-  ],
+  "overriddenProperties":[],
   "parent":{
     "name":"TempObjects",
     "path":"folders/Objects/Entities/TempObjects.yy",

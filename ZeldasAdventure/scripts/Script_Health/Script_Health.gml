@@ -7,9 +7,16 @@ function DecreaseHP(Amount = 10)
 	}
 }
 
-function IncreaseHP(Amount = 10)
+function IncreaseHP(Amount = 10, Round = true)
 {
-	global.CurrentHealth += Amount
+	if Round = true
+	{
+		global.CurrentHealth = floor( global.CurrentHealth / 10 ) * 10 + Amount
+	}
+	else
+	{
+		global.CurrentHealth += Amount
+	}
 	if global.CurrentHealth > global.MaxHealth
 	{
 		global.CurrentHealth = global.MaxHealth
@@ -37,7 +44,7 @@ function IncreaseMaxHealth()
 	global.MaxHealth += 20
 }
 
-function FillHP(PlayHeartFillSound = false, InstantFill = false, FairyFountain = false)
+function FillHP(PlayHeartFillSound = false, InstantFill = false)
 {
 	if global.CurrentHealth < global.MaxHealth
 	{

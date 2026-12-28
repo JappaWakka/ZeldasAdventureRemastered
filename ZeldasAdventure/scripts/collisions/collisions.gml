@@ -26,10 +26,21 @@ function collisions(x_target,y_target)
 	if place_meeting(x_target, y_target, Parent_FairyFountain)
 	{
 		FreeToMove = false
-	}
-	if place_meeting(x_target, y_target, FairyFountain_ForestOfTorian_08)
-	{
-		FairyFountain_ForestOfTorian_08.Trigger_Start = true
+		with Parent_FairyFountain
+		{
+			if IsPlayerOnSameTile()
+			{
+				Trigger_Start = true
+				
+				if global.CurrentHealth = global.MaxHealth and
+				CanPlayErrorSound = true and global.CanControlPlayer = true
+				{
+					audio_play_sound_relative_toplayer(SFX_Use_Error,999,false)
+					CanPlayErrorSound = false
+					alarm_set(0,60)
+				}
+			}
+		}
 	}
 	
 	return FreeToMove

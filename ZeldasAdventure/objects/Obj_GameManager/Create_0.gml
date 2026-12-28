@@ -28,9 +28,14 @@ if global.PlayerIsDead = false
 	global.HasResetEnemies = true
 }
 DoFillHearts = false
-DoFairyHeal = false
 DoPlayHeartFillSound = false
-FillHeartsAlarms = create_alarm_array(3);
-FillHeartsAlarms[0] = new Alarm(6, IncreaseHP, true); //Life Potion
-FillHeartsAlarms[1] = new Alarm(15, PlayOriginalHeartFillSound, true); //Life Potion
-FillHeartsAlarms[2] = new Alarm(60, IncreaseHP, true); //Fairy Fountain
+FillHeartsAlarms = create_alarm_array(2);
+if global.RemasteredMode = false
+{
+	FillHeartsAlarms[0] = new Alarm(8, IncreaseHP, true);
+}
+else
+{
+	FillHeartsAlarms[0] = new Alarm(4, IncreaseHP, true);
+}
+FillHeartsAlarms[1] = new Alarm(15, PlayOriginalHeartFillSound, true);
