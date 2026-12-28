@@ -11,7 +11,7 @@ if IsMenuVisible(false) = false
 	}
 	else
 	{
-		if global.CameraIsPanning = true or IsPlayerOnSameTile_EnemyOrNPC() = false
+		if global.CameraIsPanning = true or IsPlayerOnSameTile() = false
 		{
 			visible = false
 		}
