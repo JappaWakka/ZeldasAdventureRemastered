@@ -63,7 +63,7 @@ enum Treasures
 	UnderworldMap_Water,
 	UnderworldMap_Strength,
 	UnderworldMap_Fire,
-	Carpet,
+	Rug,
 	MagicShield,
 	Bell,
 	Raft,
