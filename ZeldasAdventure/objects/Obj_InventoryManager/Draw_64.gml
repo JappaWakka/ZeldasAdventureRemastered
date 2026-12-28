@@ -46,7 +46,24 @@ if OpeningClosing = true
 					visible = true;
 				}
 			}
-			instance_activate_object(Entity_Parent_NPC_Path);			
+			instance_activate_object(Entity_Parent_NPC_Path);
+			//Set the player's acceleration when a Slippery Floor trigger is there or not
+			if instance_exists(SlipperyFloor) = true
+			{
+				if (global.RemasteredMode = false and global.CurrentItem[0] = 0 and global.CurrentItem[1] = Treasures.Carpet and global.CurrentTile.x = 6 and global.CurrentTile.y = 3) or
+				(global.RemasteredMode = true and global.CurrentTreasure = Treasures.Carpet)
+				{
+					Entity_Collision_Player.Acceleration = PlayerBaseSpeed * Entity_Collision_Player.SpeedMultiplier
+				}
+				else
+				{
+					Entity_Collision_Player.Acceleration = PlayerAcceleration_Slippery
+				}
+			}
+			else
+			{
+				Entity_Collision_Player.Acceleration = PlayerBaseSpeed * Entity_Collision_Player.SpeedMultiplier
+			}
 		}
 		OpeningClosing = false;
 	}
