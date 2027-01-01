@@ -140,6 +140,11 @@ enum Registers
 	FoodDude,
 	FriendlyGoblin_GiveJoust,
 	
+//BarachnoMarsh
+	SwampRat_Intro,
+	SwampRat_ThatWasSmart,
+	SwampRat_NothingToOffer,
+	
 //Lake Boruna
 	CrystalHeart_MysteryIsland,
 	
